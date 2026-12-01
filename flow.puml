@@ -1,0 +1,68 @@
+@startuml
+title Cesta semínka až po zabalený produkt (vertikální farma)
+
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam ArrowFontSize 11
+skinparam NoteBackgroundColor #FFFBE6
+skinparam NoteBorderColor #D6B656
+skinparam rectangle {
+  RoundCorner 12
+  BorderColor #555555
+}
+skinparam queue {
+  BackgroundColor #E8F0FE
+  BorderColor #555555
+}
+
+package "Sklady" {
+  queue "Semínka\n(neomezeně)" as Seeds
+  queue "Sadbovací pláty\n(S ks, kap. C)" as Plates
+  queue "Květináče\n(K ks, kap. D)" as Pots
+  queue "Přepravky\n(P + PS / den)" as Crates
+}
+
+rectangle "**Pracovní stanice**\nsázení a přesazování" as WS #E6F4EA
+rectangle "**Zóna sazenic**\nkap. ZS plátů" as SeedZone #FFF3E0
+rectangle "**Zóna rostlin**\nkap. KS rostlin" as PlantZone #FFF3E0
+rectangle "**Balicí stanice**\nbalení po M_druh" as Pack #E6F4EA
+
+rectangle "**Expedice**" as Ship #D5E8D4
+rectangle "**Odpad**\n(uhnilé kusy)" as Waste #F8D7DA
+
+' --- Hlavní tok (tučně, číslováno) ---
+Seeds -[#2E7D32,thickness=3]-> WS : ① semínka
+Plates -[#2E7D32,thickness=3]-> WS : ① plát
+WS -[#2E7D32,thickness=3]-> SeedZone : ② osázený plát
+SeedZone -[#2E7D32,thickness=3]-> WS : ③ sazenice\n(~10–15 dní)
+Pots -[#2E7D32,thickness=3]-> WS : ④ květináč
+WS -[#2E7D32,thickness=3]-> PlantZone : ⑤ rostliny\nv květináčích
+PlantZone -[#2E7D32,thickness=3]-> Pack : ⑥ vyrostlé rostliny\n(~20–30 dní)
+Crates -[#2E7D32,thickness=3]-> Pack : ⑥ přepravka
+Pack -[#2E7D32,thickness=3]-> Ship : ⑦ plná přepravka
+
+' --- Odpad ---
+Pack -[#C62828]-> Waste : uhnilé kusy
+
+' --- Vratné toky (čárkovaně, šedě) ---
+WS .[#999999].> Plates : prázdný plát
+Pack .[#999999].> Pots : prázdný květináč
+
+note bottom of WS
+  **Sázení:** Uniform((C/3)−3, (C/3)+3)
+  **Přesazování:** Uniform((D/2)−2, (D/2)+2)
+end note
+
+note bottom of Pack
+  Kontrola hniloby před balením
+  (dle druhu, např. 0,5 %)
+end note
+
+note as WorkerNote
+  **Pracovník (0–n)**
+  Priorita: Ovládací panel > Balení > Pracovní stanice
+  Panel: 2× / 8h směna, 15 min
+  (nejdřív dokončí aktuální úkon)
+end note
+@enduml
