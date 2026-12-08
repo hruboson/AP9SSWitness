@@ -1,0 +1,5098 @@
+! WITNESS MODEL: projekt
+
+
+  * Title  : Base Model.
+  * Author : Lanner Group.
+  * Date   : Tue Dec 08 16:07:45 2026
+  * Version:  Full  Version Release 14.00b (Build 2145)
+
+
+
+LOAD_ICONS U:\SS\projekt,REPLACE
+DESIGNER_PAGES : 14,7
+
+  DESIGNER_PAGE : Basic,Basic,162
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Basic,Basic;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 1,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Machine1.wmf,8,7;
+    *     9:Icon: 35,wmf-emf,person1.wmf,8,6;
+    *    10:Icon: 412,Monochrome,8,8;
+    *    11:    11111111
+    *    12:    11111111
+    *    13:    11111111
+    *    14:    11111111
+    *    15:    11111111
+    *    16:    11111111
+    *    17:    11111111
+    *    18:    11111111
+    *    19:Icon: 455,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\buffer.wmf,8,5;
+    *    20:Icon: 479,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\circelredfordesigner.wmf,8,8;
+    *    21:
+    *    22:END_ICON_DEFINITIONS
+    *    23:
+    *    24:
+    *    25:MEASURES: 0
+    *    26:END_MEASURES
+    *    27:DEFINE
+    *    28:
+    *    29:  MACHINE: Machine,1,Single,0,0;
+    *    30:  BUFFER: Buffers,1,1000;
+    *    31:  LABOR: Labor,1;
+    *    32:  PART: Part,Variable attributes;
+    *    33:
+    *    34:END DEFINE
+    *    35:
+    *    36:
+    *    37:DISPLAY
+    *    38:  DESIGNER_ICON: Machine,RGB(255,255,0),1,134,3,0,0,0,0;
+    *    39:  DESIGNER_ICON: Buffers,RGB(255,255,0),455,74,7,0,0,0,0;
+    *    40:  DESIGNER_ICON: Labor,RGB(255,255,255),35,194,5,0,0,0,0;
+    *    41:  DESIGNER_ICON: Part,RGB(255,255,0),479,14,2,0,0,0,0;
+    *    42:SELECT
+    *    43:
+    *    44:  Machine
+    *    45:
+    *    46:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,128,8,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    47:  PART: #13,Part Queue,Member,Right,RGB(128,0,0),RGB(0,0,0),-8,0,1,All,173,36,2,0, , ,1,-1,-1,-1,0,0,0;
+    *    48:  LABOR: #13,Labor Queue,Member,Up,RGB(128,0,0),RGB(0,0,0),0,8,2,All,168,24,2,0, , ,1,-1,-1,-1,0,0,0;
+    *    49:  MACHINE ICON: #13,Icon,Member,RGB(255,255,255),1,128,24,5,5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    50:  MACHINE ICON: #13,Icon,Member,Status,412,168,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *    51:
+    *    52:  END Machine
+    *    53:
+    *    54:  Buffers
+    *    55:
+    *    56:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,128,56,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    57:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(0,0,0),-8,0,1,All,152,80,2,0, , ,1,-1,-1,-1,0,0,0;
+    *    58:
+    *    59:  END Buffers
+    *    60:
+    *    61:  Labor
+    *    62:
+    *    63:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,112,16,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    64:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(128,0,0),RGB(248,231,18),0,8,2,All,120,40,2;
+    *    65:  STYLE: Icon,6,35,1,1,180,0,0,0,dg-lb-Labor:{644322A3-9DE2-453E-B90C-E5E3F1661C38},1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(210,180,140);
+    *    66:
+    *    67:  END Labor
+    *    68:
+    *    69:  Part
+    *    70:
+    *    71:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,192,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    72:  STYLE: Icon,2,21,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(210,180,140);
+    *    73:  PART: #13,200,56,1,1;
+    *    74:
+    *    75:  END Part
+    *    76:
+    *    77:END SELECT
+    *    78:
+    *    79:END DISPLAY
+    *    80:
+    *    81:DETAIL
+    *    82:SELECT
+    *    83:
+    *    84:  Machine
+    *    85:
+    *    86:  NAME OF MACHINE: Machine;
+    *    87:  QUANTITY: 1;
+    *    88:  TYPE: Single;
+    *    89:  PRIORITY: Lowest;
+    *    90:  LABOR:
+    *    91:    Cycle: None;
+    *    92:  END
+    *    93:  DISCRETE LINKS :
+    *    94:         Fill: None
+    *    95:  END
+    *    96:  DISCRETE LINKS :
+    *    97:         Empty: None
+    *    98:  END
+    *    99:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   100:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   101:  BREAKDOWN ENABLED : Yes;
+    *   102:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   103:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   104:  MACHINE SETUP ENABLED : Yes;
+    *   105:  CYCLE TIME: Undefined;
+    *   106:  INPUT RULE: Wait;
+    *   107:  OUTPUT RULE: Wait;
+    *   108:  Output_From: Front;
+    *   109:  REPORTING: Individual;
+    *   110:  SHIFT: Undefined,0,0;
+    *   111:  MEASURES_COSTINGS: 0
+    *   112:  END_MEASURES_COSTINGS
+    *   113:
+    *   114:  END Machine
+    *   115:
+    *   116:  Buffers
+    *   117:
+    *   118:  NAME OF BUFFER: Buffers;
+    *   119:  QUANTITY: 1;
+    *   120:  CAPACITY: 1000;
+    *   121:  DELAY MODE : None;
+    *   122:  INPUT POSITION: Rear;
+    *   123:  OUTPUT SCAN FROM: Front;
+    *   124:  * Select: First;
+    *   125:  REPORTING: Individual;
+    *   126:  SHIFT: Undefined,0;
+    *   127:  MEASURES_COSTINGS: 0
+    *   128:  END_MEASURES_COSTINGS
+    *   129:
+    *   130:  END Buffers
+    *   131:
+    *   132:  Labor
+    *   133:
+    *   134:  NAME OF LABOR: Labor;
+    *   135:  QUANTITY no shift: 1;
+    *   136:  REPORTING: Group;
+    *   137:  MEASURES_COSTINGS: 0
+    *   138:  END_MEASURES_COSTINGS
+    *   139:
+    *   140:  END Labor
+    *   141:
+    *   142:  Part
+    *   143:
+    *   144:  NAME OF PART: Part;
+    *   145:  TYPE: Variable attributes;
+    *   146:  GROUP NUMBER: 1;
+    *   147:  MAXIMUM ARRIVALS: 0;
+    *   148:  OUTPUT RULE: Wait;
+    *   149:  PART ROUTE: None
+    *   150:  REPORTING: Yes;
+    *   151:  CONTAINS FLUIDS: No;
+    *   152:  SHIFT: Undefined;
+    *   153:  ARRIVAL_PROFILE: No;
+    *   154:  MEASURES_COSTINGS: 0
+    *   155:  END_MEASURES_COSTINGS
+    *   156:
+    *   157:  END Part
+    *   158:
+    *   159:END SELECT
+    *   160:
+    *   161:END DETAIL
+    *   162:
+  END_PAGE
+
+  DESIGNER_PAGE : More Parts,More Parts,394
+    *     1:DESIGNER_WINDOW: RGB(228,225,97),RGB(0,64,128),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: More Parts,More Parts;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 31,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Maninsuit.wmf,2,8;
+    *     9:Icon: 33,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Lady.wmf,2,8;
+    *    10:Icon: 62,wmf-emf,Man_Pt_Carton_Iso.wmf,6,8;
+    *    11:Icon: 64,wmf-emf,Man_Pt_Carton2_Iso.wmf,6,8;
+    *    12:Icon: 68,wmf-emf,Man_Pt_Pallet_Iso.wmf,8,5;
+    *    13:Icon: 74,wmf-emf,Gen_Pt_Sphere_Iso.wmf,8,8;
+    *    14:Icon: 90,wmf-emf,Gen_Pt_Lorry_Iso.wmf,8,7;
+    *    15:Icon: 100,wmf-emf,O&G_Pt_LNGShip_Iso.wmf,8,5;
+    *    16:Icon: 110,wmf-emf,Off_Pt_Letter_Iso.wmf,6,8;
+    *    17:Icon: 216,wmf-emf,Man_Pt_SteelRoll_Iso.wmf,8,8;
+    *    18:Icon: 474,Color,16,16;
+    *    19:    8888888888888888
+    *    20:    888888CCCC888888
+    *    21:    88888CEEEEC88888
+    *    22:    8888CEECCEEC8888
+    *    23:    888CEEECCEEEC888
+    *    24:    888CEEEEEEEEC888
+    *    25:    888CECCEECCEC888
+    *    26:    888CEEEEEEEEC888
+    *    27:    888CECCCEEEEC888
+    *    28:    888CEEEEEEEEC888
+    *    29:    888CECCCCCEEC888
+    *    30:    888CEEEEEEEEC888
+    *    31:    888CECCCCCCEC888
+    *    32:    888CEEEEEEEEC888
+    *    33:    888CCCCCCCCCC888
+    *    34:    8888888888888888
+    *    35:
+    *    36:END_ICON_DEFINITIONS
+    *    37:
+    *    38:
+    *    39:MEASURES: 0
+    *    40:END_MEASURES
+    *    41:DEFINE
+    *    42:
+    *    43:  PART: Pt_Box,Variable attributes;
+    *    44:  PART: Pt_Carton,Variable attributes;
+    *    45:  PART: Pt_Pallet,Variable attributes;
+    *    46:  PART: Pt_Sphere,Variable attributes;
+    *    47:  PART: Pt_Truck,Variable attributes;
+    *    48:  PART: Pt_Coil,Variable attributes;
+    *    49:  PART: Pt_Man,Variable attributes;
+    *    50:  PART: Pt_Lady,Variable attributes;
+    *    51:  ATTRIBUTE: Iattr,1,Integer,1;
+    *    52:  ATTRIBUTE: Rattr,1,Real,1;
+    *    53:  ATTRIBUTE: Nattr,1,Name,1;
+    *    54:  ATTRIBUTE: Sattr,1,String,1;
+    *    55:  PART: Pt_Letter,Variable attributes;
+    *    56:  PART: Pt_Ship,Variable attributes;
+    *    57:
+    *    58:END DEFINE
+    *    59:
+    *    60:
+    *    61:DISPLAY
+    *    62:  DESIGNER_ICON: Pt_Box,RGB(255,255,255),62,18,2,0,0,0,0;
+    *    63:  DESIGNER_ICON: Pt_Carton,RGB(255,255,255),64,78,2,0,0,0,0;
+    *    64:  DESIGNER_ICON: Pt_Pallet,RGB(255,255,255),68,134,7,0,0,0,0;
+    *    65:  DESIGNER_ICON: Pt_Sphere,RGB(255,255,255),74,194,2,0,0,0,0;
+    *    66:  DESIGNER_ICON: Pt_Truck,RGB(255,255,255),90,314,3,0,0,0,0;
+    *    67:  DESIGNER_ICON: Pt_Coil,RGB(255,255,255),216,254,2,0,0,0,0;
+    *    68:  DESIGNER_ICON: Pt_Man,RGB(255,255,255),31,446,2,0,0,0,0;
+    *    69:  DESIGNER_ICON: Pt_Lady,RGB(255,255,255),33,506,2,0,0,0,0;
+    *    70:  DESIGNER_ICON: Iattr,RGB(255,255,255),474,622,9,0,0,0,0;
+    *    71:  DESIGNER_ICON: Rattr,RGB(255,255,255),474,682,9,0,0,0,0;
+    *    72:  DESIGNER_ICON: Nattr,RGB(255,255,255),474,742,9,0,0,0,0;
+    *    73:  DESIGNER_ICON: Sattr,RGB(255,255,255),474,22,69,0,0,0,0;
+    *    74:  DESIGNER_ICON: Pt_Letter,RGB(255,255,255),110,558,2,0,0,0,0;
+    *    75:  DESIGNER_ICON: Pt_Ship,RGB(255,255,255),100,374,7,0,0,0,0;
+    *    76:SELECT
+    *    77:
+    *    78:  Pt_Box
+    *    79:
+    *    80:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    81:  STYLE: Icon,6,61,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *    82:  PART: #13,128,49,1,0;
+    *    83:
+    *    84:  END Pt_Box
+    *    85:
+    *    86:  Pt_Carton
+    *    87:
+    *    88:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    89:  STYLE: Icon,6,63,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *    90:  PART: #13,136,50,1,0;
+    *    91:
+    *    92:  END Pt_Carton
+    *    93:
+    *    94:  Pt_Pallet
+    *    95:
+    *    96:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    97:  STYLE: Icon,6,67,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *    98:  PART: #13,128,49,2,1.875;
+    *    99:
+    *   100:  END Pt_Pallet
+    *   101:
+    *   102:  Pt_Sphere
+    *   103:
+    *   104:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   105:  STYLE: Icon,6,73,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   106:  PART: #13,129,50,1,0;
+    *   107:
+    *   108:  END Pt_Sphere
+    *   109:
+    *   110:  Pt_Truck
+    *   111:
+    *   112:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   113:  STYLE: Icon,6,89,1,1,90,0,0,0,0,0, ,1,-1,-1,-1,0,-90,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   114:  PART: #13,120,48,6,5.33333333333;
+    *   115:
+    *   116:  END Pt_Truck
+    *   117:
+    *   118:  Pt_Coil
+    *   119:
+    *   120:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   121:  STYLE: Icon,6,215,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   122:  PART: #13,128,49,1,0;
+    *   123:
+    *   124:  END Pt_Coil
+    *   125:
+    *   126:  Pt_Man
+    *   127:
+    *   128:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   129:  STYLE: Icon,6,32,1,1,180,0,0,0,0,0, ,1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   130:  PART: #13,130,51,1,0;
+    *   131:
+    *   132:  END Pt_Man
+    *   133:
+    *   134:  Pt_Lady
+    *   135:
+    *   136:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   137:  STYLE: Icon,6,34,1,1,180,0,0,0,0,0, ,1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   138:  PART: #13,126,50,1,0;
+    *   139:
+    *   140:  END Pt_Lady
+    *   141:
+    *   142:  Iattr
+    *   143:
+    *   144:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,128,64,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   145:  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+    *   146:
+    *   147:  END Iattr
+    *   148:
+    *   149:  Rattr
+    *   150:
+    *   151:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,224,72,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   152:  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+    *   153:
+    *   154:  END Rattr
+    *   155:
+    *   156:  Nattr
+    *   157:
+    *   158:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,184,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   159:  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+    *   160:
+    *   161:  END Nattr
+    *   162:
+    *   163:  Sattr
+    *   164:
+    *   165:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,136,72,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   166:  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+    *   167:
+    *   168:  END Sattr
+    *   169:
+    *   170:  Pt_Letter
+    *   171:
+    *   172:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,200,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   173:  STYLE: Icon,6,109,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,90,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   174:  PART: #13,207,58,1,0;
+    *   175:
+    *   176:  END Pt_Letter
+    *   177:
+    *   178:  Pt_Ship
+    *   179:
+    *   180:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,120,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   181:  STYLE: Icon,6,95,1,1,90,0,0,0,0,0, ,1,-1,-1,-1,0,-90,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   182:  PART: #13,120,48,6,8;
+    *   183:
+    *   184:  END Pt_Ship
+    *   185:
+    *   186:END SELECT
+    *   187:
+    *   188:END DISPLAY
+    *   189:
+    *   190:DETAIL
+    *   191:SELECT
+    *   192:
+    *   193:  Pt_Box
+    *   194:
+    *   195:  NAME OF PART: Pt_Box;
+    *   196:  TYPE: Variable attributes;
+    *   197:  GROUP NUMBER: 1;
+    *   198:  MAXIMUM ARRIVALS: 0;
+    *   199:  OUTPUT RULE: Wait;
+    *   200:  PART ROUTE: None
+    *   201:  REPORTING: Yes;
+    *   202:  CONTAINS FLUIDS: No;
+    *   203:  SHIFT: Undefined;
+    *   204:  ARRIVAL_PROFILE: No;
+    *   205:  MEASURES_COSTINGS: 0
+    *   206:  END_MEASURES_COSTINGS
+    *   207:
+    *   208:  END Pt_Box
+    *   209:
+    *   210:  Pt_Carton
+    *   211:
+    *   212:  NAME OF PART: Pt_Carton;
+    *   213:  TYPE: Variable attributes;
+    *   214:  GROUP NUMBER: 1;
+    *   215:  MAXIMUM ARRIVALS: 0;
+    *   216:  OUTPUT RULE: Wait;
+    *   217:  PART ROUTE: None
+    *   218:  REPORTING: Yes;
+    *   219:  CONTAINS FLUIDS: No;
+    *   220:  SHIFT: Undefined;
+    *   221:  ARRIVAL_PROFILE: No;
+    *   222:  MEASURES_COSTINGS: 0
+    *   223:  END_MEASURES_COSTINGS
+    *   224:
+    *   225:  END Pt_Carton
+    *   226:
+    *   227:  Pt_Pallet
+    *   228:
+    *   229:  NAME OF PART: Pt_Pallet;
+    *   230:  TYPE: Variable attributes;
+    *   231:  GROUP NUMBER: 1;
+    *   232:  MAXIMUM ARRIVALS: 0;
+    *   233:  OUTPUT RULE: Wait;
+    *   234:  PART ROUTE: None
+    *   235:  REPORTING: Yes;
+    *   236:  CONTAINS FLUIDS: No;
+    *   237:  SHIFT: Undefined;
+    *   238:  ARRIVAL_PROFILE: No;
+    *   239:  MEASURES_COSTINGS: 0
+    *   240:  END_MEASURES_COSTINGS
+    *   241:
+    *   242:  END Pt_Pallet
+    *   243:
+    *   244:  Pt_Sphere
+    *   245:
+    *   246:  NAME OF PART: Pt_Sphere;
+    *   247:  TYPE: Variable attributes;
+    *   248:  GROUP NUMBER: 1;
+    *   249:  MAXIMUM ARRIVALS: 0;
+    *   250:  OUTPUT RULE: Wait;
+    *   251:  PART ROUTE: None
+    *   252:  REPORTING: Yes;
+    *   253:  CONTAINS FLUIDS: No;
+    *   254:  SHIFT: Undefined;
+    *   255:  ARRIVAL_PROFILE: No;
+    *   256:  MEASURES_COSTINGS: 0
+    *   257:  END_MEASURES_COSTINGS
+    *   258:
+    *   259:  END Pt_Sphere
+    *   260:
+    *   261:  Pt_Truck
+    *   262:
+    *   263:  NAME OF PART: Pt_Truck;
+    *   264:  TYPE: Variable attributes;
+    *   265:  GROUP NUMBER: 1;
+    *   266:  MAXIMUM ARRIVALS: 0;
+    *   267:  OUTPUT RULE: Wait;
+    *   268:  PART ROUTE: None
+    *   269:  REPORTING: Yes;
+    *   270:  CONTAINS FLUIDS: No;
+    *   271:  SHIFT: Undefined;
+    *   272:  ARRIVAL_PROFILE: No;
+    *   273:  MEASURES_COSTINGS: 0
+    *   274:  END_MEASURES_COSTINGS
+    *   275:
+    *   276:  END Pt_Truck
+    *   277:
+    *   278:  Pt_Coil
+    *   279:
+    *   280:  NAME OF PART: Pt_Coil;
+    *   281:  TYPE: Variable attributes;
+    *   282:  GROUP NUMBER: 1;
+    *   283:  MAXIMUM ARRIVALS: 0;
+    *   284:  OUTPUT RULE: Wait;
+    *   285:  PART ROUTE: None
+    *   286:  REPORTING: Yes;
+    *   287:  CONTAINS FLUIDS: No;
+    *   288:  SHIFT: Undefined;
+    *   289:  ARRIVAL_PROFILE: No;
+    *   290:  MEASURES_COSTINGS: 0
+    *   291:  END_MEASURES_COSTINGS
+    *   292:
+    *   293:  END Pt_Coil
+    *   294:
+    *   295:  Pt_Man
+    *   296:
+    *   297:  NAME OF PART: Pt_Man;
+    *   298:  TYPE: Variable attributes;
+    *   299:  GROUP NUMBER: 1;
+    *   300:  MAXIMUM ARRIVALS: 0;
+    *   301:  OUTPUT RULE: Wait;
+    *   302:  PART ROUTE: None
+    *   303:  REPORTING: Yes;
+    *   304:  CONTAINS FLUIDS: No;
+    *   305:  SHIFT: Undefined;
+    *   306:  ARRIVAL_PROFILE: No;
+    *   307:  MEASURES_COSTINGS: 0
+    *   308:  END_MEASURES_COSTINGS
+    *   309:
+    *   310:  END Pt_Man
+    *   311:
+    *   312:  Pt_Lady
+    *   313:
+    *   314:  NAME OF PART: Pt_Lady;
+    *   315:  TYPE: Variable attributes;
+    *   316:  GROUP NUMBER: 1;
+    *   317:  MAXIMUM ARRIVALS: 0;
+    *   318:  OUTPUT RULE: Wait;
+    *   319:  PART ROUTE: None
+    *   320:  REPORTING: Yes;
+    *   321:  CONTAINS FLUIDS: No;
+    *   322:  SHIFT: Undefined;
+    *   323:  ARRIVAL_PROFILE: No;
+    *   324:  MEASURES_COSTINGS: 0
+    *   325:  END_MEASURES_COSTINGS
+    *   326:
+    *   327:  END Pt_Lady
+    *   328:
+    *   329:  Iattr
+    *   330:
+    *   331:  NAME OF ATTRIBUTE: Iattr;
+    *   332:  QUANTITY: 1;
+    *   333:
+    *   334:  END Iattr
+    *   335:
+    *   336:  Rattr
+    *   337:
+    *   338:  NAME OF ATTRIBUTE: Rattr;
+    *   339:  QUANTITY: 1;
+    *   340:
+    *   341:  END Rattr
+    *   342:
+    *   343:  Nattr
+    *   344:
+    *   345:  NAME OF ATTRIBUTE: Nattr;
+    *   346:  QUANTITY: 1;
+    *   347:
+    *   348:  END Nattr
+    *   349:
+    *   350:  Sattr
+    *   351:
+    *   352:  NAME OF ATTRIBUTE: Sattr;
+    *   353:  QUANTITY: 1;
+    *   354:
+    *   355:  END Sattr
+    *   356:
+    *   357:  Pt_Letter
+    *   358:
+    *   359:  NAME OF PART: Pt_Letter;
+    *   360:  TYPE: Variable attributes;
+    *   361:  GROUP NUMBER: 1;
+    *   362:  MAXIMUM ARRIVALS: 0;
+    *   363:  OUTPUT RULE: Wait;
+    *   364:  PART ROUTE: None
+    *   365:  REPORTING: Yes;
+    *   366:  CONTAINS FLUIDS: No;
+    *   367:  SHIFT: Undefined;
+    *   368:  ARRIVAL_PROFILE: No;
+    *   369:  MEASURES_COSTINGS: 0
+    *   370:  END_MEASURES_COSTINGS
+    *   371:
+    *   372:  END Pt_Letter
+    *   373:
+    *   374:  Pt_Ship
+    *   375:
+    *   376:  NAME OF PART: Pt_Ship;
+    *   377:  TYPE: Variable attributes;
+    *   378:  GROUP NUMBER: 1;
+    *   379:  MAXIMUM ARRIVALS: 0;
+    *   380:  OUTPUT RULE: Wait;
+    *   381:  PART ROUTE: None
+    *   382:  REPORTING: Yes;
+    *   383:  CONTAINS FLUIDS: No;
+    *   384:  SHIFT: Undefined;
+    *   385:  ARRIVAL_PROFILE: No;
+    *   386:  MEASURES_COSTINGS: 0
+    *   387:  END_MEASURES_COSTINGS
+    *   388:
+    *   389:  END Pt_Ship
+    *   390:
+    *   391:END SELECT
+    *   392:
+    *   393:END DETAIL
+    *   394:
+  END_PAGE
+
+  DESIGNER_PAGE : More Buffers,More Buffers,343
+    *     1:DESIGNER_WINDOW: RGB(228,225,97),RGB(0,64,128),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: More Buffers,More Buffers;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 65,wmf-emf,Man_Pt_Carton3_Pln.wmf,8,8;
+    *     9:Icon: 66,wmf-emf,Man_Pt_Carton3_Iso.wmf,8,8;
+    *    10:Icon: 67,wmf-emf,Man_Pt_Pallet_Pln.wmf,8,8;
+    *    11:Icon: 68,wmf-emf,Man_Pt_Pallet_Iso.wmf,8,5;
+    *    12:Icon: 97,wmf-emf,O&G_Pt_OilDrum_Pln.wmf,8,8;
+    *    13:Icon: 98,wmf-emf,O&G_Pt_OilDrum_Iso.wmf,3,8;
+    *    14:Icon: 121,wmf-emf,Off_Buf_Bookshelf_Pln.wmf,8,3;
+    *    15:Icon: 122,wmf-emf,Off_Buf_Bookshelf_Iso.wmf,4,8;
+    *    16:Icon: 125,wmf-emf,Off_Buf_FilingCabinet_Pln.wmf,4,8;
+    *    17:Icon: 126,wmf-emf,Off_Buf_FilingCabinet_Iso.wmf,4,8;
+    *    18:Icon: 127,wmf-emf,Off_Buf_RecyclingBin_Pln.wmf,8,6;
+    *    19:Icon: 128,wmf-emf,Off_Buf_RecyclingBin_Iso.wmf,8,5;
+    *    20:Icon: 129,wmf-emf,Gen_Buf_FloorSpace_Pln.wmf,8,4;
+    *    21:Icon: 130,wmf-emf,Gen_Buf_FloorSpace_Iso.wmf,8,6;
+    *    22:Icon: 131,wmf-emf,Man_Buf_MetalBin_Pln.wmf,8,8;
+    *    23:Icon: 132,wmf-emf,Man_Buf_MetalBin_Iso.wmf,6,8;
+    *    24:Icon: 135,wmf-emf,Pha_Mac_Buffer_Pln.wmf,8,2;
+    *    25:Icon: 136,wmf-emf,Pha_Mac_Buffer_Iso.wmf,6,8;
+    *    26:Icon: 183,wmf-emf,Off_Pt_PC_Pln.wmf,3,8;
+    *    27:Icon: 184,wmf-emf,Off_Pt_PC_Iso.wmf,5,8;
+    *    28:Icon: 455,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\buffer.wmf,8,5;
+    *    29:
+    *    30:END_ICON_DEFINITIONS
+    *    31:
+    *    32:
+    *    33:MEASURES: 0
+    *    34:END_MEASURES
+    *    35:DEFINE
+    *    36:
+    *    37:  BUFFER: Bf_Floor,1,1000;
+    *    38:  BUFFER: Bf_Bin,1,1000;
+    *    39:  BUFFER: Bf_Recyc,1,1000;
+    *    40:  BUFFER: Bf_Shelf,1,1000;
+    *    41:  BUFFER: Bf_File,1,1000;
+    *    42:  BUFFER: Bf_PC,1,1000;
+    *    43:  BUFFER: Bf_Auto,1,1000;
+    *    44:  BUFFER: Bf_Ctn,1,1000;
+    *    45:  BUFFER: Bf_Pal,1,1000;
+    *    46:  BUFFER: Bf_Drum,1,1000;
+    *    47:  BUFFER: Bf_Count,1,1000;
+    *    48:
+    *    49:END DEFINE
+    *    50:
+    *    51:
+    *    52:DISPLAY
+    *    53:  DESIGNER_ICON: Bf_Floor,RGB(255,255,255),130,74,5,0,0,0,0;
+    *    54:  DESIGNER_ICON: Bf_Bin,RGB(255,255,255),132,138,2,0,0,0,0;
+    *    55:  DESIGNER_ICON: Bf_Recyc,RGB(255,255,255),128,194,7,0,0,0,0;
+    *    56:  DESIGNER_ICON: Bf_Shelf,RGB(255,255,255),122,262,2,0,0,0,0;
+    *    57:  DESIGNER_ICON: Bf_File,RGB(255,255,255),126,322,2,0,0,0,0;
+    *    58:  DESIGNER_ICON: Bf_PC,RGB(255,255,255),184,380,2,0,0,0,0;
+    *    59:  DESIGNER_ICON: Bf_Auto,RGB(255,255,255),136,438,2,0,0,0,0;
+    *    60:  DESIGNER_ICON: Bf_Ctn,RGB(255,255,255),66,494,2,0,0,0,0;
+    *    61:  DESIGNER_ICON: Bf_Pal,RGB(255,255,255),68,554,7,0,0,0,0;
+    *    62:  DESIGNER_ICON: Bf_Drum,RGB(255,255,255),98,624,2,0,0,0,0;
+    *    63:  DESIGNER_ICON: Bf_Count,RGB(255,255,255),455,14,7,0,0,0,0;
+    *    64:SELECT
+    *    65:
+    *    66:  Bf_Floor
+    *    67:
+    *    68:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    69:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),129,80,48,9.5,9.5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    70:  PATH DISPLAY: #13, Path, Member, RGB(139,0,0), RGB(140,180,210), 91, 54, 1, 2, 1, 0, 0, 1, 0, 0, 0, 1, 8, 20, -1.000000, 0, 0,                                   ,                                   , 1, -1, -1, -1, 0, 0, 0;
+    *    71:  Segment Count:  3;
+    *    72:      segment : 0.000000, 0.000000, 52.000000, 0.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *    73:      segment : 52.000000, 0.000000, 52.000000, 15.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *    74:      segment : 52.000000, 15.000000, 0.000000, 15.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *    75:
+    *    76:  END Bf_Floor
+    *    77:
+    *    78:  Bf_Bin
+    *    79:
+    *    80:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    81:  PART: #13,Part Queue,Member,Count,RGB(0,0,64),RGB(210,180,140),0,8,3,65535,112,56,2,1, , ,1,-1,-1,-1,-13,40,0,-13,400,0,Arial;
+    *    82:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),131,112,40,2,2,0,0,0,0,0,dg-ic-MetalBin:{2B932B49-1B23-447B-9F5E-9CF47C4D1C96}, ,1,-1,-1,-1,0,0,0;
+    *    83:
+    *    84:  END Bf_Bin
+    *    85:
+    *    86:  Bf_Recyc
+    *    87:
+    *    88:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    89:  PART: #13,Part Queue,Member,Count,RGB(0,0,64),RGB(210,180,140),0,8,3,65535,128,56,2,1, , ,1,-1,-1,-1,-13,40,0,-13,400,0,Arial;
+    *    90:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),127,96,48,4,3.75,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    91:
+    *    92:  END Bf_Recyc
+    *    93:
+    *    94:  Bf_Shelf
+    *    95:
+    *    96:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    97:  PART: #13,Part Queue,Member,Count,RGB(0,0,64),RGB(210,180,140),0,8,3,65535,104,64,2,1, , ,1,-1,-1,-1,0,0,0,-13,400,0,Arial;
+    *    98:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),121,99,41,5.125,6,0,0,0,0,0, , ,0,-1,-1,-1,0,0,0;
+    *    99:
+    *   100:  END Bf_Shelf
+    *   101:
+    *   102:  Bf_File
+    *   103:
+    *   104:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   105:  PART: #13,Part Queue,Member,Count,RGB(0,0,160),RGB(210,180,140),0,8,3,65535,120,48,2,1, , ,1,-1,-1,-1,0,0,0,-13,400,0,Arial;
+    *   106:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),125,99,42,4.25,3.625,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   107:
+    *   108:  END Bf_File
+    *   109:
+    *   110:  Bf_PC
+    *   111:
+    *   112:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   113:  PART: #13,Part Queue,Member,Count,RGB(0,0,160),RGB(210,180,140),0,8,3,65535,112,48,2,1, , ,1,-1,-1,-1,-13,40,0,-13,400,0,Arial;
+    *   114:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),183,100,43,2.66666666667,2.25,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   115:
+    *   116:  END Bf_PC
+    *   117:
+    *   118:  Bf_Auto
+    *   119:
+    *   120:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   121:  PART: #13,Part Queue,Member,Count,RGB(0,0,160),RGB(210,180,140),0,8,6,65535,104,72,2,1, , ,1,-1,-1,-1,0,0,0,-13,400,0,Arial;
+    *   122:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),135,72,40,13,12,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   123:
+    *   124:  END Bf_Auto
+    *   125:
+    *   126:  Bf_Ctn
+    *   127:
+    *   128:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   129:  PART: #13,Part Queue,Member,Count,RGB(0,0,160),RGB(210,180,140),0,8,3,65535,120,48,2,1, , ,1,-1,-1,-1,-13,40,0,-13,400,0,Arial;
+    *   130:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),65,96,40,3.25,3.25,0,0,0,0,0,dg-ic-Carton3:{97BE57C2-B627-4B74-81BF-2884B2C958B2}, ,1,-1,-1,-1,0,0,0;
+    *   131:
+    *   132:  END Bf_Ctn
+    *   133:
+    *   134:  Bf_Pal
+    *   135:
+    *   136:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   137:  PART: #13,Part Queue,Member,Count,RGB(0,0,64),RGB(210,180,140),0,8,3,65535,112,48,2,1, , ,1,-1,-1,-1,0,0,0,-13,400,0,Arial;
+    *   138:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),67,96,48,2,2.125,0,0,0,0,0,dg-ic-Pallet:{0575BA50-7352-4AEF-BBB3-6DC0C3FB42D8}, ,1,-1,-1,-1,0,0,0;
+    *   139:
+    *   140:  END Bf_Pal
+    *   141:
+    *   142:  Bf_Drum
+    *   143:
+    *   144:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,96,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   145:  PART: #13,Part Queue,Member,Count,RGB(0,0,160),RGB(210,180,140),0,8,3,65535,112,64,2,1, , ,1,-1,-1,-1,0,0,0,-13,400,0,Arial;
+    *   146:  BUFFER ICON: #13,Icon,Member,RGB(255,255,255),97,112,40,3.125,3.125,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   147:
+    *   148:  END Bf_Drum
+    *   149:
+    *   150:  Bf_Count
+    *   151:
+    *   152:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,62,26,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   153:  PART: #13,Part Queue,Member,Count,RGB(139,0,0),RGB(210,180,140),0,8,3,65535,80,40,2,3,dg-pq-Stack:{14525AB0-3CAC-4C25-9C41-198D8DF44824}, ,1,-1,-1,-1,0,0,0,-13,400,0,Arial;
+    *   154:
+    *   155:  END Bf_Count
+    *   156:
+    *   157:END SELECT
+    *   158:
+    *   159:END DISPLAY
+    *   160:
+    *   161:DETAIL
+    *   162:SELECT
+    *   163:
+    *   164:  Bf_Floor
+    *   165:
+    *   166:  NAME OF BUFFER: Bf_Floor;
+    *   167:  QUANTITY: 1;
+    *   168:  CAPACITY: 1000;
+    *   169:  DELAY MODE : None;
+    *   170:  INPUT POSITION: Rear;
+    *   171:  OUTPUT SCAN FROM: Front;
+    *   172:  * Select: First;
+    *   173:  REPORTING: Individual;
+    *   174:  SHIFT: Undefined,0;
+    *   175:  MEASURES_COSTINGS: 0
+    *   176:  END_MEASURES_COSTINGS
+    *   177:
+    *   178:  END Bf_Floor
+    *   179:
+    *   180:  Bf_Bin
+    *   181:
+    *   182:  NAME OF BUFFER: Bf_Bin;
+    *   183:  QUANTITY: 1;
+    *   184:  CAPACITY: 1000;
+    *   185:  DELAY MODE : None;
+    *   186:  INPUT POSITION: Rear;
+    *   187:  OUTPUT SCAN FROM: Front;
+    *   188:  * Select: First;
+    *   189:  REPORTING: Individual;
+    *   190:  SHIFT: Undefined,0;
+    *   191:  MEASURES_COSTINGS: 0
+    *   192:  END_MEASURES_COSTINGS
+    *   193:
+    *   194:  END Bf_Bin
+    *   195:
+    *   196:  Bf_Recyc
+    *   197:
+    *   198:  NAME OF BUFFER: Bf_Recyc;
+    *   199:  QUANTITY: 1;
+    *   200:  CAPACITY: 1000;
+    *   201:  DELAY MODE : None;
+    *   202:  INPUT POSITION: Rear;
+    *   203:  OUTPUT SCAN FROM: Front;
+    *   204:  * Select: First;
+    *   205:  REPORTING: Individual;
+    *   206:  SHIFT: Undefined,0;
+    *   207:  MEASURES_COSTINGS: 0
+    *   208:  END_MEASURES_COSTINGS
+    *   209:
+    *   210:  END Bf_Recyc
+    *   211:
+    *   212:  Bf_Shelf
+    *   213:
+    *   214:  NAME OF BUFFER: Bf_Shelf;
+    *   215:  QUANTITY: 1;
+    *   216:  CAPACITY: 1000;
+    *   217:  DELAY MODE : None;
+    *   218:  INPUT POSITION: Rear;
+    *   219:  OUTPUT SCAN FROM: Front;
+    *   220:  * Select: First;
+    *   221:  REPORTING: Individual;
+    *   222:  SHIFT: Undefined,0;
+    *   223:  MEASURES_COSTINGS: 0
+    *   224:  END_MEASURES_COSTINGS
+    *   225:
+    *   226:  END Bf_Shelf
+    *   227:
+    *   228:  Bf_File
+    *   229:
+    *   230:  NAME OF BUFFER: Bf_File;
+    *   231:  QUANTITY: 1;
+    *   232:  CAPACITY: 1000;
+    *   233:  DELAY MODE : None;
+    *   234:  INPUT POSITION: Rear;
+    *   235:  OUTPUT SCAN FROM: Front;
+    *   236:  * Select: First;
+    *   237:  REPORTING: Individual;
+    *   238:  SHIFT: Undefined,0;
+    *   239:  MEASURES_COSTINGS: 0
+    *   240:  END_MEASURES_COSTINGS
+    *   241:
+    *   242:  END Bf_File
+    *   243:
+    *   244:  Bf_PC
+    *   245:
+    *   246:  NAME OF BUFFER: Bf_PC;
+    *   247:  QUANTITY: 1;
+    *   248:  CAPACITY: 1000;
+    *   249:  DELAY MODE : None;
+    *   250:  INPUT POSITION: Rear;
+    *   251:  OUTPUT SCAN FROM: Front;
+    *   252:  * Select: First;
+    *   253:  REPORTING: Individual;
+    *   254:  SHIFT: Undefined,0;
+    *   255:  MEASURES_COSTINGS: 0
+    *   256:  END_MEASURES_COSTINGS
+    *   257:
+    *   258:  END Bf_PC
+    *   259:
+    *   260:  Bf_Auto
+    *   261:
+    *   262:  NAME OF BUFFER: Bf_Auto;
+    *   263:  QUANTITY: 1;
+    *   264:  CAPACITY: 1000;
+    *   265:  DELAY MODE : None;
+    *   266:  INPUT POSITION: Rear;
+    *   267:  OUTPUT SCAN FROM: Front;
+    *   268:  * Select: First;
+    *   269:  REPORTING: Individual;
+    *   270:  SHIFT: Undefined,0;
+    *   271:  MEASURES_COSTINGS: 0
+    *   272:  END_MEASURES_COSTINGS
+    *   273:
+    *   274:  END Bf_Auto
+    *   275:
+    *   276:  Bf_Ctn
+    *   277:
+    *   278:  NAME OF BUFFER: Bf_Ctn;
+    *   279:  QUANTITY: 1;
+    *   280:  CAPACITY: 1000;
+    *   281:  DELAY MODE : None;
+    *   282:  INPUT POSITION: Rear;
+    *   283:  OUTPUT SCAN FROM: Front;
+    *   284:  * Select: First;
+    *   285:  REPORTING: Individual;
+    *   286:  SHIFT: Undefined,0;
+    *   287:  MEASURES_COSTINGS: 0
+    *   288:  END_MEASURES_COSTINGS
+    *   289:
+    *   290:  END Bf_Ctn
+    *   291:
+    *   292:  Bf_Pal
+    *   293:
+    *   294:  NAME OF BUFFER: Bf_Pal;
+    *   295:  QUANTITY: 1;
+    *   296:  CAPACITY: 1000;
+    *   297:  DELAY MODE : None;
+    *   298:  INPUT POSITION: Rear;
+    *   299:  OUTPUT SCAN FROM: Front;
+    *   300:  * Select: First;
+    *   301:  REPORTING: Individual;
+    *   302:  SHIFT: Undefined,0;
+    *   303:  MEASURES_COSTINGS: 0
+    *   304:  END_MEASURES_COSTINGS
+    *   305:
+    *   306:  END Bf_Pal
+    *   307:
+    *   308:  Bf_Drum
+    *   309:
+    *   310:  NAME OF BUFFER: Bf_Drum;
+    *   311:  QUANTITY: 1;
+    *   312:  CAPACITY: 1000;
+    *   313:  DELAY MODE : None;
+    *   314:  INPUT POSITION: Rear;
+    *   315:  OUTPUT SCAN FROM: Front;
+    *   316:  * Select: First;
+    *   317:  REPORTING: Individual;
+    *   318:  SHIFT: Undefined,0;
+    *   319:  MEASURES_COSTINGS: 0
+    *   320:  END_MEASURES_COSTINGS
+    *   321:
+    *   322:  END Bf_Drum
+    *   323:
+    *   324:  Bf_Count
+    *   325:
+    *   326:  NAME OF BUFFER: Bf_Count;
+    *   327:  QUANTITY: 1;
+    *   328:  CAPACITY: 1000;
+    *   329:  DELAY MODE : None;
+    *   330:  INPUT POSITION: Rear;
+    *   331:  OUTPUT SCAN FROM: Front;
+    *   332:  * Select: First;
+    *   333:  REPORTING: Individual;
+    *   334:  SHIFT: Undefined,0;
+    *   335:  MEASURES_COSTINGS: 0
+    *   336:  END_MEASURES_COSTINGS
+    *   337:
+    *   338:  END Bf_Count
+    *   339:
+    *   340:END SELECT
+    *   341:
+    *   342:END DETAIL
+    *   343:
+  END_PAGE
+
+  DESIGNER_PAGE : More Machines,More Machines,581
+    *     1:DESIGNER_WINDOW: RGB(228,225,97),RGB(0,64,128),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: More Machines,More Machines;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 151,wmf-emf,Man_Mac_Workstation_Pln.wmf,8,4;
+    *     9:Icon: 152,wmf-emf,Man_Mac_Workstation_Iso.wmf,8,7;
+    *    10:Icon: 153,wmf-emf,Man_Mac_Washer_Pln.wmf,8,4;
+    *    11:Icon: 154,wmf-emf,Man_Mac_Washer_Iso.wmf,8,6;
+    *    12:Icon: 157,wmf-emf,Man_Mac_Scales_Pln.wmf,8,5;
+    *    13:Icon: 158,wmf-emf,Man_Mac_Scales_Iso.wmf,6,8;
+    *    14:Icon: 173,wmf-emf,C:\Program Files\WITNESS 2008\Bitmaps\desk4.wmf,8,3;
+    *    15:Icon: 174,wmf-emf,Desk3D3.wmf,8,6;
+    *    16:Icon: 231,wmf-emf,Eng_Mac_Bandsaw_Pln.wmf,8,4;
+    *    17:Icon: 232,wmf-emf,Eng_Mac_Bandsaw_Iso.wmf,5,8;
+    *    18:Icon: 233,wmf-emf,Eng_Mac_CNC_Pln.wmf,6,8;
+    *    19:Icon: 234,wmf-emf,Eng_Mac_CNC_Iso.wmf,8,8;
+    *    20:Icon: 243,wmf-emf,Eng_Mac_Robotarm_Pln.wmf,8,4;
+    *    21:Icon: 244,wmf-emf,Eng_Mac_Robotarm_Iso.wmf,6,8;
+    *    22:Icon: 249,wmf-emf,Eng_Mac_SimpleLathe_Pln.wmf,8,1;
+    *    23:Icon: 250,wmf-emf,Eng_Mac_SimpleLathe_Iso.wmf,8,8;
+    *    24:Icon: 271,wmf-emf,F&D_Mac_FoodPackager_Pln.wmf,8,3;
+    *    25:Icon: 272,wmf-emf,F&D_Mac_FoodPackager_Iso.wmf,8,7;
+    *    26:Icon: 277,wmf-emf,F&D_Mac_MultiHeadWeigher_Pln.wmf,8,8;
+    *    27:Icon: 278,wmf-emf,F&D_Mac_MultiHeadWeigher_Iso.wmf,6,8;
+    *    28:Icon: 289,wmf-emf,Pha_Mac_Counter_Pln.wmf,8,6;
+    *    29:Icon: 290,wmf-emf,Pha_Mac_Counter_Iso.wmf,4,8;
+    *    30:Icon: 423,Monochrome,16,8;
+    *    31:    0111111111111110
+    *    32:    1111111111111111
+    *    33:    1111111111111111
+    *    34:    1111111111111111
+    *    35:    1111111111111111
+    *    36:    1111111111111111
+    *    37:    1111111111111111
+    *    38:    0111111111111110
+    *    39:Icon: 474,Color,16,16;
+    *    40:    8888888888888888
+    *    41:    888888CCCC888888
+    *    42:    88888CEEEEC88888
+    *    43:    8888CEECCEEC8888
+    *    44:    888CEEECCEEEC888
+    *    45:    888CEEEEEEEEC888
+    *    46:    888CECCEECCEC888
+    *    47:    888CEEEEEEEEC888
+    *    48:    888CECCCEEEEC888
+    *    49:    888CEEEEEEEEC888
+    *    50:    888CECCCCCEEC888
+    *    51:    888CEEEEEEEEC888
+    *    52:    888CECCCCCCEC888
+    *    53:    888CEEEEEEEEC888
+    *    54:    888CCCCCCCCCC888
+    *    55:    8888888888888888
+    *    56:
+    *    57:END_ICON_DEFINITIONS
+    *    58:
+    *    59:
+    *    60:MEASURES: 0
+    *    61:END_MEASURES
+    *    62:DEFINE
+    *    63:
+    *    64:  MACHINE: Mc_Bench,1,Single,0,0;
+    *    65:  MACHINE: Mc_Robot,1,Single,0,0;
+    *    66:  MACHINE: Mc_CNC,1,Single,0,0;
+    *    67:  MACHINE: Mc_Saw,1,Single,0,0;
+    *    68:  MACHINE: Mc_Lathe,1,Single,0,0;
+    *    69:  MACHINE: Mc_Wash,1,Single,0,0;
+    *    70:  MACHINE: Mc_Weigh,1,Single,0,0;
+    *    71:  MACHINE: Mc_Desk,1,Single,0,0;
+    *    72:  MACHINE: Mc_Multi,1,Single,0,0;
+    *    73:  MACHINE: Mc_Wrap,1,Single,0,0;
+    *    74:  MACHINE: Mc_Count,1,Single,0,0;
+    *    75:  ATTRIBUTE: MacAttR,1,Real,0;
+    *    76:
+    *    77:END DEFINE
+    *    78:
+    *    79:
+    *    80:DISPLAY
+    *    81:  DESIGNER_ICON: Mc_Bench,RGB(255,255,255),152,14,3,0,0,0,0;
+    *    82:  DESIGNER_ICON: Mc_Robot,RGB(255,255,255),244,78,2,0,0,0,0;
+    *    83:  DESIGNER_ICON: Mc_CNC,RGB(255,255,255),234,134,2,0,0,0,0;
+    *    84:  DESIGNER_ICON: Mc_Saw,RGB(255,255,255),232,200,2,0,0,0,0;
+    *    85:  DESIGNER_ICON: Mc_Lathe,RGB(255,255,255),250,254,2,0,0,0,0;
+    *    86:  DESIGNER_ICON: Mc_Wash,RGB(255,255,255),154,314,5,0,0,0,0;
+    *    87:  DESIGNER_ICON: Mc_Weigh,RGB(255,255,255),158,378,2,0,0,0,0;
+    *    88:  DESIGNER_ICON: Mc_Desk,RGB(255,255,255),174,434,5,0,0,0,0;
+    *    89:  DESIGNER_ICON: Mc_Multi,RGB(255,255,255),278,498,2,0,0,0,0;
+    *    90:  DESIGNER_ICON: Mc_Wrap,RGB(255,255,255),272,554,3,0,0,0,0;
+    *    91:  DESIGNER_ICON: Mc_Count,RGB(255,255,255),290,622,2,0,0,0,0;
+    *    92:  DESIGNER_ICON: MacAttR,RGB(255,255,255),474,22,69,0,0,0,0;
+    *    93:SELECT
+    *    94:
+    *    95:  Mc_Bench
+    *    96:
+    *    97:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    98:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),151,112,57,6,5.5,0,0,0,0,3,dg-ic-Workstation:{71446931-77B4-4020-B77F-0854369CD8E3}, ,0,-1,-1,-1,0,0,0;
+    *    99:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,100,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   100:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,133,48,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   101:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   102:
+    *   103:  END Mc_Bench
+    *   104:
+    *   105:  Mc_Robot
+    *   106:
+    *   107:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   108:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),243,88,56,10.75,11.5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   109:  PART: #13,Part Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,160,80,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   110:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,136,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   111:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   112:
+    *   113:  END Mc_Robot
+    *   114:
+    *   115:  Mc_CNC
+    *   116:
+    *   117:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   118:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),233,96,56,9.33333333333,7,0,0,0,0,0,dg-ic-CNC:{DD6E7F42-89EC-4C2E-866C-0E74ED758662}, ,1,-1,-1,-1,0,0,0;
+    *   119:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,104,112,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   120:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,128,112,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   121:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,112,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   122:
+    *   123:  END Mc_CNC
+    *   124:
+    *   125:  Mc_Saw
+    *   126:
+    *   127:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   128:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),231,112,56,5.625,7,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   129:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,104,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   130:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,152,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   131:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   132:
+    *   133:  END Mc_Saw
+    *   134:
+    *   135:  Mc_Lathe
+    *   136:
+    *   137:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   138:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),249,88,64,9,16,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   139:  PART: #13,Part Queue,Member,Up,RGB(139,0,0),RGB(210,180,140),0,8,1,65535,112,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   140:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),8,0,1,65535,144,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   141:  MACHINE ICON: #13,Status Icon,Member,Status,423,120,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   142:
+    *   143:  END Mc_Lathe
+    *   144:
+    *   145:  Mc_Wash
+    *   146:
+    *   147:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   148:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),153,96,56,9.5,9.5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   149:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,152,69,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   150:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,128,48,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   151:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   152:
+    *   153:  END Mc_Wash
+    *   154:
+    *   155:  Mc_Weigh
+    *   156:
+    *   157:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   158:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),157,106,61,4,4.6,0,0,0,0,0, , ,1,-1,-1,-1,0,90,0;
+    *   159:  PART: #13,Part Queue,Member,Down,RGB(139,0,0),RGB(210,180,140),0,-8,2,65535,116,72,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   160:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,130,58,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   161:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,56,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   162:
+    *   163:  END Mc_Weigh
+    *   164:
+    *   165:  Mc_Desk
+    *   166:
+    *   167:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   168:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),173,113,57,3,4,0,0,0,0,3,dg-ic-Deskworkon:{9237CA76-AD87-4E40-BCFC-99450267576D}, ,0,-1,-1,-1,0,0,0;
+    *   169:  PART: #13,Part Queue,Member,Up,RGB(139,0,0),RGB(210,180,140),0,8,2,65535,104,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   170:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,136,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   171:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   172:
+    *   173:  END Mc_Desk
+    *   174:
+    *   175:  Mc_Multi
+    *   176:
+    *   177:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,144,48,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   178:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),277,144,80,5,5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   179:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,144,72,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   180:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,176,72,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   181:  MACHINE ICON: #13,Status Icon,Member,Status,423,152,64,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   182:
+    *   183:  END Mc_Multi
+    *   184:
+    *   185:  Mc_Wrap
+    *   186:
+    *   187:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   188:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),271,87,54,10.75,14,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   189:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,104,48,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   190:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,144,48,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   191:  MACHINE ICON: #13,Status Icon,Member,Status,423,120,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   192:
+    *   193:  END Mc_Wrap
+    *   194:
+    *   195:  Mc_Count
+    *   196:
+    *   197:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,104,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   198:  MACHINE ICON: #13,Main Icon,Member,RGB(255,255,255),289,104,56,4.5,5.16666666667,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   199:  PART: #13,Part Queue,Member,Right,RGB(139,0,0),RGB(210,180,140),-16,0,2,65535,114,69,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   200:  LABOR: #13,Labor Queue,Member,Left,RGB(139,0,0),RGB(210,180,140),16,0,2,65535,144,56,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   201:  MACHINE ICON: #13,Status Icon,Member,Status,423,112,48,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+    *   202:
+    *   203:  END Mc_Count
+    *   204:
+    *   205:  MacAttR
+    *   206:
+    *   207:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,102,43,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   208:  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+    *   209:
+    *   210:  END MacAttR
+    *   211:
+    *   212:END SELECT
+    *   213:
+    *   214:END DISPLAY
+    *   215:
+    *   216:DETAIL
+    *   217:SELECT
+    *   218:
+    *   219:  Mc_Bench
+    *   220:
+    *   221:  NAME OF MACHINE: Mc_Bench;
+    *   222:  QUANTITY: 1;
+    *   223:  TYPE: Single;
+    *   224:  PRIORITY: Lowest;
+    *   225:  LABOR:
+    *   226:    Cycle: None;
+    *   227:  END
+    *   228:  DISCRETE LINKS :
+    *   229:         Fill: None
+    *   230:  END
+    *   231:  DISCRETE LINKS :
+    *   232:         Empty: None
+    *   233:  END
+    *   234:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   235:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   236:  BREAKDOWN ENABLED : Yes;
+    *   237:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   238:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   239:  MACHINE SETUP ENABLED : Yes;
+    *   240:  CYCLE TIME: Undefined;
+    *   241:  INPUT RULE: Wait;
+    *   242:  OUTPUT RULE: Wait;
+    *   243:  Output_From: Front;
+    *   244:  REPORTING: Individual;
+    *   245:  SHIFT: Undefined,0,0;
+    *   246:  MEASURES_COSTINGS: 0
+    *   247:  END_MEASURES_COSTINGS
+    *   248:
+    *   249:  END Mc_Bench
+    *   250:
+    *   251:  Mc_Robot
+    *   252:
+    *   253:  NAME OF MACHINE: Mc_Robot;
+    *   254:  QUANTITY: 1;
+    *   255:  TYPE: Single;
+    *   256:  PRIORITY: Lowest;
+    *   257:  LABOR:
+    *   258:    Cycle: None;
+    *   259:  END
+    *   260:  DISCRETE LINKS :
+    *   261:         Fill: None
+    *   262:  END
+    *   263:  DISCRETE LINKS :
+    *   264:         Empty: None
+    *   265:  END
+    *   266:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   267:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   268:  BREAKDOWN ENABLED : Yes;
+    *   269:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   270:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   271:  MACHINE SETUP ENABLED : Yes;
+    *   272:  CYCLE TIME: Undefined;
+    *   273:  INPUT RULE: Wait;
+    *   274:  OUTPUT RULE: Wait;
+    *   275:  Output_From: Front;
+    *   276:  REPORTING: Individual;
+    *   277:  SHIFT: Undefined,0,0;
+    *   278:  MEASURES_COSTINGS: 0
+    *   279:  END_MEASURES_COSTINGS
+    *   280:
+    *   281:  END Mc_Robot
+    *   282:
+    *   283:  Mc_CNC
+    *   284:
+    *   285:  NAME OF MACHINE: Mc_CNC;
+    *   286:  QUANTITY: 1;
+    *   287:  TYPE: Single;
+    *   288:  PRIORITY: Lowest;
+    *   289:  LABOR:
+    *   290:    Cycle: None;
+    *   291:  END
+    *   292:  DISCRETE LINKS :
+    *   293:         Fill: None
+    *   294:  END
+    *   295:  DISCRETE LINKS :
+    *   296:         Empty: None
+    *   297:  END
+    *   298:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   299:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   300:  BREAKDOWN ENABLED : Yes;
+    *   301:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   302:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   303:  MACHINE SETUP ENABLED : Yes;
+    *   304:  CYCLE TIME: Undefined;
+    *   305:  INPUT RULE: Wait;
+    *   306:  OUTPUT RULE: Wait;
+    *   307:  Output_From: Front;
+    *   308:  REPORTING: Individual;
+    *   309:  SHIFT: Undefined,0,0;
+    *   310:  MEASURES_COSTINGS: 0
+    *   311:  END_MEASURES_COSTINGS
+    *   312:
+    *   313:  END Mc_CNC
+    *   314:
+    *   315:  Mc_Saw
+    *   316:
+    *   317:  NAME OF MACHINE: Mc_Saw;
+    *   318:  QUANTITY: 1;
+    *   319:  TYPE: Single;
+    *   320:  PRIORITY: Lowest;
+    *   321:  LABOR:
+    *   322:    Cycle: None;
+    *   323:  END
+    *   324:  DISCRETE LINKS :
+    *   325:         Fill: None
+    *   326:  END
+    *   327:  DISCRETE LINKS :
+    *   328:         Empty: None
+    *   329:  END
+    *   330:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   331:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   332:  BREAKDOWN ENABLED : Yes;
+    *   333:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   334:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   335:  MACHINE SETUP ENABLED : Yes;
+    *   336:  CYCLE TIME: Undefined;
+    *   337:  INPUT RULE: Wait;
+    *   338:  OUTPUT RULE: Wait;
+    *   339:  Output_From: Front;
+    *   340:  REPORTING: Individual;
+    *   341:  SHIFT: Undefined,0,0;
+    *   342:  MEASURES_COSTINGS: 0
+    *   343:  END_MEASURES_COSTINGS
+    *   344:
+    *   345:  END Mc_Saw
+    *   346:
+    *   347:  Mc_Lathe
+    *   348:
+    *   349:  NAME OF MACHINE: Mc_Lathe;
+    *   350:  QUANTITY: 1;
+    *   351:  TYPE: Single;
+    *   352:  PRIORITY: Lowest;
+    *   353:  LABOR:
+    *   354:    Cycle: None;
+    *   355:  END
+    *   356:  DISCRETE LINKS :
+    *   357:         Fill: None
+    *   358:  END
+    *   359:  DISCRETE LINKS :
+    *   360:         Empty: None
+    *   361:  END
+    *   362:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   363:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   364:  BREAKDOWN ENABLED : Yes;
+    *   365:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   366:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   367:  MACHINE SETUP ENABLED : Yes;
+    *   368:  CYCLE TIME: Undefined;
+    *   369:  INPUT RULE: Wait;
+    *   370:  OUTPUT RULE: Wait;
+    *   371:  Output_From: Front;
+    *   372:  REPORTING: Individual;
+    *   373:  SHIFT: Undefined,0,0;
+    *   374:  MEASURES_COSTINGS: 0
+    *   375:  END_MEASURES_COSTINGS
+    *   376:
+    *   377:  END Mc_Lathe
+    *   378:
+    *   379:  Mc_Wash
+    *   380:
+    *   381:  NAME OF MACHINE: Mc_Wash;
+    *   382:  QUANTITY: 1;
+    *   383:  TYPE: Single;
+    *   384:  PRIORITY: Lowest;
+    *   385:  LABOR:
+    *   386:    Cycle: None;
+    *   387:  END
+    *   388:  DISCRETE LINKS :
+    *   389:         Fill: None
+    *   390:  END
+    *   391:  DISCRETE LINKS :
+    *   392:         Empty: None
+    *   393:  END
+    *   394:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   395:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   396:  BREAKDOWN ENABLED : Yes;
+    *   397:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   398:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   399:  MACHINE SETUP ENABLED : Yes;
+    *   400:  CYCLE TIME: Undefined;
+    *   401:  INPUT RULE: Wait;
+    *   402:  OUTPUT RULE: Wait;
+    *   403:  Output_From: Front;
+    *   404:  REPORTING: Individual;
+    *   405:  SHIFT: Undefined,0,0;
+    *   406:  MEASURES_COSTINGS: 0
+    *   407:  END_MEASURES_COSTINGS
+    *   408:
+    *   409:  END Mc_Wash
+    *   410:
+    *   411:  Mc_Weigh
+    *   412:
+    *   413:  NAME OF MACHINE: Mc_Weigh;
+    *   414:  QUANTITY: 1;
+    *   415:  TYPE: Single;
+    *   416:  PRIORITY: Lowest;
+    *   417:  LABOR:
+    *   418:    Cycle: None;
+    *   419:  END
+    *   420:  DISCRETE LINKS :
+    *   421:         Fill: None
+    *   422:  END
+    *   423:  DISCRETE LINKS :
+    *   424:         Empty: None
+    *   425:  END
+    *   426:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   427:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   428:  BREAKDOWN ENABLED : Yes;
+    *   429:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   430:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   431:  MACHINE SETUP ENABLED : Yes;
+    *   432:  CYCLE TIME: Undefined;
+    *   433:  INPUT RULE: Wait;
+    *   434:  OUTPUT RULE: Wait;
+    *   435:  Output_From: Front;
+    *   436:  REPORTING: Individual;
+    *   437:  SHIFT: Undefined,0,0;
+    *   438:  MEASURES_COSTINGS: 0
+    *   439:  END_MEASURES_COSTINGS
+    *   440:
+    *   441:  END Mc_Weigh
+    *   442:
+    *   443:  Mc_Desk
+    *   444:
+    *   445:  NAME OF MACHINE: Mc_Desk;
+    *   446:  QUANTITY: 1;
+    *   447:  TYPE: Single;
+    *   448:  PRIORITY: Lowest;
+    *   449:  LABOR:
+    *   450:    Cycle: None;
+    *   451:  END
+    *   452:  DISCRETE LINKS :
+    *   453:         Fill: None
+    *   454:  END
+    *   455:  DISCRETE LINKS :
+    *   456:         Empty: None
+    *   457:  END
+    *   458:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   459:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   460:  BREAKDOWN ENABLED : Yes;
+    *   461:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   462:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   463:  MACHINE SETUP ENABLED : Yes;
+    *   464:  CYCLE TIME: Undefined;
+    *   465:  INPUT RULE: Wait;
+    *   466:  OUTPUT RULE: Wait;
+    *   467:  Output_From: Front;
+    *   468:  REPORTING: Individual;
+    *   469:  SHIFT: Undefined,0,0;
+    *   470:  MEASURES_COSTINGS: 0
+    *   471:  END_MEASURES_COSTINGS
+    *   472:
+    *   473:  END Mc_Desk
+    *   474:
+    *   475:  Mc_Multi
+    *   476:
+    *   477:  NAME OF MACHINE: Mc_Multi;
+    *   478:  QUANTITY: 1;
+    *   479:  TYPE: Single;
+    *   480:  PRIORITY: Lowest;
+    *   481:  LABOR:
+    *   482:    Cycle: None;
+    *   483:  END
+    *   484:  DISCRETE LINKS :
+    *   485:         Fill: None
+    *   486:  END
+    *   487:  DISCRETE LINKS :
+    *   488:         Empty: None
+    *   489:  END
+    *   490:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   491:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   492:  BREAKDOWN ENABLED : Yes;
+    *   493:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   494:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   495:  MACHINE SETUP ENABLED : Yes;
+    *   496:  CYCLE TIME: Undefined;
+    *   497:  INPUT RULE: Wait;
+    *   498:  OUTPUT RULE: Wait;
+    *   499:  Output_From: Front;
+    *   500:  REPORTING: Individual;
+    *   501:  SHIFT: Undefined,0,0;
+    *   502:  MEASURES_COSTINGS: 0
+    *   503:  END_MEASURES_COSTINGS
+    *   504:
+    *   505:  END Mc_Multi
+    *   506:
+    *   507:  Mc_Wrap
+    *   508:
+    *   509:  NAME OF MACHINE: Mc_Wrap;
+    *   510:  QUANTITY: 1;
+    *   511:  TYPE: Single;
+    *   512:  PRIORITY: Lowest;
+    *   513:  LABOR:
+    *   514:    Cycle: None;
+    *   515:  END
+    *   516:  DISCRETE LINKS :
+    *   517:         Fill: None
+    *   518:  END
+    *   519:  DISCRETE LINKS :
+    *   520:         Empty: None
+    *   521:  END
+    *   522:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   523:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   524:  BREAKDOWN ENABLED : Yes;
+    *   525:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   526:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   527:  MACHINE SETUP ENABLED : Yes;
+    *   528:  CYCLE TIME: Undefined;
+    *   529:  INPUT RULE: Wait;
+    *   530:  OUTPUT RULE: Wait;
+    *   531:  Output_From: Front;
+    *   532:  REPORTING: Individual;
+    *   533:  SHIFT: Undefined,0,0;
+    *   534:  MEASURES_COSTINGS: 0
+    *   535:  END_MEASURES_COSTINGS
+    *   536:
+    *   537:  END Mc_Wrap
+    *   538:
+    *   539:  Mc_Count
+    *   540:
+    *   541:  NAME OF MACHINE: Mc_Count;
+    *   542:  QUANTITY: 1;
+    *   543:  TYPE: Single;
+    *   544:  PRIORITY: Lowest;
+    *   545:  LABOR:
+    *   546:    Cycle: None;
+    *   547:  END
+    *   548:  DISCRETE LINKS :
+    *   549:         Fill: None
+    *   550:  END
+    *   551:  DISCRETE LINKS :
+    *   552:         Empty: None
+    *   553:  END
+    *   554:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   555:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   556:  BREAKDOWN ENABLED : Yes;
+    *   557:  MACHINE SETUP INTERVAL FACTOR: Undefined;
+    *   558:  MACHINE SETUP DURATION FACTOR: Undefined;
+    *   559:  MACHINE SETUP ENABLED : Yes;
+    *   560:  CYCLE TIME: Undefined;
+    *   561:  INPUT RULE: Wait;
+    *   562:  OUTPUT RULE: Wait;
+    *   563:  Output_From: Front;
+    *   564:  REPORTING: Individual;
+    *   565:  SHIFT: Undefined,0,0;
+    *   566:  MEASURES_COSTINGS: 0
+    *   567:  END_MEASURES_COSTINGS
+    *   568:
+    *   569:  END Mc_Count
+    *   570:
+    *   571:  MacAttR
+    *   572:
+    *   573:  NAME OF ATTRIBUTE: MacAttR;
+    *   574:  QUANTITY: 1;
+    *   575:
+    *   576:  END MacAttR
+    *   577:
+    *   578:END SELECT
+    *   579:
+    *   580:END DETAIL
+    *   581:
+  END_PAGE
+
+  DESIGNER_PAGE : More Labor,More Labor,276
+    *     1:DESIGNER_WINDOW: RGB(228,225,97),RGB(0,64,128),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: More Labor,More Labor;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 31,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Maninsuit.wmf,2,8;
+    *     9:Icon: 33,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Lady.wmf,2,8;
+    *    10:Icon: 38,wmf-emf,PersonGreen_Iso.wmf,2,8;
+    *    11:Icon: 40,wmf-emf,ManLabcoat2.wmf,2,8;
+    *    12:Icon: 92,wmf-emf,Gen_Pt_FlatbedTruck_Iso.wmf,8,5;
+    *    13:Icon: 94,wmf-emf,Gen_Pt_Van_Iso.wmf,8,7;
+    *    14:Icon: 100,wmf-emf,O&G_Pt_LNGShip_Iso.wmf,8,5;
+    *    15:Icon: 108,wmf-emf,Gen_Pt_Trolley_Iso.wmf,6,8;
+    *    16:Icon: 196,wmf-emf,Man_Vh_SimpleForklift_Iso.wmf,7,8;
+    *    17:Icon: 200,wmf-emf,Man_Vh_MiniTruck_Iso.wmf,8,8;
+    *    18:Icon: 474,Color,16,16;
+    *    19:    8888888888888888
+    *    20:    888888CCCC888888
+    *    21:    88888CEEEEC88888
+    *    22:    8888CEECCEEC8888
+    *    23:    888CEEECCEEEC888
+    *    24:    888CEEEEEEEEC888
+    *    25:    888CECCEECCEC888
+    *    26:    888CEEEEEEEEC888
+    *    27:    888CECCCEEEEC888
+    *    28:    888CEEEEEEEEC888
+    *    29:    888CECCCCCEEC888
+    *    30:    888CEEEEEEEEC888
+    *    31:    888CECCCCCCEC888
+    *    32:    888CEEEEEEEEC888
+    *    33:    888CCCCCCCCCC888
+    *    34:    8888888888888888
+    *    35:
+    *    36:END_ICON_DEFINITIONS
+    *    37:
+    *    38:
+    *    39:MEASURES: 0
+    *    40:END_MEASURES
+    *    41:DEFINE
+    *    42:
+    *    43:  LABOR: Lb_White,1;
+    *    44:  LABOR: Lb_Green,1;
+    *    45:  LABOR: Lb_Suit,1;
+    *    46:  LABOR: Lb_Lady,1;
+    *    47:  LABOR: Lb_FLT,1;
+    *    48:  LABOR: Lb_Trol,1;
+    *    49:  LABOR: Lb_Trk,1;
+    *    50:  LABOR: Lb_Van,1;
+    *    51:  LABOR: Lb_Flat,1;
+    *    52:  LABOR: Lb_Ship,1;
+    *    53:  ATTRIBUTE: LabAttR,1,Real,0;
+    *    54:
+    *    55:END DEFINE
+    *    56:
+    *    57:
+    *    58:DISPLAY
+    *    59:  DESIGNER_ICON: Lb_White,RGB(255,255,255),40,26,2,0,0,0,0;
+    *    60:  DESIGNER_ICON: Lb_Green,RGB(255,255,255),38,86,2,0,0,0,0;
+    *    61:  DESIGNER_ICON: Lb_Suit,RGB(255,255,255),31,146,2,0,0,0,0;
+    *    62:  DESIGNER_ICON: Lb_Lady,RGB(255,255,255),33,206,2,0,0,0,0;
+    *    63:  DESIGNER_ICON: Lb_FLT,RGB(255,255,255),196,256,2,0,0,0,0;
+    *    64:  DESIGNER_ICON: Lb_Trol,RGB(255,255,255),108,318,2,0,0,0,0;
+    *    65:  DESIGNER_ICON: Lb_Trk,RGB(255,255,255),200,374,2,0,0,0,0;
+    *    66:  DESIGNER_ICON: Lb_Van,RGB(255,255,255),94,434,3,0,0,0,0;
+    *    67:  DESIGNER_ICON: Lb_Flat,RGB(255,255,255),92,494,7,0,0,0,0;
+    *    68:  DESIGNER_ICON: Lb_Ship,RGB(255,255,255),100,554,7,0,0,0,0;
+    *    69:  DESIGNER_ICON: LabAttR,RGB(255,255,255),474,622,9,0,0,0,0;
+    *    70:SELECT
+    *    71:
+    *    72:  Lb_White
+    *    73:
+    *    74:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    75:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,2,65535,64,40,2;
+    *    76:  STYLE: Icon,6,39,1,1,180,0,0,0, ,1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(139,0,0);
+    *    77:
+    *    78:  END Lb_White
+    *    79:
+    *    80:  Lb_Green
+    *    81:
+    *    82:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,136,16,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    83:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,2,65535,136,32,2;
+    *    84:  STYLE: Icon,6,37,1,1,180,0,0,0, ,1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(139,0,0);
+    *    85:
+    *    86:  END Lb_Green
+    *    87:
+    *    88:  Lb_Suit
+    *    89:
+    *    90:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    91:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,2,65535,64,40,2;
+    *    92:  STYLE: Icon,6,32,1,1,180,0,0,0, ,1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(139,0,0);
+    *    93:
+    *    94:  END Lb_Suit
+    *    95:
+    *    96:  Lb_Lady
+    *    97:
+    *    98:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    99:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,2,65535,64,40,2;
+    *   100:  STYLE: Icon,6,34,1,1,180,0,0,0, ,1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   101:
+    *   102:  END Lb_Lady
+    *   103:
+    *   104:  Lb_FLT
+    *   105:
+    *   106:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   107:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,3,65535,64,40,2;
+    *   108:  STYLE: Icon,6,195,1,1,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   109:
+    *   110:  END Lb_FLT
+    *   111:
+    *   112:  Lb_Trol
+    *   113:
+    *   114:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   115:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,2,65535,80,48,2;
+    *   116:  STYLE: Icon,6,107,1,1,90,0,0,0, ,1,-1,-1,-1,0,-90,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   117:
+    *   118:  END Lb_Trol
+    *   119:
+    *   120:  Lb_Trk
+    *   121:
+    *   122:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   123:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,4,65535,64,40,2;
+    *   124:  STYLE: Icon,6,199,1,1,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   125:
+    *   126:  END Lb_Trk
+    *   127:
+    *   128:  Lb_Van
+    *   129:
+    *   130:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   131:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,6,65535,48,56,2;
+    *   132:  STYLE: Icon,6,93,1,1,90,0,0,0,dg-pt-Van:{F9C28C63-7C99-4CEB-91E2-77F491E18165},1,-1,-1,-1,0,-90,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   133:
+    *   134:  END Lb_Van
+    *   135:
+    *   136:  Lb_Flat
+    *   137:
+    *   138:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   139:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,6,65535,48,56,2;
+    *   140:  STYLE: Icon,6,91,1,1,90,0,0,0, ,1,-1,-1,-1,0,-90,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   141:
+    *   142:  END Lb_Flat
+    *   143:
+    *   144:  Lb_Ship
+    *   145:
+    *   146:  NAME: #13,Name,Group,-13,RGB(0,0,139),RGB(140,180,210),2,64,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   147:  IDLE OPERATORS: #13,Idle,Group,Up,RGB(139,0,0),RGB(210,180,140),0,8,12,65535,24,80,2;
+    *   148:  STYLE: Icon,6,99,1,1,90,0,0,0, ,1,-1,-1,-1,0,-90,0, ,RGB(139,0,0),RGB(139,0,0);
+    *   149:
+    *   150:  END Lb_Ship
+    *   151:
+    *   152:  LabAttR
+    *   153:
+    *   154:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,147,57,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   155:  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+    *   156:
+    *   157:  END LabAttR
+    *   158:
+    *   159:END SELECT
+    *   160:
+    *   161:END DISPLAY
+    *   162:
+    *   163:DETAIL
+    *   164:SELECT
+    *   165:
+    *   166:  Lb_White
+    *   167:
+    *   168:  NAME OF LABOR: Lb_White;
+    *   169:  QUANTITY no shift: 1;
+    *   170:  REPORTING: Group;
+    *   171:  MEASURES_COSTINGS: 0
+    *   172:  END_MEASURES_COSTINGS
+    *   173:
+    *   174:  END Lb_White
+    *   175:
+    *   176:  Lb_Green
+    *   177:
+    *   178:  NAME OF LABOR: Lb_Green;
+    *   179:  QUANTITY no shift: 1;
+    *   180:  REPORTING: Group;
+    *   181:  MEASURES_COSTINGS: 0
+    *   182:  END_MEASURES_COSTINGS
+    *   183:
+    *   184:  END Lb_Green
+    *   185:
+    *   186:  Lb_Suit
+    *   187:
+    *   188:  NAME OF LABOR: Lb_Suit;
+    *   189:  QUANTITY no shift: 1;
+    *   190:  REPORTING: Group;
+    *   191:  MEASURES_COSTINGS: 0
+    *   192:  END_MEASURES_COSTINGS
+    *   193:
+    *   194:  END Lb_Suit
+    *   195:
+    *   196:  Lb_Lady
+    *   197:
+    *   198:  NAME OF LABOR: Lb_Lady;
+    *   199:  QUANTITY no shift: 1;
+    *   200:  REPORTING: Group;
+    *   201:  MEASURES_COSTINGS: 0
+    *   202:  END_MEASURES_COSTINGS
+    *   203:
+    *   204:  END Lb_Lady
+    *   205:
+    *   206:  Lb_FLT
+    *   207:
+    *   208:  NAME OF LABOR: Lb_FLT;
+    *   209:  QUANTITY no shift: 1;
+    *   210:  REPORTING: Group;
+    *   211:  MEASURES_COSTINGS: 0
+    *   212:  END_MEASURES_COSTINGS
+    *   213:
+    *   214:  END Lb_FLT
+    *   215:
+    *   216:  Lb_Trol
+    *   217:
+    *   218:  NAME OF LABOR: Lb_Trol;
+    *   219:  QUANTITY no shift: 1;
+    *   220:  REPORTING: Group;
+    *   221:  MEASURES_COSTINGS: 0
+    *   222:  END_MEASURES_COSTINGS
+    *   223:
+    *   224:  END Lb_Trol
+    *   225:
+    *   226:  Lb_Trk
+    *   227:
+    *   228:  NAME OF LABOR: Lb_Trk;
+    *   229:  QUANTITY no shift: 1;
+    *   230:  REPORTING: Group;
+    *   231:  MEASURES_COSTINGS: 0
+    *   232:  END_MEASURES_COSTINGS
+    *   233:
+    *   234:  END Lb_Trk
+    *   235:
+    *   236:  Lb_Van
+    *   237:
+    *   238:  NAME OF LABOR: Lb_Van;
+    *   239:  QUANTITY no shift: 1;
+    *   240:  REPORTING: Group;
+    *   241:  MEASURES_COSTINGS: 0
+    *   242:  END_MEASURES_COSTINGS
+    *   243:
+    *   244:  END Lb_Van
+    *   245:
+    *   246:  Lb_Flat
+    *   247:
+    *   248:  NAME OF LABOR: Lb_Flat;
+    *   249:  QUANTITY no shift: 1;
+    *   250:  REPORTING: Group;
+    *   251:  MEASURES_COSTINGS: 0
+    *   252:  END_MEASURES_COSTINGS
+    *   253:
+    *   254:  END Lb_Flat
+    *   255:
+    *   256:  Lb_Ship
+    *   257:
+    *   258:  NAME OF LABOR: Lb_Ship;
+    *   259:  QUANTITY no shift: 1;
+    *   260:  REPORTING: Group;
+    *   261:  MEASURES_COSTINGS: 0
+    *   262:  END_MEASURES_COSTINGS
+    *   263:
+    *   264:  END Lb_Ship
+    *   265:
+    *   266:  LabAttR
+    *   267:
+    *   268:  NAME OF ATTRIBUTE: LabAttR;
+    *   269:  QUANTITY: 1;
+    *   270:
+    *   271:  END LabAttR
+    *   272:
+    *   273:END SELECT
+    *   274:
+    *   275:END DETAIL
+    *   276:
+  END_PAGE
+
+  DESIGNER_PAGE : Transport,Transport,491
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Transport,Transport;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 11,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Machine5.wmf,8,2;
+    *     9:Icon: 461,Color,16,16;
+    *    10:    8888888888888888
+    *    11:    888888888888C888
+    *    12:    8888CCCCCCCCCC88
+    *    13:    888888888888C888
+    *    14:    888CCCC888888888
+    *    15:    888CE6C888888888
+    *    16:    888CCCC888888888
+    *    17:    8888CE8888888888
+    *    18:    8888CE8888888888
+    *    19:    8888CE8888888888
+    *    20:    88CCCCCCCCCCCC88
+    *    21:    8C666666666666C8
+    *    22:    8C6C66C66C66C6C8
+    *    23:    8C666666666666C8
+    *    24:    88CCCCCCCCCCCC88
+    *    25:    8888888888888888
+    *    26:Icon: 462,Color,16,16;
+    *    27:    8888888888888888
+    *    28:    88CC888888888888
+    *    29:    8C77C88888888888
+    *    30:    8C77C88888888888
+    *    31:    88CC888888888888
+    *    32:    888C888888888888
+    *    33:    888C888888888888
+    *    34:    888C888CCCCCC888
+    *    35:    888C888C8888C888
+    *    36:    888C888C8888C888
+    *    37:    888C888C8888C888
+    *    38:    888C888C8888CC88
+    *    39:    888CCCCC888C77C8
+    *    40:    88888888888C77C8
+    *    41:    888888888888CC88
+    *    42:    8888888888888888
+    *    43:Icon: 463,Color,16,16;
+    *    44:    8888888888888888
+    *    45:    8888888888882228
+    *    46:    8888888888882228
+    *    47:    8888888888882228
+    *    48:    8888888888888C88
+    *    49:    8888888888888C88
+    *    50:    8888888888888C88
+    *    51:    8888888888888C88
+    *    52:    8CCCCCCCCCCCCCC8
+    *    53:    8C666666666666C8
+    *    54:    8C6CCC6666CCC6C8
+    *    55:    8CCCCCC66CCCCCC8
+    *    56:    8CCC6CCCCCC6CCC8
+    *    57:    88CCCCC88CCCCC88
+    *    58:    888CCC8888CCC888
+    *    59:    8888888888888888
+    *    60:Icon: 464,Color,16,16;
+    *    61:    8888888888888888
+    *    62:    88CC88888888CC88
+    *    63:    88CC88888888CC88
+    *    64:    8EEEEEEEEEEEEEE8
+    *    65:    8EEEEEEEEEEEEEE8
+    *    66:    88CC88888888CC88
+    *    67:    88CC88888888CC88
+    *    68:    8EEEEEEEEEEEEEE8
+    *    69:    8EEEEEEEEEEEEEE8
+    *    70:    88CC88888888CC88
+    *    71:    88CC88888888CC88
+    *    72:    8EEEEEEEEEEEEEE8
+    *    73:    8EEEEEEEEEEEEEE8
+    *    74:    88CC88888888CC88
+    *    75:    88CC88888888CC88
+    *    76:    8888888888888888
+    *    77:Icon: 465,Color,16,16;
+    *    78:    8888888888888888
+    *    79:    88CC88888888CC88
+    *    80:    8C77C888888C77C8
+    *    81:    8C77CCCCCCCC77C8
+    *    82:    88CC888C8888CC88
+    *    83:    8888888C88888888
+    *    84:    8888888C88888888
+    *    85:    8888888C88888888
+    *    86:    8888888CC8888888
+    *    87:    888888888C888888
+    *    88:    888888C88C888888
+    *    89:    8888888CC8888888
+    *    90:    8888888888888888
+    *    91:    8888888888888888
+    *    92:    8888888888888888
+    *    93:    8888888888888888
+    *    94:Icon: 466,Color,16,16;
+    *    95:    8888888888888888
+    *    96:    8888888888888888
+    *    97:    8888888888888888
+    *    98:    8888888888888888
+    *    99:    888888CCC8888888
+    *   100:    88888C777C888888
+    *   101:    8888C77777C88888
+    *   102:    8CCCC77777CCCC88
+    *   103:    8888C77777C88888
+    *   104:    88888C777C888888
+    *   105:    888888CCC8888888
+    *   106:    8888888888888888
+    *   107:    8888888888888888
+    *   108:    8888888888888888
+    *   109:    8888888888888888
+    *   110:    8888888888888888
+    *   111:Icon: 467,Color,16,16;
+    *   112:    8888888888888888
+    *   113:    88CC888888888888
+    *   114:    8C77C88888888888
+    *   115:    8C77C88888888888
+    *   116:    88CCC88888888888
+    *   117:    88888C8888888888
+    *   118:    888888C888888888
+    *   119:    8888888C88888888
+    *   120:    88888888C8888888
+    *   121:    888888888C888888
+    *   122:    8888888888C88888
+    *   123:    88888888888CCC88
+    *   124:    88888888888C77C8
+    *   125:    88888888888C77C8
+    *   126:    888888888888CC88
+    *   127:    8888888888888888
+    *   128:Icon: 468,Color,16,16;
+    *   129:    8888888888888888
+    *   130:    88CC88888888CC88
+    *   131:    8C77C888888C77C8
+    *   132:    8C77CCCCCCCC77C8
+    *   133:    88CC88888888CC88
+    *   134:    888C88888888C888
+    *   135:    888C88888888C888
+    *   136:    888C88888888C888
+    *   137:    888C88888888C888
+    *   138:    888C88888888C888
+    *   139:    888C88888888C888
+    *   140:    88CC88888888CC88
+    *   141:    8C77CCCCCCCC77C8
+    *   142:    8C77C888888C77C8
+    *   143:    88CC88888888CC88
+    *   144:    8888888888888888
+    *   145:
+    *   146:END_ICON_DEFINITIONS
+    *   147:
+    *   148:
+    *   149:MEASURES: 0
+    *   150:END_MEASURES
+    *   151:DEFINE
+    *   152:
+    *   153:  CONVEYOR: Conveyor,1,Queuing,20;
+    *   154:  VEHICLE: Vehicles,1,1;
+    *   155:  TRACK: Tracks,1,10;
+    *   156:  P&F CARRIER: PFCarrier,1;
+    *   157:  P&F STATION: PFStation,1;
+    *   158:  P&F SECTION: PFSection,1;
+    *   159:  P&F NETWORK: PFNetwork,1;
+    *   160:  PATH: Path;
+    *   161:  CONVEYOR: ConvCont,1,Continuous_queuing,10.000;
+    *   162:
+    *   163:END DEFINE
+    *   164:
+    *   165:
+    *   166:DISPLAY
+    *   167:  DESIGNER_ICON: Conveyor,RGB(255,255,0),461,22,9,0,0,0,0;
+    *   168:  DESIGNER_ICON: Vehicles,RGB(255,255,255),463,202,9,0,0,0,0;
+    *   169:  DESIGNER_ICON: Tracks,RGB(255,255,255),464,262,9,0,0,0,0;
+    *   170:  DESIGNER_ICON: PFCarrier,RGB(255,255,255),465,322,9,0,0,0,0;
+    *   171:  DESIGNER_ICON: PFStation,RGB(255,255,255),466,382,9,0,0,0,0;
+    *   172:  DESIGNER_ICON: PFSection,RGB(255,255,255),467,442,9,0,0,0,0;
+    *   173:  DESIGNER_ICON: PFNetwork,RGB(255,255,255),468,502,9,0,0,0,0;
+    *   174:  DESIGNER_ICON: Path,RGB(255,255,255),462,142,9,0,0,0,0;
+    *   175:  DESIGNER_ICON: ConvCont,RGB(255,255,255),11,74,13,0,0,0,0;
+    *   176:SELECT
+    *   177:
+    *   178:  Conveyor
+    *   179:
+    *   180:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,160,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   181:  PATH DISPLAY: #13, Path, Member, RGB(128,128,128), RGB(192,192,192), 160, 64, 1, 1, 10, 1, 1, 8, 0, 0, 0, 1, 0, 1, -1.000000, 0, 0,                   ,                   , 1, -1, -1, -1, 0, 0, 0;
+    *   182:  Segment Count:  1;
+    *   183:      segment : 0.000000, 0.000000, 160.000000, 0.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *   184:  GAPS: 0,....,0,RGB(0,0,0),RGB(192,192,192),1,8,0,0,0,400,0,0,0,1,0,0,0,0,WITNESS;
+    *   185:
+    *   186:  END Conveyor
+    *   187:
+    *   188:  Vehicles
+    *   189:
+    *   190:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,124,67,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   191:  DEMAND LIST: #13,Demand List,Group,Up,RGB(128,0,0),RGB(0,0,0),0,8,16,All,136,116,2,8,400,0,WITNESS;
+    *   192:  TEXT: #13,Text,Group,124,90,RGB(128,0,0),RGB(0,0,0),2,-11,400,0,Arial,Demand List,0,0,0,0,0,0,3,2,1,34;
+    *   193:  STYLE: ICON,Status,19,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   194:
+    *   195:  END Vehicles
+    *   196:
+    *   197:  Tracks
+    *   198:
+    *   199:  LENGTH: 10;
+    *   200:  GAPS: 0,....,0,RGB(0,0,0),RGB(192,192,192),1,8,0,0,0,400,0,0,0,1,0,0,0,0,WITNESS;
+    *   201:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,184,96,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   202:  PATH DISPLAY: #13, Path, Member, RGB(128,128,128), RGB(192,192,192), 160, 128, 1, 2, 10, 1, 1, 8, 0, 0, 0, 1, 8, 1, -1.000000, 0, 0,                   ,                   , 1, -1, -1, -1, 0, 0, 0;
+    *   203:  Segment Count:  1;
+    *   204:      segment : 0.000000, 0.000000, 160.000000, 0.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *   205:
+    *   206:  END Tracks
+    *   207:
+    *   208:  PFCarrier
+    *   209:
+    *   210:  STYLE: PartLoadedIconUnloaded,Status,412,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   211:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,136,24,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   212:
+    *   213:  END PFCarrier
+    *   214:
+    *   215:  PFStation
+    *   216:
+    *   217:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,134,13,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   218:  CARRIER: #13,Carrier Queue,Member,Right,RGB(139,0,0),RGB(0,0,0),-24,0,3,65535,161,40,2,0, , ,1,-1,-1,-1,0,0,0;
+    *   219:
+    *   220:  END PFStation
+    *   221:
+    *   222:  PFSection
+    *   223:
+    *   224:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,144,46,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   225:  PATH DISPLAY: #13, Path, Member, RGB(127,127,127), RGB(0,0,0), 136, 88, 1, 2, 4, 1, 0, 1, 0, 0, 0, 1, 8, 1, -1.000000, 0, 0,                   ,                   , 1, -1, -1, -1, 0, 0, 0;
+    *   226:  Segment Count:  1;
+    *   227:      segment : 0.000000, 0.000000, 80.000000, 0.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *   228:
+    *   229:  END PFSection
+    *   230:
+    *   231:  PFNetwork
+    *   232:
+    *   233:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,208,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   234:
+    *   235:  END PFNetwork
+    *   236:
+    *   237:  Path
+    *   238:
+    *   239:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,171,73,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   240:  PATH DISPLAY: #13, Path, Group, RGB(128,128,128), RGB(0,0,0), 160, 112, 1, 2, 4, 1, 0, 1, 0 ,0, 0, 1, 8, 1, -1.000000, 0, 0, , , 1, -1, -1, -1, 0, 0, 0;
+    *   241:  Segment Count:  1;
+    *   242:      segment : 0.000000, 0.000000, 80.000000, 0.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *   243:
+    *   244:  END Path
+    *   245:
+    *   246:  ConvCont
+    *   247:
+    *   248:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(140,180,210),2,90,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   249:  PATH DISPLAY: #13, Path, Member, RGB(139,0,0), RGB(140,180,210), 91, 59, 1, 2, 12, 1, 1, 8, 0, 0, 0, 1, 0, 1, -1.000000, 0, 0,                   ,                   , 1, -1, -1, -1, 0, 0, 0;
+    *   250:  Segment Count:  1;
+    *   251:      segment : 0.000000, 0.000000, 79.000000, 0.000000, 0, 0.000000, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000;
+    *   252:
+    *   253:  END ConvCont
+    *   254:
+    *   255:END SELECT
+    *   256:
+    *   257:END DISPLAY
+    *   258:
+    *   259:DETAIL
+    *   260:SELECT
+    *   261:
+    *   262:  Conveyor
+    *   263:
+    *   264:  NAME OF CONVEYOR: Conveyor;
+    *   265:  QUANTITY: 1;
+    *   266:  TYPE: Queuing;
+    *   267:  PART LENGTH: 20;
+    *   268:  MAX CAPACITY: 20;
+    *   269:  INPUT RULE: Wait;
+    *   270:  OUTPUT RULE: Wait;
+    *   271:  CYCLE TIME: Undefined;
+    *   272:  BREAKDOWNS: No;
+    *   273:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   274:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   275:  BREAKDOWN ENABLED : Yes;
+    *   276:  PRIORITY: Lowest;
+    *   277:  LABOR:
+    *   278:    Repair: None;
+    *   279:  END
+    *   280:  REPORTING: Individual;
+    *   281:  SHIFT: Undefined;
+    *   282:  RESTART DELAY: Undefined;
+    *   283:
+    *   284:  MEASURES_COSTINGS: 0
+    *   285:  END_MEASURES_COSTINGS
+    *   286:
+    *   287:  END Conveyor
+    *   288:
+    *   289:  Vehicles
+    *   290:
+    *   291:  NAME OF VEHICLE: Vehicles;
+    *   292:  QUANTITY: 1;
+    *   293:  CAPACITY: 1;
+    *   294:  SPEED: * unloaded: Undefined;
+    *   295:         * loaded  : Undefined;
+    *   296:  TIME DELAY: * start: Undefined;
+    *   297:              * stop : Undefined;
+    *   298:  OUTPUT RULE: Wait;
+    *   299:  REPORTING: Individual;
+    *   300:  SHIFT: Undefined;
+    *   301:  CONTINUE JOB: No;
+    *   302:  COSTINGS
+    *   303:    FIXED COST : -1, Undefined
+    *   304:    BUSY TIME COST : -1, Undefined
+    *   305:    IDLE TIME COST : -1, Undefined
+    *   306:    PER OPERATION COST : Undefined
+    *   307:  END COSTINGS
+    *   308:
+    *   309:  END Vehicles
+    *   310:
+    *   311:  Tracks
+    *   312:
+    *   313:  NAME OF TRACK: Tracks;
+    *   314:  QUANTITY: 1;
+    *   315:  PHYSICAL LENGTH: Undefined;
+    *   316:  ZONE: 0;
+    *   317:  CAPACITY: 1;
+    *   318:  MAXIMUM SPEED: Undefined;
+    *   319:  WORK SEARCH AT: None;
+    *   320:  STOP TIME: None;
+    *   321:  UNLOADING: None;
+    *   322:  LOADING: None;
+    *   323:  OUTPUT RULE: Wait;
+    *   324:  BUSY TIME: Undefined;
+    *   325:  REPORTING: Individual;
+    *   326:  COSTINGS
+    *   327:    FIXED COST : -1, Undefined
+    *   328:  END COSTINGS
+    *   329:
+    *   330:  END Tracks
+    *   331:
+    *   332:  PFCarrier
+    *   333:
+    *   334:  NAME OF CARRIER: PFCarrier;
+    *   335:  QUANTITY: 1;
+    *   336:  ALLOCATED NETWORK: NONE;
+    *   337:  CARRIER SIZE: 1.0;
+    *   338:  START SPACING: 1.0;
+    *   339:  STOP SPACING: 1.0;
+    *   340:  OUTPUT RULE: Wait;
+    *   341:  REPORTING: Individual;
+    *   342:  CHAINRUNTHROUGH: No;
+    *   343:  SPEED: Undefined;
+    *   344:  COSTINGS
+    *   345:    FIXED COST : -1, Undefined
+    *   346:    BUSY TIME COST : -1, Undefined
+    *   347:    IDLE TIME COST : -1, Undefined
+    *   348:    PER OPERATION COST : Undefined
+    *   349:  END COSTINGS
+    *   350:
+    *   351:  END PFCarrier
+    *   352:
+    *   353:  PFStation
+    *   354:
+    *   355:  NAME OF STATION: PFStation;
+    *   356:  QUANTITY: 1;
+    *   357:  PRIORITY: Lowest;
+    *   358:  STATION TYPE: PARKING_STATION;
+    *   359:  ALLOCATED NETWORK: NONE;
+    *   360:  OUTPUT RULE: Wait;
+    *   361:  ENTRY TIME: Undefined;
+    *   362:  PROCESS TIME: Undefined;
+    *   363:  EXIT TIME: Undefined;
+    *   364:  LABOR:
+    *   365:    Entry: None;
+    *   366:  END
+    *   367:  LABOR:
+    *   368:    Process: None;
+    *   369:  END
+    *   370:  LABOR:
+    *   371:    Exit: None;
+    *   372:  END
+    *   373:  LOADING TIME: Undefined;
+    *   374:  LOADING METHOD: Powered;
+    *   375:  LOADING RULE: Wait;
+    *   376:  LABOR:
+    *   377:    Loading Labor: None;
+    *   378:  END
+    *   379:  UNLOADING TIME: Undefined;
+    *   380:  UNLOADING METHOD: Powered;
+    *   381:  UNLOADING RULE: Wait;
+    *   382:  LABOR:
+    *   383:    Unloading Labor: None;
+    *   384:  END
+    *   385:  PARKING TIME: Undefined;
+    *   386:  UNPARKING TIME: Undefined;
+    *   387:  LABOR:
+    *   388:    Labor Parking: None;
+    *   389:  END
+    *   390:  LABOR:
+    *   391:    Labor Unparking: None;
+    *   392:  END
+    *   393:  BREAKDOWNS: No;
+    *   394:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   395:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   396:  BREAKDOWN ENABLED : Yes;
+    *   397:  REPORTING: Individual;
+    *   398:  COSTINGS
+    *   399:    FIXED COST : -1, Undefined
+    *   400:    BUSY TIME COST : -1, Undefined
+    *   401:    IDLE TIME COST : -1, Undefined
+    *   402:    PER OPERATION COST : Undefined
+    *   403:  END COSTINGS
+    *   404:
+    *   405:  END PFStation
+    *   406:
+    *   407:  PFSection
+    *   408:
+    *   409:  NAME OF SECTION: PFSection;
+    *   410:  QUANTITY: 1;
+    *   411:  PRIORITY: Lowest;
+    *   412:  CAPACITY: -1;
+    *   413:  ALLOCATED NETWORK: NONE;
+    *   414:  LENGTH: 0;
+    *   415:  DRIVE SPEED: Undefined;
+    *   416:  DOG SPACING: 0;
+    *   417:  ACCESS: Wait;
+    *   418:  OUTPUT RULE: Wait;
+    *   419:  BREAKDOWNS: No;
+    *   420:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   421:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   422:  BREAKDOWN ENABLED : Yes;
+    *   423:  REPORTING: Individual;
+    *   424:  COSTINGS
+    *   425:    FIXED COST : -1, Undefined
+    *   426:  END COSTINGS
+    *   427:
+    *   428:  END PFSection
+    *   429:
+    *   430:  PFNetwork
+    *   431:
+    *   432:  NAME OF NETWORK: PFNetwork;
+    *   433:  QUANTITY: 1;
+    *   434:  PRIORITY: Lowest;
+    *   435:  DRIVE_TYPE:  POWER_FREE_DRIVE;
+    *   436:    SECTION_UPDATE_INTERVAL : 0.1;
+    *   437:  SHIFT: Undefined,0,0;
+    *   438:  REPORTING: Individual;
+    *   439:  COSTINGS
+    *   440:    FIXED COST : -1, Undefined
+    *   441:  END COSTINGS
+    *   442:
+    *   443:  END PFNetwork
+    *   444:
+    *   445:  Path
+    *   446:
+    *   447:  NAME OF PATH: Path;
+    *   448:  START: Undefined;
+    *   449:  FINISH: Undefined;
+    *   450:  TRAVEL: WalkTime ();
+    *   451:  DISPLAY: 0.25;
+    *   452:  REPORTING: Yes;
+    *   453:  MEASURES_COSTINGS: 0
+    *   454:  END_MEASURES_COSTINGS
+    *   455:
+    *   456:  END Path
+    *   457:
+    *   458:  ConvCont
+    *   459:
+    *   460:  NAME OF CONVEYOR: ConvCont;
+    *   461:  QUANTITY: 1;
+    *   462:  TYPE: Continuous_queuing;
+    *   463:  LENGTH: 10.000000;
+    *   464:  SPEED: 1.000000;
+    *   465:  SPACING: 0.000000;
+    *   466:  QUEUE SPACING: 0.000000;
+    *   467:  ORIENTATION: Length;
+    *   468:  MAX CAPACITY: 1000;
+    *   469:  INPUT RULE: Wait;
+    *   470:  OUTPUT RULE: Wait;
+    *   471:  BREAKDOWNS: No;
+    *   472:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   473:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   474:  BREAKDOWN ENABLED : Yes;
+    *   475:  PRIORITY: Lowest;
+    *   476:  LABOR:
+    *   477:    Repair: None;
+    *   478:  END
+    *   479:  REPORTING: Individual;
+    *   480:  SHIFT: Undefined;
+    *   481:  RESTART DELAY: Undefined;
+    *   482:
+    *   483:  MEASURES_COSTINGS: 0
+    *   484:  END_MEASURES_COSTINGS
+    *   485:
+    *   486:  END ConvCont
+    *   487:
+    *   488:END SELECT
+    *   489:
+    *   490:END DETAIL
+    *   491:
+  END_PAGE
+
+  DESIGNER_PAGE : Data,Data,187
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Data,Data;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 406,External,C:\Program Files\WITNESS PwE Beta\Bitmaps\Module.bmp,16,16;
+    *     9:Icon: 469,Color,16,16;
+    *    10:    8888888888888888
+    *    11:    888C888888888888
+    *    12:    8C8C222222222888
+    *    13:    8C8C222222222888
+    *    14:    888C888888888888
+    *    15:    8C8C222888888888
+    *    16:    8C8C222888888888
+    *    17:    888C888888888888
+    *    18:    8C8C222228888888
+    *    19:    8C8C222228888888
+    *    20:    888C888888888888
+    *    21:    8C8C222222222228
+    *    22:    8C8C222222222228
+    *    23:    888C888888888888
+    *    24:    8888888888888888
+    *    25:    8888888888888888
+    *    26:Icon: 470,Color,16,16;
+    *    27:    8888888888888888
+    *    28:    8888888888888888
+    *    29:    888CCCCCCCCCC888
+    *    30:    888C11111111C888
+    *    31:    888C1CCCCC11C888
+    *    32:    888C11111111C888
+    *    33:    888C1CC11111C888
+    *    34:    888C11111111C888
+    *    35:    888C1CCCC111C888
+    *    36:    888C11111111C888
+    *    37:    888C1CC1CCC1C888
+    *    38:    888C11111111C888
+    *    39:    888C11111111C888
+    *    40:    888CCCCCCCCCC888
+    *    41:    8888888888888888
+    *    42:    8888888888888888
+    *    43:Icon: 471,Color,16,16;
+    *    44:    8888888888888888
+    *    45:    8CCCC88888888888
+    *    46:    8CE6C88888888888
+    *    47:    8CCCCCCCCCCCCCC8
+    *    48:    88CE8C11111111C8
+    *    49:    88CE8C1CCCCC11C8
+    *    50:    88CE8C11111111C8
+    *    51:    88888C1CC1CC11C8
+    *    52:    88888C11111111C8
+    *    53:    88888C1CCCCC11C8
+    *    54:    88888C11111111C8
+    *    55:    88888C1CCCC111C8
+    *    56:    88888C11111111C8
+    *    57:    88888C11111111C8
+    *    58:    88888CCCCCCCCCC8
+    *    59:    8888888888888888
+    *    60:
+    *    61:END_ICON_DEFINITIONS
+    *    62:
+    *    63:
+    *    64:MEASURES: 0
+    *    65:END_MEASURES
+    *    66:DEFINE
+    *    67:
+    *    68:  DISTRIBUTION: IDist,Integer,Discrete;
+    *    69:  DISTRIBUTION: RDist,Real,Continuous;
+    *    70:  PART_FILE: PartFile,Read;
+    *    71:  FILE: FileRead,Read;
+    *    72:  FILE: FileWrite,Write;
+    *    73:  DISTRIBUTION: PDist,Real,Profile;
+    *    74:  MODULE: Module;
+    *    75:
+    *    76:END DEFINE
+    *    77:
+    *    78:
+    *    79:DISPLAY
+    *    80:  DESIGNER_ICON: IDist,RGB(255,255,255),469,22,9,0,0,0,0;
+    *    81:  DESIGNER_ICON: RDist,RGB(255,255,255),469,82,9,0,0,0,0;
+    *    82:  DESIGNER_ICON: PartFile,RGB(255,255,255),471,202,9,0,0,0,0;
+    *    83:  DESIGNER_ICON: FileRead,RGB(255,255,255),470,322,9,0,0,0,0;
+    *    84:  DESIGNER_ICON: FileWrite,RGB(255,255,255),470,262,9,0,0,0,0;
+    *    85:  DESIGNER_ICON: PDist,RGB(255,255,255),469,142,9,0,0,0,0;
+    *    86:  DESIGNER_ICON: Module,RGB(255,255,255),406,382,9,0,0,0,0;
+    *    87:SELECT
+    *    88:
+    *    89:  IDist
+    *    90:
+    *    91:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,232,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    92:
+    *    93:  END IDist
+    *    94:
+    *    95:  RDist
+    *    96:
+    *    97:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,120,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    98:
+    *    99:  END RDist
+    *   100:
+    *   101:  PartFile
+    *   102:
+    *   103:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,200,72,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   104:
+    *   105:  END PartFile
+    *   106:
+    *   107:  FileRead
+    *   108:
+    *   109:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,168,64,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   110:
+    *   111:  END FileRead
+    *   112:
+    *   113:  FileWrite
+    *   114:
+    *   115:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,184,72,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   116:
+    *   117:  END FileWrite
+    *   118:
+    *   119:  PDist
+    *   120:
+    *   121:  NAME: #13,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,160,32,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   122:
+    *   123:  END PDist
+    *   124:
+    *   125:  Module
+    *   126:
+    *   127:  NAME: #13,Name,Group,-16,RGB(0,0,139),RGB(140,180,210),2,96,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   128:  ICON: #13,Icon,Member,RGB(255,255,255),406,72,40,1,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *   129:
+    *   130:  END Module
+    *   131:
+    *   132:END SELECT
+    *   133:
+    *   134:END DISPLAY
+    *   135:
+    *   136:DETAIL
+    *   137:SELECT
+    *   138:
+    *   139:  PartFile
+    *   140:
+    *   141:  NAME OF PART FILE: PartFile;
+    *   142:  FILES ACTUAL NAME: PFile.PAR;
+    *   143:! TYPE: Read;
+    *   144:  TIME: Absolute;
+    *   145:  RESTART: Yes;
+    *   146:  START OFFSET: 0.00;
+    *   147:  DELAY: 0.00;
+    *   148:  OUTPUT RULE: Wait;
+    *   149:  SHIFT: Undefined;
+    *   150:
+    *   151:  END PartFile
+    *   152:
+    *   153:  FileRead
+    *   154:
+    *   155:  NAME OF FILE: FileRead;
+    *   156:  FILES ACTUAL NAME: FileR.DAT;
+    *   157:! TYPE: Read;
+    *   158:  RESTART: Yes;
+    *   159:
+    *   160:  END FileRead
+    *   161:
+    *   162:  FileWrite
+    *   163:
+    *   164:  NAME OF FILE: FileWrite;
+    *   165:  FILES ACTUAL NAME: FileW.DAT;
+    *   166:! TYPE: Write;
+    *   167:  EXISTING FILE ACTION: Prompt;
+    *   168:
+    *   169:  END FileWrite
+    *   170:
+    *   171:  Module
+    *   172:
+    *   173:  NAME OF MODULE: Module;
+    *   174:  TITLE: ;
+    *   175:  WALK: No;
+    *   176:  LINK_TO_FILE: No;
+    *   177:  USE CYCLE: No;
+    *   178:  CYCLE TIME: Undefined;
+    *   179:  ELEMENT PLACEMENT: -1;
+    *   180:  REPORTING: Individual;
+    *   181:
+    *   182:  END Module
+    *   183:
+    *   184:END SELECT
+    *   185:
+    *   186:END DETAIL
+    *   187:
+  END_PAGE
+
+  DESIGNER_PAGE : Variables,Variables,167
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Variables,Variables;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 472,Color,16,16;
+    *     9:    8888888888888888
+    *    10:    8888888888888888
+    *    11:    8888888888888888
+    *    12:    888CCCCCCCCCCCC8
+    *    13:    88CCCCCCCCCCCCC8
+    *    14:    8CCCCCCCCCCCCCC8
+    *    15:    8C88888888888CC8
+    *    16:    8C8C989C88C88CC8
+    *    17:    8C88C8C88CC88CC8
+    *    18:    8C889C9888C88CC8
+    *    19:    8C88C8C888C88CC8
+    *    20:    8C8C989C8CCC8CC8
+    *    21:    8C88888888888CC8
+    *    22:    8CCCCCCCCCCCCC88
+    *    23:    8888888888888888
+    *    24:    8888888888888888
+    *    25:Icon: 473,Color,16,16;
+    *    26:    8888888888888888
+    *    27:    8CCCCCCCCCCCCCC8
+    *    28:    8C888888888888C8
+    *    29:    8C88888CCCCCC8C8
+    *    30:    8C88888CCCCCC8C8
+    *    31:    8C88889C888888C8
+    *    32:    8C8888CC888888C8
+    *    33:    8C8888C9888888C8
+    *    34:    8C8889C8CC8CC8C8
+    *    35:    8C8C8C988C8C88C8
+    *    36:    8C8CCC8888C888C8
+    *    37:    8C88CC888C8C88C8
+    *    38:    8C888C88CC8CC8C8
+    *    39:    8C888888888888C8
+    *    40:    8CCCCCCCCCCCCCC8
+    *    41:    8888888888888888
+    *    42:
+    *    43:END_ICON_DEFINITIONS
+    *    44:
+    *    45:
+    *    46:MEASURES: 0
+    *    47:END_MEASURES
+    *    48:DEFINE
+    *    49:
+    *    50:  VARIABLE: Vstring,1,1,String;
+    *    51:  FUNCTION: Function:Integer,0,;
+    *    52:  VARIABLE: Vname,1,1,Name;
+    *    53:  VARIABLE: Vinteger,1,1,Integer;
+    *    54:  VARIABLE: Vreal,1,1,Real;
+    *    55:
+    *    56:END DEFINE
+    *    57:
+    *    58:
+    *    59:DISPLAY
+    *    60:  DESIGNER_ICON: Vstring,RGB(255,255,255),472,202,9,0,0,0,0;
+    *    61:  DESIGNER_ICON: Function,RGB(255,255,255),473,262,9,0,0,0,0;
+    *    62:  DESIGNER_ICON: Vname,RGB(255,255,255),472,142,9,0,0,0,0;
+    *    63:  DESIGNER_ICON: Vinteger,RGB(255,255,255),472,22,9,0,0,0,0;
+    *    64:  DESIGNER_ICON: Vreal,RGB(255,255,255),472,82,9,0,0,0,0;
+    *    65:SELECT
+    *    66:
+    *    67:  Vstring
+    *    68:
+    *    69:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,128,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    70:  VALUES: #13,Value,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),9,128,112,0,13,0,1,2,0,0,0,0
+    *    71:                        0,0,0;
+    *    72:
+    *    73:  END Vstring
+    *    74:
+    *    75:  Function
+    *    76:
+    *    77:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,128,48,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    78:
+    *    79:  END Function
+    *    80:
+    *    81:  Vname
+    *    82:
+    *    83:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,256,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    84:  VALUES: #13,Value,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),10,256,120,0,13,0,1,2,0,0,0,0
+    *    85:                        0,0,0;
+    *    86:
+    *    87:  END Vname
+    *    88:
+    *    89:  Vinteger
+    *    90:
+    *    91:  VALUES: #13,Variable,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),5,248,120,0,13,0,1,2,0,0,0,0
+    *    92:                        0,0,0;
+    *    93:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,224,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    94:
+    *    95:  END Vinteger
+    *    96:
+    *    97:  Vreal
+    *    98:
+    *    99:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,264,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   100:  VALUES: #13,Variable,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),7,1,264,120,0,13,0,1,2,0,0,0,0
+    *   101:                        0,0,0;
+    *   102:
+    *   103:  END Vreal
+    *   104:
+    *   105:END SELECT
+    *   106:
+    *   107:END DISPLAY
+    *   108:
+    *   109:DETAIL
+    *   110:SELECT
+    *   111:
+    *   112:  Vstring
+    *   113:
+    *   114:  NAME OF VARIABLE: Vstring;
+    *   115:  BROADCAST_TO_WPM: No;
+    *   116:  ALIAS: ;
+    *   117:  QUANTITY: 1;
+    *   118:  REPORTING: Yes;
+    *   119:  DISABLE_RESET_ON_BEGIN: No;
+    *   120:
+    *   121:  END Vstring
+    *   122:
+    *   123:  Function
+    *   124:
+    *   125:  NAME OF FUNCTION: Function;
+    *   126:  TYPE: Integer;
+    *   127:  PARAMETERS: 0
+    *   128:
+    *   129:  END Function
+    *   130:
+    *   131:  Vname
+    *   132:
+    *   133:  NAME OF VARIABLE: Vname;
+    *   134:  BROADCAST_TO_WPM: No;
+    *   135:  ALIAS: ;
+    *   136:  QUANTITY: 1;
+    *   137:  REPORTING: Yes;
+    *   138:  DISABLE_RESET_ON_BEGIN: No;
+    *   139:
+    *   140:  END Vname
+    *   141:
+    *   142:  Vinteger
+    *   143:
+    *   144:  NAME OF VARIABLE: Vinteger;
+    *   145:  BROADCAST_TO_WPM: No;
+    *   146:  ALIAS: ;
+    *   147:  QUANTITY: 1;
+    *   148:  REPORTING: Yes;
+    *   149:  DISABLE_RESET_ON_BEGIN: No;
+    *   150:
+    *   151:  END Vinteger
+    *   152:
+    *   153:  Vreal
+    *   154:
+    *   155:  NAME OF VARIABLE: Vreal;
+    *   156:  BROADCAST_TO_WPM: No;
+    *   157:  ALIAS: ;
+    *   158:  QUANTITY: 1;
+    *   159:  REPORTING: Yes;
+    *   160:  DISABLE_RESET_ON_BEGIN: No;
+    *   161:
+    *   162:  END Vreal
+    *   163:
+    *   164:END SELECT
+    *   165:
+    *   166:END DETAIL
+    *   167:
+  END_PAGE
+
+  DESIGNER_PAGE : Shifts,Shifts,239
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Shifts,Shifts;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 497,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Shift.wmf,8,8;
+    *     9:
+    *    10:END_ICON_DEFINITIONS
+    *    11:
+    *    12:
+    *    13:MEASURES: 0
+    *    14:END_MEASURES
+    *    15:DEFINE
+    *    16:
+    *    17:  SHIFT: Day_8Hrs,Main shift;
+    *    18:  SHIFT: Day_8Hrs_Overtime,Main shift;
+    *    19:  SHIFT: Ngt_10Hrs,Main shift;
+    *    20:  MODULE: Weekly_7_Days_1;
+    *    21:  MODULE: Weekly_7_Nights;
+    *    22:  MODULE: Weekly_7_Days_2;
+    *    23:  SHIFT: Shift,Main shift;
+    *    24:
+    *    25:END DEFINE
+    *    26:
+    *    27:
+    *    28:DISPLAY
+    *    29:  DESIGNER_ICON: Day_8Hrs,RGB(255,255,255),497,74,2,0,0,0,0;
+    *    30:  DESIGNER_ICON: Day_8Hrs_Overtime,RGB(255,255,255),497,194,2,0,0,0,0;
+    *    31:  DESIGNER_ICON: Ngt_10Hrs,RGB(255,255,255),497,134,2,0,0,0,0;
+    *    32:  DESIGNER_ICON: Weekly_7_Days_1,RGB(255,255,255),497,254,2,0,0,0,0;
+    *    33:  DESIGNER_ICON: Weekly_7_Nights,RGB(255,255,255),497,374,2,0,0,0,0;
+    *    34:  DESIGNER_ICON: Weekly_7_Days_2,RGB(255,255,255),497,314,2,0,0,0,0;
+    *    35:  DESIGNER_ICON: Shift,RGB(255,255,255),497,14,2,0,0,0,0;
+    *    36:SELECT
+    *    37:
+    *    38:  Day_8Hrs
+    *    39:
+    *    40:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,92,47,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    41:  STATUS: #13,Status,Group,-13,RGB(128,0,0),RGB(0,0,0),15,48,400,0,2,Arial;
+    *    42:  PERIOD: #13,Period,Group,-13,RGB(128,0,0),RGB(0,0,0),42,48,400,0,2,Arial;
+    *    43:  ICON: #13,Icon,Group,RGB(255,255,255),497,66,47,2,2,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    44:
+    *    45:  END Day_8Hrs
+    *    46:
+    *    47:  Day_8Hrs_Overtime
+    *    48:
+    *    49:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,92,47,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    50:  STATUS: #13,Status,Group,-13,RGB(128,0,0),RGB(0,0,0),15,48,400,0,2,Arial;
+    *    51:  PERIOD: #13,Period,Group,-13,RGB(128,0,0),RGB(0,0,0),42,48,400,0,2,Arial;
+    *    52:  ICON: #13,Icon,Group,RGB(255,255,255),497,66,47,2,2,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    53:
+    *    54:  END Day_8Hrs_Overtime
+    *    55:
+    *    56:  Ngt_10Hrs
+    *    57:
+    *    58:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,92,47,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    59:  STATUS: #13,Status,Group,-13,RGB(128,0,0),RGB(0,0,0),15,48,400,0,2,Arial;
+    *    60:  PERIOD: #13,Period,Group,-13,RGB(128,0,0),RGB(0,0,0),42,48,400,0,2,Arial;
+    *    61:  ICON: #13,Icon,Group,RGB(255,255,255),497,66,47,2,2,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    62:
+    *    63:  END Ngt_10Hrs
+    *    64:
+    *    65:  Weekly_7_Days_1
+    *    66:
+    *    67:
+    *    68:  END Weekly_7_Days_1
+    *    69:
+    *    70:  Weekly_7_Nights
+    *    71:
+    *    72:
+    *    73:  END Weekly_7_Nights
+    *    74:
+    *    75:  Weekly_7_Days_2
+    *    76:
+    *    77:
+    *    78:  END Weekly_7_Days_2
+    *    79:
+    *    80:  Shift
+    *    81:
+    *    82:  NAME: #13,Name,Group,-11,RGB(139,0,0),RGB(210,180,140),2,80,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *    83:  STATUS: #13,Status,Group,-11,RGB(139,0,0),RGB(210,180,140),80,96,400,0,2,Arial;
+    *    84:
+    *    85:  END Shift
+    *    86:
+    *    87:END SELECT
+    *    88:
+    *    89:END DISPLAY
+    *    90:
+    *    91:DETAIL
+    *    92:SELECT
+    *    93:
+    *    94:  Day_8Hrs
+    *    95:
+    *    96:  NAME OF SHIFT: Day_8Hrs;
+    *    97:  NOTES:
+    *    98:    A simple Day shift of 8 hours work repeating every 24 hours
+    *    99:    
+    *   100:    Shift start 8am, Shift end 17:30 pm includes morning, lunch and 
+    *   101:    afternoon breaks.
+    *   102:  END NOTES
+    *   103:  TYPE OF SHIFT: main;
+    *   104:  OFFSET:
+    *   105:    Working time: 0;
+    *   106:    Rest time: 480;
+    *   107:  SHIFT DATA: 180,15,0
+    *   108:    105,60,0
+    *   109:    120,15,0
+    *   110:    75,870,0;
+    *   111:  REPORTING: Yes;
+    *   112:
+    *   113:  END Day_8Hrs
+    *   114:
+    *   115:  Day_8Hrs_Overtime
+    *   116:
+    *   117:  NAME OF SHIFT: Day_8Hrs_Overtime;
+    *   118:  NOTES:
+    *   119:    A simple Day shift of 8 hours work repeating every 24 hours - also includes
+    *   120:    an allowance of 1 hours overtime each day.
+    *   121:    
+    *   122:    Shift start 8am, Shift end 18:30 (with overtime). It also includes morning, lunch and 
+    *   123:    afternoon breaks.
+    *   124:  END NOTES
+    *   125:  TYPE OF SHIFT: main;
+    *   126:  OFFSET:
+    *   127:    Working time: 0;
+    *   128:    Rest time: 480;
+    *   129:  SHIFT DATA: 180,15,0
+    *   130:    105,60,0
+    *   131:    120,15,0
+    *   132:    75,870,60;
+    *   133:  REPORTING: Yes;
+    *   134:
+    *   135:  END Day_8Hrs_Overtime
+    *   136:
+    *   137:  Ngt_10Hrs
+    *   138:
+    *   139:  NAME OF SHIFT: Ngt_10Hrs;
+    *   140:  NOTES:
+    *   141:    A simple Night shift of 10 hours work repeating every 24 hours
+    *   142:    
+    *   143:    Shift start 21:30, Shift end 7am includes 3 breaks.
+    *   144:  END NOTES
+    *   145:  TYPE OF SHIFT: main;
+    *   146:  OFFSET:
+    *   147:    Working time: 0;
+    *   148:    Rest time: 1290;
+    *   149:  SHIFT DATA: 180,15,0
+    *   150:    120,60,0
+    *   151:    120,15,0
+    *   152:    180,750,0;
+    *   153:  REPORTING: Yes;
+    *   154:
+    *   155:  END Ngt_10Hrs
+    *   156:
+    *   157:  Weekly_7_Days_1
+    *   158:
+    *   159:  NAME OF MODULE: Weekly_7_Days_1;
+    *   160:  NOTES:
+    *   161:    A week's shifts made up of repeated sub shifts.
+    *   162:    
+    *   163:    The same sub shift is used Monday - Friday ( 8 hours ) and 
+    *   164:    4 hour sub shifts for Saturday and Sunday.
+    *   165:    
+    *   166:  END NOTES
+    *   167:  TITLE: Weekly Day Shifts;
+    *   168:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Weekly7Days1.mdl;
+    *   169:  WALK: No;
+    *   170:  LINK_TO_FILE: No;
+    *   171:  USE CYCLE: No;
+    *   172:  CYCLE TIME: Undefined;
+    *   173:  ELEMENT PLACEMENT: -1;
+    *   174:  REPORTING: Individual;
+    *   175:
+    *   176:  END Weekly_7_Days_1
+    *   177:
+    *   178:  Weekly_7_Nights
+    *   179:
+    *   180:  NAME OF MODULE: Weekly_7_Nights;
+    *   181:  NOTES:
+    *   182:    A week's nightshift working.
+    *   183:    
+    *   184:    Working is 10 hours per day starting Monday at 21:30.
+    *   185:    
+    *   186:    Working is Monday night thru Thursday night, 
+    *   187:    Friday, Saturday and Sunday are nights off. 
+    *   188:  END NOTES
+    *   189:  TITLE: Weekly Night Shifts;
+    *   190:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Weekly7Nights.mdl;
+    *   191:  WALK: No;
+    *   192:  LINK_TO_FILE: No;
+    *   193:  USE CYCLE: No;
+    *   194:  CYCLE TIME: Undefined;
+    *   195:  ELEMENT PLACEMENT: -1;
+    *   196:  REPORTING: Individual;
+    *   197:
+    *   198:  END Weekly_7_Nights
+    *   199:
+    *   200:  Weekly_7_Days_2
+    *   201:
+    *   202:  NAME OF MODULE: Weekly_7_Days_2;
+    *   203:  NOTES:
+    *   204:    A week's shifts made up of individual daily sub shifts.
+    *   205:    
+    *   206:    Each sub-shift used is named for the day.
+    *   207:    
+    *   208:    The Start Work event is used to update the DayOfWeek variable 
+    *   209:    which shows the current working day of the week.
+    *   210:    
+    *   211:    
+    *   212:  END NOTES
+    *   213:  TITLE: Weekly Shifts by Day;
+    *   214:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Weekly7Days2.mdl;
+    *   215:  WALK: No;
+    *   216:  LINK_TO_FILE: No;
+    *   217:  USE CYCLE: No;
+    *   218:  CYCLE TIME: Undefined;
+    *   219:  ELEMENT PLACEMENT: -1;
+    *   220:  REPORTING: Individual;
+    *   221:
+    *   222:  END Weekly_7_Days_2
+    *   223:
+    *   224:  Shift
+    *   225:
+    *   226:  NAME OF SHIFT: Shift;
+    *   227:  TYPE OF SHIFT: main;
+    *   228:  OFFSET:
+    *   229:    Working time: 0;
+    *   230:    Rest time: 0;
+    *   231:  SHIFT DATA: None;
+    *   232:  REPORTING: Yes;
+    *   233:
+    *   234:  END Shift
+    *   235:
+    *   236:END SELECT
+    *   237:
+    *   238:END DETAIL
+    *   239:
+  END_PAGE
+
+  DESIGNER_PAGE : Continuous,Continuous,250
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,128,64),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Continuous,Continuous;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 475,Color,16,16;
+    *     9:    8888888888888888
+    *    10:    8888888888888888
+    *    11:    8888888C88888888
+    *    12:    8888888CC8888888
+    *    13:    8888888CC8888888
+    *    14:    8888888C3C888888
+    *    15:    888888C333C88888
+    *    16:    888888C333C88888
+    *    17:    88888C33333C8888
+    *    18:    8888C331333C8888
+    *    19:    8888C311333C8888
+    *    20:    8888C311333C8888
+    *    21:    8888C333333C8888
+    *    22:    88888C3333C88888
+    *    23:    888888CCCC888888
+    *    24:    8888888888888888
+    *    25:Icon: 476,Color,16,16;
+    *    26:    8888888888888888
+    *    27:    89CCCCCCCCCCC988
+    *    28:    8C11111133333C98
+    *    29:    8C111111333333C8
+    *    30:    89CCCCCCCCC333C8
+    *    31:    88888888888C33C8
+    *    32:    88888888888C33C8
+    *    33:    88888888888C33C8
+    *    34:    888888888889CC98
+    *    35:    8888888888888888
+    *    36:    888888888888C888
+    *    37:    888888888888CC88
+    *    38:    888888888888C3C8
+    *    39:    88888888888C33C8
+    *    40:    888888888888CC88
+    *    41:    8888888888888888
+    *    42:Icon: 477,Color,16,16;
+    *    43:    8888888888888888
+    *    44:    8C88888CC88888C8
+    *    45:    8C88888CC88888C8
+    *    46:    8C88888CC88888C8
+    *    47:    8C88888CC88888C8
+    *    48:    8C33333CC33333C8
+    *    49:    8C33C33CC33C33C8
+    *    50:    8C33CC3CC3CC33C8
+    *    51:    8C33CCCCCCCC33C8
+    *    52:    8C33CCCCCCCC33C8
+    *    53:    8C33CC3CC3CC33C8
+    *    54:    8C33C333333C33C8
+    *    55:    8C333333333333C8
+    *    56:    88CCCCCCCCCCCC88
+    *    57:    8888888888888888
+    *    58:    8888888888888888
+    *    59:Icon: 478,Color,16,16;
+    *    60:    8888888888888888
+    *    61:    8C888888888888C8
+    *    62:    8C888888888888C8
+    *    63:    8C888888888888C8
+    *    64:    8C888888888888C8
+    *    65:    8C333333333333C8
+    *    66:    8C333333333333C8
+    *    67:    8C333333333333C8
+    *    68:    8C333333333333C8
+    *    69:    8C333333333333C8
+    *    70:    8C333333333333C8
+    *    71:    8C333333333333C8
+    *    72:    8C333333333333C8
+    *    73:    8C333333333333C8
+    *    74:    88CCCCCCCCCCCC88
+    *    75:    8888888888888888
+    *    76:
+    *    77:END_ICON_DEFINITIONS
+    *    78:
+    *    79:
+    *    80:MEASURES: 0
+    *    81:END_MEASURES
+    *    82:DEFINE
+    *    83:
+    *    84:  TANK : Tank,1;
+    *    85:  PROCESSOR : Processor,1;
+    *    86:  PIPE : Pipe,1;
+    *    87:  FLUID: Liquid;
+    *    88:
+    *    89:END DEFINE
+    *    90:
+    *    91:
+    *    92:DISPLAY
+    *    93:  DESIGNER_ICON: Tank,RGB(255,255,255),478,82,9,0,0,0,0;
+    *    94:  DESIGNER_ICON: Processor,RGB(255,255,255),477,142,9,0,0,0,0;
+    *    95:  DESIGNER_ICON: Pipe,RGB(0,0,0),476,202,9,0,0,0,0;
+    *    96:  DESIGNER_ICON: Liquid,RGB(0,0,0),475,22,9,0,0,0,0;
+    *    97:SELECT
+    *    98:
+    *    99:  Tank
+    *   100:
+    *   101:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,208,81,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   102:  VESSEL: #13,Vessel,Member,Status,1,199,104,80,80,0,100,50;
+    *   103:
+    *   104:  END Tank
+    *   105:
+    *   106:  Processor
+    *   107:
+    *   108:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,206,75,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   109:  VESSEL: #13,Vessel,Member,Status,1,205,104,80,80,0,100,50;
+    *   110:
+    *   111:  END Processor
+    *   112:
+    *   113:  Pipe
+    *   114:
+    *   115:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,268,126,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   116:  PIPE: #13,Pipe,Member,Status,1,248,165,8,8,1
+    *   117:    segment 1: 162,3;
+    *   118:
+    *   119:  END Pipe
+    *   120:
+    *   121:  Liquid
+    *   122:
+    *   123:  INITIAL COLOUR: RGB(0,255,0);
+    *   124:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,161,41,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   125:
+    *   126:  END Liquid
+    *   127:
+    *   128:END SELECT
+    *   129:
+    *   130:END DISPLAY
+    *   131:
+    *   132:DETAIL
+    *   133:SELECT
+    *   134:
+    *   135:  Tank
+    *   136:
+    *   137:  NAME OF TANK : Tank;
+    *   138:  QUANTITY: 1;
+    *   139:  PRIORITY: Lowest;
+    *   140:  CAPACITY : 100,Undefined,0;
+    *   141:  LABOR:
+    *   142:    Flowing: None;
+    *   143:  END
+    *   144:  LABOR:
+    *   145:    Clean: None;
+    *   146:  END
+    *   147:  LEVELS_AS_PERCENTAGE : No;
+    *   148:  INPUT RULE: Wait;
+    *   149:  OUTPUT RULE: Wait;
+    *   150:  REPORTING: Individual;
+    *   151:  SHIFT: Undefined,0,0;
+    *   152:  COSTINGS
+    *   153:    FIXED COST : -1, Undefined
+    *   154:    VOLUME IN COST : Undefined
+    *   155:    VOLUME OUT COST : Undefined
+    *   156:  END COSTINGS
+    *   157:
+    *   158:  END Tank
+    *   159:
+    *   160:  Processor
+    *   161:
+    *   162:  NAME OF PROCESSOR : Processor;
+    *   163:  QUANTITY: 1;
+    *   164:  PRIORITY: Lowest;
+    *   165:  CAPACITY : 100,As capacity,Undefined,0;
+    *   166:  PROCESS TIME : Undefined;
+    *   167:  LABOR:
+    *   168:    Fill: None;
+    *   169:  END
+    *   170:  LABOR:
+    *   171:    Emptying: None;
+    *   172:  END
+    *   173:  LABOR:
+    *   174:    Repair: None;
+    *   175:  END
+    *   176:  LABOR:
+    *   177:    Clean: None;
+    *   178:  END
+    *   179:  LABOR:
+    *   180:    Process: None;
+    *   181:  END
+    *   182:  LEVELS_AS_PERCENTAGE : No;
+    *   183:  INPUT RULE: Wait;
+    *   184:  OUTPUT RULE: Wait;
+    *   185:  REPORTING: Individual;
+    *   186:  SHIFT: Undefined,0,0;
+    *   187:  COSTINGS
+    *   188:    FIXED COST : -1, Undefined
+    *   189:    VOLUME IN COST : Undefined
+    *   190:    VOLUME OUT COST : Undefined
+    *   191:    PER OPERATION COST : Undefined
+    *   192:  END COSTINGS
+    *   193:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   194:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   195:  BREAKDOWN ENABLED : Yes;
+    *   196:
+    *   197:  END Processor
+    *   198:
+    *   199:  Pipe
+    *   200:
+    *   201:  NAME OF PIPE : Pipe;
+    *   202:  QUANTITY: 1;
+    *   203:  PRIORITY: Lowest;
+    *   204:  CAPACITY : 100,Undefined;
+    *   205:  FLOW RATE : Undefined;
+    *   206:  DRIVES OWN FLOWS: Yes;
+    *   207:  LABOR:
+    *   208:    Flowing: None;
+    *   209:  END
+    *   210:  LABOR:
+    *   211:    Repair: None;
+    *   212:  END
+    *   213:  LABOR:
+    *   214:    Clean: None;
+    *   215:  END
+    *   216:  INPUT RULE: Wait;
+    *   217:  OUTPUT RULE: Wait;
+    *   218:  REPORTING: Individual;
+    *   219:  SHIFT: Undefined,0,0;
+    *   220:  COSTINGS
+    *   221:    FIXED COST : -1, Undefined
+    *   222:    VOLUME IN COST : Undefined
+    *   223:    VOLUME OUT COST : Undefined
+    *   224:  END COSTINGS
+    *   225:  BREAKDOWN INTERVAL FACTOR: Undefined;
+    *   226:  BREAKDOWN DURATION FACTOR: Undefined;
+    *   227:  BREAKDOWN ENABLED : Yes;
+    *   228:
+    *   229:  END Pipe
+    *   230:
+    *   231:  Liquid
+    *   232:
+    *   233:  NAME OF FLUID : Liquid;
+    *   234:  MAXIMUM VOLUME : 0;
+    *   235:  OUTPUT RULE: Wait;
+    *   236:  REPORTING: Yes;
+    *   237:  SHIFT: Undefined;
+    *   238:  COSTINGS
+    *   239:    FIXED COST : -1, Undefined
+    *   240:    CREATION COST : Undefined
+    *   241:    REVENUE SHIPPED : Undefined
+    *   242:    REVENUE SCRAPPED : Undefined
+    *   243:  END COSTINGS
+    *   244:
+    *   245:  END Liquid
+    *   246:
+    *   247:END SELECT
+    *   248:
+    *   249:END DETAIL
+    *   250:
+  END_PAGE
+
+  DESIGNER_PAGE : Reports,Reports,311
+    *     1:DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Reports,Reports;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 485,External,C:\Program Files\Witness 2003 Release 2\Bitmaps\report.bmp,16,16;
+    *     9:Icon: 487,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\comb.wmf,8,5;
+    *    10:Icon: 488,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\radar.wmf,8,8;
+    *    11:Icon: 489,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\stackedbar.wmf,8,5;
+    *    12:Icon: 490,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\donut.wmf,8,7;
+    *    13:Icon: 491,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\dynamic.wmf,8,6;
+    *    14:Icon: 492,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\3dline.wmf,8,7;
+    *    15:Icon: 493,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\msd.wmf,8,7;
+    *    16:Icon: 494,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Timeseries.wmf,8,6;
+    *    17:Icon: 495,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Histogram.wmf,8,6;
+    *    18:Icon: 496,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\pie.wmf,8,7;
+    *    19:
+    *    20:END_ICON_DEFINITIONS
+    *    21:
+    *    22:
+    *    23:MEASURES: 0
+    *    24:END_MEASURES
+    *    25:DEFINE
+    *    26:
+    *    27:  MODULE: CustomPie;
+    *    28:  MODULE: Combo;
+    *    29:  MODULE: BarStack;
+    *    30:  MODULE: Radar;
+    *    31:  MODULE: Dynamic;
+    *    32:  MODULE: Line3D;
+    *    33:  MODULE: Donut;
+    *    34:  MODULE: VarStat;
+    *    35:  TIMESERIES: Timeseries,1;
+    *    36:  HISTOGRAM: Histogram,1;
+    *    37:  PIE_CHART: Pie,1;
+    *    38:  REPORT: Report;
+    *    39:
+    *    40:END DEFINE
+    *    41:
+    *    42:
+    *    43:DISPLAY
+    *    44:  DESIGNER_ICON: CustomPie,RGB(255,255,255),496,614,3,0,0,0,0;
+    *    45:  DESIGNER_ICON: Combo,RGB(255,255,255),487,254,7,0,0,0,0;
+    *    46:  DESIGNER_ICON: BarStack,RGB(255,255,255),489,434,7,0,0,0,0;
+    *    47:  DESIGNER_ICON: Radar,RGB(255,255,255),488,374,2,0,0,0,0;
+    *    48:  DESIGNER_ICON: Dynamic,RGB(255,255,255),491,554,5,0,0,0,0;
+    *    49:  DESIGNER_ICON: Line3D,RGB(255,255,255),492,314,3,0,0,0,0;
+    *    50:  DESIGNER_ICON: Donut,RGB(255,255,255),490,494,3,0,0,0,0;
+    *    51:  DESIGNER_ICON: VarStat,RGB(255,255,255),493,14,63,0,0,0,0;
+    *    52:  DESIGNER_ICON: Timeseries,RGB(255,255,255),494,14,5,0,0,0,0;
+    *    53:  DESIGNER_ICON: Histogram,RGB(255,255,255),495,74,5,0,0,0,0;
+    *    54:  DESIGNER_ICON: Pie,RGB(255,255,255),496,134,3,0,0,0,0;
+    *    55:  DESIGNER_ICON: Report,RGB(255,255,255),485,202,9,0,0,0,0;
+    *    56:SELECT
+    *    57:
+    *    58:  CustomPie
+    *    59:
+    *    60:
+    *    61:  END CustomPie
+    *    62:
+    *    63:  Combo
+    *    64:
+    *    65:
+    *    66:  END Combo
+    *    67:
+    *    68:  BarStack
+    *    69:
+    *    70:
+    *    71:  END BarStack
+    *    72:
+    *    73:  Radar
+    *    74:
+    *    75:
+    *    76:  END Radar
+    *    77:
+    *    78:  Dynamic
+    *    79:
+    *    80:
+    *    81:  END Dynamic
+    *    82:
+    *    83:  Line3D
+    *    84:
+    *    85:
+    *    86:  END Line3D
+    *    87:
+    *    88:  Donut
+    *    89:
+    *    90:
+    *    91:  END Donut
+    *    92:
+    *    93:  VarStat
+    *    94:
+    *    95:
+    *    96:  END VarStat
+    *    97:
+    *    98:  Timeseries
+    *    99:
+    *   100:  FORMAT_MINMAX: -1,2;
+    *   101:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,144,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   102:  TIMESERIES DISPLAY: #13,Timeseries,Member,RGB(128,0,0),RGB(255,0,0),RGB(0,255,0),RGB(0,0,255),RGB(0,255,255),RGB(255,255,0),RGB(255,0,255),RGB(192,192,192),RGB(228,228,228),Standard
+    *   103:                      144,64,10,10,0.00,10.00,0.00,0,5,0,5,0,0,No expression;
+    *   104:
+    *   105:  END Timeseries
+    *   106:
+    *   107:  Histogram
+    *   108:
+    *   109:  FORMAT_MINMAX: -1,2;
+    *   110:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,176,56,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   111:  HISTOGRAM DISPLAY: #13,Histogram,Member,RGB(128,0,0),RGB(255,0,0),RGB(228,228,228),Standard,2,2
+    *   112:                     180,81,5,0,10,0.00,10.00,10,Yes,Yes,No,5,0,4,0;
+    *   113:
+    *   114:  END Histogram
+    *   115:
+    *   116:  Pie
+    *   117:
+    *   118:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,176,40,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   119:  PIE_CHART: #13,Piechart,Member,White,198,92,33,1,41,24,0,35;
+    *   120:  SECTORS: 1;
+    *   121:    * Sector: 1,RGB(255,255,255),0;
+    *   122:
+    *   123:  END Pie
+    *   124:
+    *   125:  Report
+    *   126:
+    *   127:  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(210,180,140),2,160,67,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+    *   128:
+    *   129:  END Report
+    *   130:
+    *   131:END SELECT
+    *   132:
+    *   133:END DISPLAY
+    *   134:
+    *   135:DETAIL
+    *   136:SELECT
+    *   137:
+    *   138:  CustomPie
+    *   139:
+    *   140:  NAME OF MODULE: CustomPie;
+    *   141:  TITLE: ;
+    *   142:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Pie.mdl;
+    *   143:  WALK: No;
+    *   144:  LINK_TO_FILE: No;
+    *   145:  USE CYCLE: No;
+    *   146:  CYCLE TIME: Undefined;
+    *   147:  ELEMENT PLACEMENT: -1;
+    *   148:  REPORTING: Individual;
+    *   149:
+    *   150:  END CustomPie
+    *   151:
+    *   152:  Combo
+    *   153:
+    *   154:  NAME OF MODULE: Combo;
+    *   155:  TITLE: ;
+    *   156:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Combo.mdl;
+    *   157:  WALK: No;
+    *   158:  LINK_TO_FILE: No;
+    *   159:  USE CYCLE: No;
+    *   160:  CYCLE TIME: Undefined;
+    *   161:  ELEMENT PLACEMENT: -1;
+    *   162:  REPORTING: Individual;
+    *   163:
+    *   164:  END Combo
+    *   165:
+    *   166:  BarStack
+    *   167:
+    *   168:  NAME OF MODULE: BarStack;
+    *   169:  TITLE: ;
+    *   170:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\StackedBar.mdl;
+    *   171:  WALK: No;
+    *   172:  LINK_TO_FILE: No;
+    *   173:  USE CYCLE: No;
+    *   174:  CYCLE TIME: Undefined;
+    *   175:  ELEMENT PLACEMENT: -1;
+    *   176:  REPORTING: Individual;
+    *   177:
+    *   178:  END BarStack
+    *   179:
+    *   180:  Radar
+    *   181:
+    *   182:  NAME OF MODULE: Radar;
+    *   183:  TITLE: ;
+    *   184:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Radar.mdl;
+    *   185:  WALK: No;
+    *   186:  LINK_TO_FILE: No;
+    *   187:  USE CYCLE: No;
+    *   188:  CYCLE TIME: Undefined;
+    *   189:  ELEMENT PLACEMENT: -1;
+    *   190:  REPORTING: Individual;
+    *   191:
+    *   192:  END Radar
+    *   193:
+    *   194:  Dynamic
+    *   195:
+    *   196:  NAME OF MODULE: Dynamic;
+    *   197:  TITLE: ;
+    *   198:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\DvarLine.mdl;
+    *   199:  WALK: No;
+    *   200:  LINK_TO_FILE: No;
+    *   201:  USE CYCLE: No;
+    *   202:  CYCLE TIME: Undefined;
+    *   203:  ELEMENT PLACEMENT: -1;
+    *   204:  REPORTING: Individual;
+    *   205:
+    *   206:  END Dynamic
+    *   207:
+    *   208:  Line3D
+    *   209:
+    *   210:  NAME OF MODULE: Line3D;
+    *   211:  TITLE: ;
+    *   212:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Line.mdl;
+    *   213:  WALK: No;
+    *   214:  LINK_TO_FILE: No;
+    *   215:  USE CYCLE: No;
+    *   216:  CYCLE TIME: Undefined;
+    *   217:  ELEMENT PLACEMENT: -1;
+    *   218:  REPORTING: Individual;
+    *   219:
+    *   220:  END Line3D
+    *   221:
+    *   222:  Donut
+    *   223:
+    *   224:  NAME OF MODULE: Donut;
+    *   225:  TITLE: ;
+    *   226:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Donut.mdl;
+    *   227:  WALK: No;
+    *   228:  LINK_TO_FILE: No;
+    *   229:  USE CYCLE: No;
+    *   230:  CYCLE TIME: Undefined;
+    *   231:  ELEMENT PLACEMENT: -1;
+    *   232:  REPORTING: Individual;
+    *   233:
+    *   234:  END Donut
+    *   235:
+    *   236:  VarStat
+    *   237:
+    *   238:  NAME OF MODULE: VarStat;
+    *   239:  TITLE: ;
+    *   240:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\VariableReport.mdl;
+    *   241:  WALK: No;
+    *   242:  LINK_TO_FILE: No;
+    *   243:  USE CYCLE: No;
+    *   244:  CYCLE TIME: Undefined;
+    *   245:  ELEMENT PLACEMENT: -1;
+    *   246:  REPORTING: Individual;
+    *   247:
+    *   248:  END VarStat
+    *   249:
+    *   250:  Timeseries
+    *   251:
+    *   252:  NAME OF TIMESERIES: Timeseries;
+    *   253:  QUANTITY: 1;
+    *   254:  BROADCAST_TO_WPM: No;
+    *   255:  ALIAS: ;
+    *   256:  RECORDING INTERVAL: Undefined;
+    *   257:  PLOT EXPRESSION : 1,Undefined;
+    *   258:  PLOT EXPRESSION : 2,Undefined;
+    *   259:  PLOT EXPRESSION : 3,Undefined;
+    *   260:  PLOT EXPRESSION : 4,Undefined;
+    *   261:  PLOT EXPRESSION : 5,Undefined;
+    *   262:  PLOT EXPRESSION : 6,Undefined;
+    *   263:  PLOT EXPRESSION : 7,Undefined;
+    *   264:  STATS RESET : Yes;
+    *   265:  SHIFT: Undefined;
+    *   266:  REPEAT OPTION : No;
+    *   267:
+    *   268:  END Timeseries
+    *   269:
+    *   270:  Histogram
+    *   271:
+    *   272:  NAME OF HISTOGRAM: Histogram;
+    *   273:  QUANTITY: 1;
+    *   274:  BROADCAST_TO_WPM: No;
+    *   275:  ALIAS: ;
+    *   276:  STATS RESET : Yes;
+    *   277:
+    *   278:  END Histogram
+    *   279:
+    *   280:  Pie
+    *   281:
+    *   282:  NAME OF PIE_CHART: Pie;
+    *   283:  BROADCAST_TO_WPM: No;
+    *   284:  ALIAS: ;
+    *   285:  QUANTITY: 1;
+    *   286:  USER_VALUES: Sectors: 0;
+    *   287:  REFRESH INTERVAL: 0;
+    *   288:  REPORTING: Individual;
+    *   289:  PULL_OUT_SEGMENT: 0;
+    *   290:  SHIFT: Undefined;
+    *   291:
+    *   292:  END Pie
+    *   293:
+    *   294:  Report
+    *   295:
+    *   296:  NAME OF REPORT: Report;
+    *   297:  TITLE: Undefined;
+    *   298:  BY ELEMENT: On;
+    *   299:  SHOW CHART: Off;
+    *   300:  ALLOW TYPES:
+    *   301:  END ALLOW TYPES
+    *   302:  DEFAULT COLUMN 1: On;
+    *   303:  COLUMNS:
+    *   304:  END COLUMNS
+    *   305:
+    *   306:  END Report
+    *   307:
+    *   308:END SELECT
+    *   309:
+    *   310:END DETAIL
+    *   311:
+  END_PAGE
+
+  DESIGNER_PAGE : Six Sigma,Six Sigma,204
+    *     1:DESIGNER_WINDOW: RGB(129,220,131),RGB(0,64,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Six Sigma,Six Sigma;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 42,Blank;
+    *     9:Icon: 431,External,C:\Program Files\Witness 2003\Bitmaps\M26.bmp,37,37;
+    *    10:Icon: 484,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\6sigma.wmf,8,5;
+    *    11:Icon: 486,External,C:\Program Files\Witness 2003\Bitmaps\M39.bmp,32,32;
+    *    12:Icon: 496,wmf-emf,C:\Program Files\Witness 2003\Bitmaps\pie.wmf,8,7;
+    *    13:Icon: 498,External,M13.bmp,37,37;
+    *    14:Icon: 499,External,M79.bmp,32,32;
+    *    15:
+    *    16:END_ICON_DEFINITIONS
+    *    17:
+    *    18:
+    *    19:MEASURES: 0
+    *    20:END_MEASURES
+    *    21:DEFINE
+    *    22:
+    *    23:  PART: SixSigma,Variable attributes;
+    *    24:  MODULE: Rework;
+    *    25:  MODULE: ServiceTimes;
+    *    26:  MODULE: ProcessPerformance;
+    *    27:  MODULE: ProcessPerformancePie;
+    *    28:  MODULE: HourlyShipped;
+    *    29:  MODULE: ShowSigmaRating;
+    *    30:
+    *    31:END DEFINE
+    *    32:
+    *    33:
+    *    34:DISPLAY
+    *    35:  DESIGNER_ICON: SixSigma,RGB(255,255,255),484,14,7,0,0,0,0;
+    *    36:  DESIGNER_ICON: Rework,RGB(255,255,255),499,194,2,0,0,0,0;
+    *    37:  DESIGNER_ICON: ServiceTimes,RGB(255,255,255),486,254,2,0,0,0,0;
+    *    38:  DESIGNER_ICON: ProcessPerformance,RGB(255,255,255),431,134,2,0,0,0,0;
+    *    39:  DESIGNER_ICON: ProcessPerformancePie,RGB(255,255,255),496,314,3,0,0,0,0;
+    *    40:  DESIGNER_ICON: HourlyShipped,RGB(255,255,255),498,374,2,0,0,0,0;
+    *    41:  DESIGNER_ICON: ShowSigmaRating,RGB(255,255,255),499,74,2,0,0,0,0;
+    *    42:SELECT
+    *    43:
+    *    44:  SixSigma
+    *    45:
+    *    46:  TEXT: #13,Text,Group,256,111,RGB(139,0,0),RGB(0,0,0),2,-16,700,255,Arial,Six Sigma,0,0,0,0,0,0,3,2,1,34;
+    *    47:  ICON: #13,Icon,Group,RGB(255,255,255),484,271,136,7,7,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    48:  LINE: #13,Line,Group,240,104,240,184,RGB(255,255,255),1;
+    *    49:  LINE: #13,Line,Group,240,104,360,104,RGB(255,255,255),1;
+    *    50:  LINE: #13,Line,Group,240,184,360,184,RGB(0,0,0),1;
+    *    51:  LINE: #13,Line,Group,352,184,352,184,RGB(0,0,0),1;
+    *    52:  LINE: #13,Line,Group,360,184,360,104,RGB(0,0,0),1;
+    *    53:  STYLE: Desc,0,SixS,0,RGB(0,255,0),RGB(0,0,0),2,0, , ,1,-1,-1,-1,0,0,0,8,0,0,0,400,0,0,0,1,0,0,0,0,WITNESS;
+    *    54:
+    *    55:  END SixSigma
+    *    56:
+    *    57:  Rework
+    *    58:
+    *    59:  ICON: #13,Icon,Member,RGB(255,255,255),42,128,24,1,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    60:
+    *    61:  END Rework
+    *    62:
+    *    63:  ServiceTimes
+    *    64:
+    *    65:  ICON: #13,Icon,Member,RGB(255,255,255),42,136,24,1,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    66:
+    *    67:  END ServiceTimes
+    *    68:
+    *    69:  ProcessPerformance
+    *    70:
+    *    71:  ICON: #13,Icon,Member,RGB(255,255,255),431,168,24,1,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    72:
+    *    73:  END ProcessPerformance
+    *    74:
+    *    75:  ProcessPerformancePie
+    *    76:
+    *    77:  ICON: #13,Icon,Member,RGB(255,255,255),42,200,48,8,9,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    78:
+    *    79:  END ProcessPerformancePie
+    *    80:
+    *    81:  HourlyShipped
+    *    82:
+    *    83:  ICON: #13,Icon,Member,RGB(255,255,255),42,232,72,1,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    84:
+    *    85:  END HourlyShipped
+    *    86:
+    *    87:  ShowSigmaRating
+    *    88:
+    *    89:  ICON: #13,Icon,Member,RGB(255,255,255),42,128,96,1,1,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+    *    90:
+    *    91:  END ShowSigmaRating
+    *    92:
+    *    93:END SELECT
+    *    94:
+    *    95:END DISPLAY
+    *    96:
+    *    97:DETAIL
+    *    98:SELECT
+    *    99:
+    *   100:  SixSigma
+    *   101:
+    *   102:  NAME OF PART: SixSigma;
+    *   103:  TYPE: Variable attributes;
+    *   104:  GROUP NUMBER: 1;
+    *   105:  MAXIMUM ARRIVALS: 0;
+    *   106:  OUTPUT RULE: Wait;
+    *   107:  PART ROUTE: None
+    *   108:  REPORTING: Yes;
+    *   109:  CONTAINS FLUIDS: No;
+    *   110:  SHIFT: Undefined;
+    *   111:  ARRIVAL_PROFILE: No;
+    *   112:  MEASURES_COSTINGS: 0
+    *   113:  END_MEASURES_COSTINGS
+    *   114:
+    *   115:  END SixSigma
+    *   116:
+    *   117:  Rework
+    *   118:
+    *   119:  NAME OF MODULE: Rework;
+    *   120:  TITLE: ;
+    *   121:  FILENAME: C:\My Documents\Projects\Six Sigma\Rework.MDL;
+    *   122:  WALK: No;
+    *   123:  LINK_TO_FILE: No;
+    *   124:  USE CYCLE: No;
+    *   125:  CYCLE TIME: Undefined;
+    *   126:  ELEMENT PLACEMENT: -1;
+    *   127:  REPORTING: Individual;
+    *   128:
+    *   129:  END Rework
+    *   130:
+    *   131:  ServiceTimes
+    *   132:
+    *   133:  NAME OF MODULE: ServiceTimes;
+    *   134:  TITLE: ;
+    *   135:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\ServiceTimes.MDL;
+    *   136:  WALK: No;
+    *   137:  LINK_TO_FILE: No;
+    *   138:  USE CYCLE: No;
+    *   139:  CYCLE TIME: Undefined;
+    *   140:  ELEMENT PLACEMENT: -1;
+    *   141:  REPORTING: Individual;
+    *   142:
+    *   143:  END ServiceTimes
+    *   144:
+    *   145:  ProcessPerformance
+    *   146:
+    *   147:  NAME OF MODULE: ProcessPerformance;
+    *   148:  TITLE: ;
+    *   149:  FILENAME: C:\My Documents\Projects\Six Sigma\ProcessPerformance.MDL;
+    *   150:  WALK: No;
+    *   151:  LINK_TO_FILE: No;
+    *   152:  USE CYCLE: No;
+    *   153:  CYCLE TIME: Undefined;
+    *   154:  ELEMENT PLACEMENT: -1;
+    *   155:  REPORTING: Individual;
+    *   156:
+    *   157:  END ProcessPerformance
+    *   158:
+    *   159:  ProcessPerformancePie
+    *   160:
+    *   161:  NAME OF MODULE: ProcessPerformancePie;
+    *   162:  TITLE: ;
+    *   163:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\ProcessPerformancePie.MDL;
+    *   164:  WALK: No;
+    *   165:  LINK_TO_FILE: No;
+    *   166:  USE CYCLE: No;
+    *   167:  CYCLE TIME: Undefined;
+    *   168:  ELEMENT PLACEMENT: -1;
+    *   169:  REPORTING: Individual;
+    *   170:
+    *   171:  END ProcessPerformancePie
+    *   172:
+    *   173:  HourlyShipped
+    *   174:
+    *   175:  NAME OF MODULE: HourlyShipped;
+    *   176:  TITLE: ;
+    *   177:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\HourlyShipped.MDL;
+    *   178:  WALK: No;
+    *   179:  LINK_TO_FILE: No;
+    *   180:  USE CYCLE: No;
+    *   181:  CYCLE TIME: Undefined;
+    *   182:  ELEMENT PLACEMENT: -1;
+    *   183:  REPORTING: Individual;
+    *   184:
+    *   185:  END HourlyShipped
+    *   186:
+    *   187:  ShowSigmaRating
+    *   188:
+    *   189:  NAME OF MODULE: ShowSigmaRating;
+    *   190:  TITLE: ;
+    *   191:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\ShowSigmaRating.MDL;
+    *   192:  WALK: No;
+    *   193:  LINK_TO_FILE: No;
+    *   194:  USE CYCLE: No;
+    *   195:  CYCLE TIME: Undefined;
+    *   196:  ELEMENT PLACEMENT: -1;
+    *   197:  REPORTING: Individual;
+    *   198:
+    *   199:  END ShowSigmaRating
+    *   200:
+    *   201:END SELECT
+    *   202:
+    *   203:END DETAIL
+    *   204:
+  END_PAGE
+
+  DESIGNER_PAGE : Sample Modules,Sample Modules,210
+    *     1:DESIGNER_WINDOW: RGB(129,220,131),RGB(0,64,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Sample Modules,Sample Modules;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 457,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\robot1.wmf,8,8;
+    *     9:Icon: 480,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\Carousel.wmf,8,8;
+    *    10:Icon: 481,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\shuttle.wmf,8,6;
+    *    11:Icon: 482,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\PF.wmf,8,8;
+    *    12:Icon: 483,wmf-emf,C:\Program Files\Witness 2003 Release 2\WMF\cell.wmf,8,8;
+    *    13:
+    *    14:END_ICON_DEFINITIONS
+    *    15:
+    *    16:
+    *    17:MEASURES: 0
+    *    18:END_MEASURES
+    *    19:DEFINE
+    *    20:
+    *    21:  MODULE: Shuttle;
+    *    22:  MODULE: PFModule;
+    *    23:  MODULE: Carousel;
+    *    24:  MODULE: Robot;
+    *    25:  MODULE: Cell;
+    *    26:
+    *    27:END DEFINE
+    *    28:
+    *    29:
+    *    30:DISPLAY
+    *    31:  DESIGNER_ICON: Shuttle,RGB(255,255,255),481,14,5,0,0,0,0;
+    *    32:  DESIGNER_ICON: PFModule,RGB(255,255,255),482,74,2,0,0,0,0;
+    *    33:  DESIGNER_ICON: Carousel,RGB(255,255,255),480,134,2,0,0,0,0;
+    *    34:  DESIGNER_ICON: Robot,RGB(255,255,255),457,194,2,0,0,0,0;
+    *    35:  DESIGNER_ICON: Cell,RGB(255,255,255),483,254,2,0,0,0,0;
+    *    36:SELECT
+    *    37:
+    *    38:  Shuttle
+    *    39:
+    *    40:
+    *    41:  END Shuttle
+    *    42:
+    *    43:  PFModule
+    *    44:
+    *    45:
+    *    46:  END PFModule
+    *    47:
+    *    48:  Carousel
+    *    49:
+    *    50:
+    *    51:  END Carousel
+    *    52:
+    *    53:  Robot
+    *    54:
+    *    55:
+    *    56:  END Robot
+    *    57:
+    *    58:  Cell
+    *    59:
+    *    60:
+    *    61:  END Cell
+    *    62:
+    *    63:END SELECT
+    *    64:
+    *    65:END DISPLAY
+    *    66:
+    *    67:DETAIL
+    *    68:SELECT
+    *    69:
+    *    70:  Shuttle
+    *    71:
+    *    72:  NAME OF MODULE: Shuttle;
+    *    73:  NOTES:
+    *    74:    This module operates a simple transfer from the InputQ to the OutputQ
+    *    75:    using a WITNESS vehicles and tracks system.
+    *    76:    
+    *    77:    An AGV (initially output onto track 2) waits and loads parts from the InputQ
+    *    78:    buffer and travels down track 1 to unload at the OutputQ.
+    *    79:    
+    *    80:    You may change the quantity of the vehicles, track section capacities,
+    *    81:    the speed parameter (intially set in the initialize actions section of the
+    *    82:    variable Speed) and other parameters.
+    *    83:    
+    *    84:    For a single vehicle system you may wish to drag one track on top of
+    *    85:    the other to create the appearance of a single track.
+    *    86:  END NOTES
+    *    87:  TITLE: Shuttle Module;
+    *    88:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Shuttlecar.mdl;
+    *    89:  WALK: No;
+    *    90:  LINK_TO_FILE: No;
+    *    91:  USE CYCLE: No;
+    *    92:  CYCLE TIME: Undefined;
+    *    93:  ELEMENT PLACEMENT: -1;
+    *    94:  REPORTING: Individual;
+    *    95:
+    *    96:  END Shuttle
+    *    97:
+    *    98:  PFModule
+    *    99:
+    *   100:  NAME OF MODULE: PFModule;
+    *   101:  NOTES:
+    *   102:    A module of a simple power and free system. Carriers transport parts from the InputQ
+    *   103:    to the OutputQ along the different power and free sections and the basic actions stations
+    *   104:    setup in the module. It is easy to change the number of stations, the lengths of the sections,
+    *   105:    the number, size, speed of the carriers and all the loading and unloading parameters.
+    *   106:    
+    *   107:  END NOTES
+    *   108:  TITLE: Power and Free Network;
+    *   109:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\PFnetwork.mdl;
+    *   110:  WALK: No;
+    *   111:  LINK_TO_FILE: No;
+    *   112:  USE CYCLE: No;
+    *   113:  CYCLE TIME: Undefined;
+    *   114:  ELEMENT PLACEMENT: -1;
+    *   115:  REPORTING: Individual;
+    *   116:
+    *   117:  END PFModule
+    *   118:
+    *   119:  Carousel
+    *   120:
+    *   121:  NAME OF MODULE: Carousel;
+    *   122:  NOTES:
+    *   123:    A simple 10 station carousel transfering parts from the InputQ to the OutputQ.
+    *   124:    
+    *   125:    The movement between positions on the carousel uses WITNESS pseudo paths for
+    *   126:    which the setup can be found on the Model/Options/Paths dialog page.
+    *   127:    
+    *   128:    The regulator machine set the time for the carousel movement ensuring a regular
+    *   129:    time interval and cycle between all stations on carousel. The cycle time for the
+    *   130:    carousel is the sum of the two cycles on the regulator machine - set to a total
+    *   131:    of 5 time units as default.
+    *   132:    
+    *   133:    When altering the timings please ensure that the pseudo path walk times 
+    *   134:    for each cycle are less than the regulator cycle time.
+    *   135:  END NOTES
+    *   136:  TITLE: Carousel System Modle;
+    *   137:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Carousel.mdl;
+    *   138:  WALK: No;
+    *   139:  LINK_TO_FILE: No;
+    *   140:  USE CYCLE: No;
+    *   141:  CYCLE TIME: Undefined;
+    *   142:  ELEMENT PLACEMENT: -1;
+    *   143:  REPORTING: Individual;
+    *   144:
+    *   145:  END Carousel
+    *   146:
+    *   147:  Robot
+    *   148:
+    *   149:  NAME OF MODULE: Robot;
+    *   150:  NOTES:
+    *   151:    A simple Robot operation where the Robot processes the part and then 
+    *   152:    returns to its starting position before accepting another part.
+    *   153:    
+    *   154:    Modelled as a mulicycle machine with an additional inputQ and outputQ.
+    *   155:    The icon of the robot is changed for each cycle. To use in your model 
+    *   156:    please adjuct timings as necessary.
+    *   157:  END NOTES
+    *   158:  TITLE: Carousel System Modle;
+    *   159:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\Robot.mdl;
+    *   160:  WALK: No;
+    *   161:  LINK_TO_FILE: No;
+    *   162:  USE CYCLE: No;
+    *   163:  CYCLE TIME: Undefined;
+    *   164:  ELEMENT PLACEMENT: -1;
+    *   165:  REPORTING: Individual;
+    *   166:
+    *   167:  END Robot
+    *   168:
+    *   169:  Cell
+    *   170:
+    *   171:  NAME OF MODULE: Cell;
+    *   172:  NOTES:
+    *   173:    This cell consists of 4 machines and 3 operators. There is also an inputQ
+    *   174:    and an outputQ for the cell.
+    *   175:    
+    *   176:    Parts arriving at the module are placed in the InputQ. The dummy machine
+    *   177:    "loader" pulls them out of the queue, if there is a free operator and none
+    *   178:    of the machines are awaiting labour for repair, and attaches that operator 
+    *   179:    to the part, where it remains unless a machine breaksdown. This logic is
+    *   180:    accomplished by the function IsAManWaiting.
+    *   181:    
+    *   182:    Parts move from machine to machine along paths. The times for this and all
+    *   183:    other timings in the module are held in variables. These variables are set in
+    *   184:    the initialize actions section for the module.
+    *   185:    
+    *   186:    The icon used to represent the part is changed to show the operator 
+    *   187:    and also different orientations as the operator moves round the cell. The 
+    *   188:    icon numbers used are also set in the module initialize actions.
+    *   189:    
+    *   190:    When a machine breaks down the part is scrapped and the operator 
+    *   191:    becomes free to repair the machine.
+    *   192:    
+    *   193:    Completed parts are pushed into the OutputQ.
+    *   194:    
+    *   195:  END NOTES
+    *   196:  TITLE: Manufacturing Cell;
+    *   197:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\ManuCell.mdl;
+    *   198:  WALK: No;
+    *   199:  LINK_TO_FILE: No;
+    *   200:  USE CYCLE: No;
+    *   201:  CYCLE TIME: Undefined;
+    *   202:  ELEMENT PLACEMENT: -1;
+    *   203:  REPORTING: Individual;
+    *   204:
+    *   205:  END Cell
+    *   206:
+    *   207:END SELECT
+    *   208:
+    *   209:END DETAIL
+    *   210:
+  END_PAGE
+
+  DESIGNER_PAGE : Layout,Layout,122
+    *     1:DESIGNER_WINDOW: RGB(129,220,131),RGB(0,64,0),RGB(0,0,0),-9,400,0,0,Arial;
+    *     2:
+    *     3:DESIGNER_TAB: Layout,Layout;
+    *     4:
+    *     5:
+    *     6:ICON_DEFINITIONS
+    *     7:
+    *     8:Icon: 500,External,m101.bmp,32,32;
+    *     9:
+    *    10:END_ICON_DEFINITIONS
+    *    11:
+    *    12:
+    *    13:MEASURES: 0
+    *    14:END_MEASURES
+    *    15:DEFINE
+    *    16:
+    *    17:  MODULE: LayoutA;
+    *    18:  MODULE: LayoutB;
+    *    19:  MODULE: LayoutC;
+    *    20:
+    *    21:END DEFINE
+    *    22:
+    *    23:
+    *    24:DISPLAY
+    *    25:  DESIGNER_ICON: LayoutA,RGB(255,255,255),500,14,2,0,0,0,0;
+    *    26:  DESIGNER_ICON: LayoutB,RGB(255,255,255),500,74,2,0,0,0,0;
+    *    27:  DESIGNER_ICON: LayoutC,RGB(255,255,255),500,134,2,0,0,0,0;
+    *    28:SELECT
+    *    29:
+    *    30:  LayoutA
+    *    31:
+    *    32:
+    *    33:  END LayoutA
+    *    34:
+    *    35:  LayoutB
+    *    36:
+    *    37:
+    *    38:  END LayoutB
+    *    39:
+    *    40:  LayoutC
+    *    41:
+    *    42:
+    *    43:  END LayoutC
+    *    44:
+    *    45:END SELECT
+    *    46:
+    *    47:END DISPLAY
+    *    48:
+    *    49:DETAIL
+    *    50:SELECT
+    *    51:
+    *    52:  LayoutA
+    *    53:
+    *    54:  NAME OF MODULE: LayoutA;
+    *    55:  NOTES:
+    *    56:    A simple Manufacturing Layout with space for Goods In, the main factility and Good Out.
+    *    57:    
+    *    58:    Each Wall, Area, Table, etc is an individual graphics item enabling easy customisation
+    *    59:    to the layout of your choice. Simply unlock the display items from each other and then
+    *    60:    select singly or in groups for adjustment.
+    *    61:    
+    *    62:    To make the layout a backdrop for a model it is a good idea to select it all and choose a 
+    *    63:    background layer e.g. layer8 and then make this layer unselectable using the 
+    *    64:    View/Layers Dialog.
+    *    65:  END NOTES
+    *    66:  TITLE: ;
+    *    67:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\LayoutA.mdl;
+    *    68:  WALK: No;
+    *    69:  LINK_TO_FILE: No;
+    *    70:  USE CYCLE: No;
+    *    71:  CYCLE TIME: Undefined;
+    *    72:  ELEMENT PLACEMENT: -1;
+    *    73:  REPORTING: Individual;
+    *    74:
+    *    75:  END LayoutA
+    *    76:
+    *    77:  LayoutB
+    *    78:
+    *    79:  NAME OF MODULE: LayoutB;
+    *    80:  NOTES:
+    *    81:    A simple general building layout with space for designing a wide range of facilities.
+    *    82:    
+    *    83:    Each Wall, Area, Table, etc is an individual graphics item enabling easy customisation
+    *    84:    to the layout of your choice. Simply unlock the display items from each other and then
+    *    85:    select singly or in groups for adjustment.
+    *    86:    
+    *    87:    To make the layout a backdrop for a model it is a good idea to select it all and choose a 
+    *    88:    background layer e.g. layer8 and then make this layer unselectable using the 
+    *    89:    View/Layers Dialog.
+    *    90:  END NOTES
+    *    91:  TITLE: Facility Layout;
+    *    92:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\LayoutB.mdl;
+    *    93:  WALK: No;
+    *    94:  LINK_TO_FILE: No;
+    *    95:  USE CYCLE: No;
+    *    96:  CYCLE TIME: Undefined;
+    *    97:  ELEMENT PLACEMENT: -1;
+    *    98:  REPORTING: Individual;
+    *    99:
+    *   100:  END LayoutB
+    *   101:
+    *   102:  LayoutC
+    *   103:
+    *   104:  NAME OF MODULE: LayoutC;
+    *   105:  NOTES:
+    *   106:    A very simple outline for a building or room.
+    *   107:  END NOTES
+    *   108:  TITLE: Facility Layout;
+    *   109:  FILENAME: C:\Program Files\Witness 2003 Release 2\mdl\LayoutC.mdl;
+    *   110:  WALK: No;
+    *   111:  LINK_TO_FILE: No;
+    *   112:  USE CYCLE: No;
+    *   113:  CYCLE TIME: Undefined;
+    *   114:  ELEMENT PLACEMENT: -1;
+    *   115:  REPORTING: Individual;
+    *   116:
+    *   117:  END LayoutC
+    *   118:
+    *   119:END SELECT
+    *   120:
+    *   121:END DETAIL
+    *   122:
+  END_PAGE
+
+END_PAGES
+
+DESIGNER_ELEMENTS
+DEFINE
+
+  VARIABLE: Vstring,1,1,String;
+  FUNCTION: Function:Integer,0,;
+  VARIABLE: Vname,1,1,Name;
+  VARIABLE: Vinteger,1,1,Integer;
+  VARIABLE: Vreal,1,1,Real;
+
+END DEFINE
+
+
+END DESIGNER_ELEMENTS
+
+DEFINE
+
+  IMPORT_FUNCTION: W3DGetElementInstance:String,2,param1:String,param2:String;
+  IMPORT_FUNCTION: W3DGetPartInstance:String,0,;
+  IMPORT_FUNCTION: W3DStartAnimation:Void,4,param1:String,param2:String,param3:Real,param4:Integer;
+  IMPORT_FUNCTION: W3DStopAnimation:Void,2,param1:String,param2:String;
+  IMPORT_FUNCTION: W3DPart:Void,1,param1:String;
+  IMPORT_FUNCTION: W3DGetXPosn:Real,1,param1:String;
+  IMPORT_FUNCTION: W3DGetYPosn:Real,1,param1:String;
+  IMPORT_FUNCTION: W3DGetZPosn:Real,1,param1:String;
+  IMPORT_FUNCTION: W3DSetPosn:Void,4,param1:String,param2:Real,param3:Real,param4:Real;
+  IMPORT_FUNCTION: W3DPathOffset:Void,3,param1:Real,param2:Real,param3:Real;
+  IMPORT_FUNCTION: W3DGeometry:Void,2,param1:String,param2:String;
+  IMPORT_FUNCTION: W3DMaterial:Void,2,param1:String,param2:String;
+  LABOR: Pracovnici,2;
+  ATTRIBUTE: druhRostliny,1,Integer,1;
+  SHIFT: Smena8Hodin,Main shift;
+  VARIABLE: VolnePlaty,1,1,Integer;
+  MACHINE: BaliciStanice,1,Assembly,0,0;
+  ATTRIBUTE: fazeRostliny,1,Integer,1;
+  VARIABLE: VolneKvetinace,1,1,Integer;
+  MACHINE: OvladaciPanel,1,Single,0,0;
+  PART: Seminka,Variable attributes;
+  MACHINE: PracovniStanice,2,Single,0,0;
+  BUFFER: BufferVstup,1,999;
+  PART: Prepravky,Variable attributes;
+  PART: ObslouzeniPanelu,Variable attributes;
+  BUFFER: BufferPanel,1,2;
+  BUFFER: SazeniceDelay,1,30;
+  BUFFER: SkladPrepravky,1,100;
+  BUFFER: RostlinyDelay,1,60;
+
+END DEFINE
+
+
+REPORT_MODE ON_SHIFT_TIME TEXT STANDARD
+
+DISPLAY
+  OPTIONS
+    TIME_SCALE FACTOR : 1.00,Off;
+    WALK SPEED : 1;
+    SLOW_MOTION : 100;
+    TIME INCREMENT : 1;
+    BATCH INCREMENT : 10;
+    MULTIPLE_DESIGNER_OPTION : Off;
+    WARNING SUPPRESSION : Off;
+    FAST_GRAPHICS : Off;
+    BUFFERED_PATH_DISPLAY : Off;
+    BUFFERED_WALK : Off;
+    BUFFERED_METAFILE_DRAWING : On;
+    BUFFERED_METAFILE_DRAWN_TRANSPARENT : On;
+    STEP_DELAY : 0.5;
+    MINIMUM_STEPS : 4;
+    MAXIMUM_STEPS : 2000;
+    BUFFERED_GRAPHICS : On;
+    BUFFERING_UPDATE_INTERVAL : 30;
+    BIDIRECTIONAL_PATHS : On;
+    PSEUDO_PATHS : On;
+    MULTIPLE_PATHS : On;
+    MAX_PATHS_FOR_ROUTE : 7;
+    FASTEST_ROUTE : On;
+    WALK_TO_IDLE : Off;
+    WALK_TO_COLLECT_PARTS : On;
+    PSEUDO_TRAVERSE_TIME: WalkTime ();
+    PSEUDO_UPDATE_INTERVAL: 0.25;
+    COORDINATE_CONVERSION_ENABLED : On;
+    COORDINATE_DROP_POINT : Off;
+    COORDINATE_CONVERSION_FACTOR : 16;
+    COORDINATE_BASE_POSITION : 100,100;
+    COORDINATE_LABEL : Units;
+    WINDOW_COORDINATES : On;
+    WALK_RATE : 2;
+    PSEUDO_PATH_DISPLAY_SIZE : 2;
+    BOX_COORDINATES : Off;
+    COORDINATE_DECIMAL_PLACES : 2;
+    REFERENCE_POINT_DISTANCE_DISPLAY : Distance;
+    PATH_EDIT_COLOR: RGB(0,0,128);
+    PATH_LABEL_COLOR: RGB(0,0,128);
+    PATH_LABEL_FONT: -11,0,0,0,400,0,0,0,0,3,2,1,34,Arial;
+  END OPTIONS
+  DEFAULTS
+    NAME COLOR: RGB(139,0,0);
+    BACKGROUND COLOR: RGB(210,180,140);
+    TEXT SIZE: Default;
+    PART DISPLAY SIZE: 1;
+    LABOR DISPLAY SIZE: 1;
+    VEHICLE DISPLAY SIZE: 1;
+    CONVEYOR: GAPS: 80,....;
+    TRACK: GAPS: 16,....;
+    MACHINE: GAPS: 78,....;
+    FONT: -13,0,0,0,400,0,0,0,0,3,2,1,34,Arial;
+    LINE COLOR: RGB(139,0,0);
+    RULES BY MOUSE LINE COLOR: RGB(0,0,128);
+  END DEFAULTS
+
+  CLOCK
+    TIME UNIT : MINUTE;
+    START DATE : 01.12.2026;
+    START TIME : 00:00;
+    PERIOD : 1,00:00,24:00;
+    PERIOD : 2,00:00,24:00;
+    PERIOD : 3,00:00,24:00;
+    PERIOD : 4,00:00,24:00;
+    PERIOD : 5,00:00,24:00;
+    PERIOD : 6,00:00,24:00;
+    PERIOD : 7,00:00,24:00;
+    DISPLAY : REGULAR;
+    DISPTB : REGULAR;
+    FONT: -19,0,0,0,700,0,0,0,0,3,2,1,34,Verdana;
+  END CLOCK
+
+  GRID
+    HORIZONTAL SPACING : 8;
+    VERTICAL SPACING : 8;
+    PRIMARY LINE COLOR : RGB(207,214,214);
+    SECONDARY LINE COLOR : RGB(148,143,182);
+    SECONDARY LINE INCREMENT : 10;
+    SECONDARY LINES : On;
+    DISPLAY : On;
+    STYLE : Lines;
+  END GRID
+
+  WINDOW_TITLES
+    TITLE : 1,Layout Window
+    TITLE : 2,Window 2
+    TITLE : 3,Window 3
+    TITLE : 4,Window 4
+    TITLE : 5,Window 5
+    TITLE : 6,Window 6
+    TITLE : 7,Window 7
+    TITLE : 8,Window 8
+    TITLE : 9,Designer Elements
+    TITLE : 10,Designer Elements Display
+    TITLE : 11,&Interact Box
+    TITLE : 12,&Clock
+    TITLE : 13,&Time
+  END WINDOW_TITLES
+
+  WINDOW_COLORS
+    COLORS : 1,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 2,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 3,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 4,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 5,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 6,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 7,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 8,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 9,RGB(0,0,0),RGB(168,216,216)
+    COLORS : 10,RGB(0,0,0),RGB(220,236,232)
+    COLORS : 11,RGB(0,0,127),RGB(255,255,255)
+    COLORS : 12,RGB(0,0,0),RGB(255,255,255)
+    COLORS : 13,RGB(0,0,128),RGB(255,255,255)
+  END WINDOW_COLORS
+
+  LAYER_STATUS
+    LAYER : 0,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Simulation Layer,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 1,0.000000,1.000000,0.000000,1,On,Movable,Selectable,Floor plus 1 meter,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 2,0.000000,2.000000,0.000000,1,On,Movable,Selectable,Floor plus 2 meters,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 3,0.000000,3.000000,0.000000,1,On,Movable,Selectable,Floor plus 3 meters,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 4,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Layer 4,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 5,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Layer 5,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 6,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Layer 6,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 7,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Layer 7,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 8,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Layer 8,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+    LAYER : 9,0.000000,0.000000,0.000000,1,On,Movable,Selectable,Layer 9,Off,1.000000,2.000000,{00000000-0000-0000-0000-000000000000}
+  END LAYER_STATUS
+
+    FLOOR_HEIGHTS : 0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+
+  DRAWINGS
+  END DRAWINGS
+
+  LIST_SELECTION_FORM_POSITION : 392,154,-1,-1;
+
+  ELEMENT_FLOW_STATUS : Off,Off;
+
+  DESIGNER_WINDOW: RGB(168,216,216),RGB(128,0,0),RGB(0,0,0),-9,400,0,0,Arial;
+
+  INTERACT_WINDOW: -13,0,0,0,400,0,0,0,0,3,2,1,34,Verdana;
+
+SELECT
+
+  BACKDROP
+
+
+  END BACKDROP
+
+  NONE
+
+
+  END NONE
+
+  ROUTE
+
+
+  END ROUTE
+
+  WORLD
+
+
+  END WORLD
+
+  SHIP
+
+
+  END SHIP
+
+  SCRAP
+
+
+  END SCRAP
+
+  ASSEMBLE
+
+
+  END ASSEMBLE
+
+  TIME
+
+
+  END TIME
+
+  Pracovnici
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,640,424,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  IDLE OPERATORS: #0,Idle,Group,Up,RGB(128,0,0),RGB(248,231,18),0,8,2,All,648,448,2;
+  STYLE: Icon,6,35,1,1,180,0,0,0,dg-lb-Labor:{644322A3-9DE2-453E-B90C-E5E3F1661C38},1,-1,-1,-1,0,-180,0, ,RGB(139,0,0),RGB(210,180,140);
+
+  END Pracovnici
+
+  druhRostliny
+
+  NAME: #0,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,320,400,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+
+  END druhRostliny
+
+  Smena8Hodin
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,720,400,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  STATUS: #0,Status,Group,-13,RGB(128,0,0),RGB(0,0,0),643,401,400,0,2,Arial;
+  PERIOD: #0,Period,Group,-13,RGB(128,0,0),RGB(0,0,0),670,401,400,0,2,Arial;
+  ICON: #0,Icon,Group,RGB(255,255,255),497,694,400,2,2,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+
+  END Smena8Hodin
+
+  VolnePlaty
+
+  VALUES: #0,Variable,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),5,176,320,0,13,0,1,2,0,0,0,0
+                        0,0,0;
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,160,280,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+
+  END VolnePlaty
+
+  BaliciStanice
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,888,240,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Right,RGB(128,0,0),RGB(0,0,0),-8,0,1,All,933,268,2,0, , ,1,-1,-1,-1,0,0,0;
+  LABOR: #0,Labor Queue,Member,Up,RGB(128,0,0),RGB(0,0,0),0,8,2,All,928,256,2,0, , ,1,-1,-1,-1,0,0,0;
+  MACHINE ICON: #0,Icon,Member,RGB(255,255,255),1,888,256,5,5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+  MACHINE ICON: #0,Icon,Member,Status,412,928,280,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+
+  END BaliciStanice
+
+  fazeRostliny
+
+  NAME: #0,Name,Group,-13,RGB(128,0,0),RGB(140,180,210),2,320,416,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  TAG_STYLE: 0,RGB(139,0,0),RGB(210,180,140),0,0,-10000,-13,400,0,Arial,0,0,0,0,0,0,3,2,1,34,1;
+
+  END fazeRostliny
+
+  VolneKvetinace
+
+  VALUES: #0,Variable,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),5,168,384,0,13,0,1,2,0,0,0,0
+                        0,0,0;
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,152,344,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+
+  END VolneKvetinace
+
+  OvladaciPanel
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,560,176,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Right,RGB(128,0,0),RGB(0,0,0),-8,0,1,All,621,204,2,0, , ,1,-1,-1,-1,0,0,0;
+  LABOR: #0,Labor Queue,Member,Up,RGB(128,0,0),RGB(0,0,0),0,8,2,All,616,192,2,0, , ,1,-1,-1,-1,0,0,0;
+  MACHINE ICON: #0,Icon,Member,RGB(255,255,255),1,576,192,5,5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+  MACHINE ICON: #0,Icon,Member,Status,412,616,216,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+
+  END OvladaciPanel
+
+  Seminka
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,80,400,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  STYLE: Icon,2,21,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(210,180,140);
+  PART: #0,88,416,1,1;
+
+  END Seminka
+
+  PracovniStanice
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,320,272,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Right,RGB(128,0,0),RGB(0,0,0),-8,0,1,All,381,300,2,0, , ,1,-1,-1,-1,0,0,0
+            381,340;
+  LABOR: #0,Labor Queue,Member,Up,RGB(128,0,0),RGB(0,0,0),0,8,2,All,376,288,2,0, , ,1,-1,-1,-1,0,0,0
+            376,328;
+  MACHINE ICON: #0,Icon,Member,RGB(255,255,255),1,336,288,5,5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0
+                                                  336,328,5,5,0,0,0,0,0, , ,1,-1,-1,-1,0,0,0;
+  MACHINE ICON: #0,Icon,Member,Status,412,376,312,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0
+                                          376,352,1,1,0,0,0,0,1, , ,1,-1,-1,-1,0,0,0;
+
+  END PracovniStanice
+
+  BufferVstup
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,160,416,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Count,RGB(139,0,0),RGB(0,0,0),0,8,4,All,184,440,2,0, , ,1,-1,-1,-1,0,0,0,8,400,0,WITNESS;
+
+  END BufferVstup
+
+  Prepravky
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,904,120,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  STYLE: Icon,2,21,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(210,180,140);
+  PART: #0,912,136,1,1;
+
+  END Prepravky
+
+  ObslouzeniPanelu
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,640,240,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  STYLE: Icon,2,21,1,1,0,0,0,0,0,0, ,1,-1,-1,-1,0,0,0, ,RGB(139,0,0),RGB(210,180,140);
+  PART: #0,648,256,1,1;
+
+  END ObslouzeniPanelu
+
+  BufferPanel
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,560,240,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Right,RGB(139,0,0),RGB(0,0,0),-8,0,1,All,584,264,2,0, , ,1,-1,-1,-1,0,0,0;
+
+  END BufferPanel
+
+  SazeniceDelay
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,560,48,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Right,RGB(139,0,0),RGB(0,0,0),-8,0,1,All,584,72,2,0, , ,1,-1,-1,-1,0,0,0;
+
+  END SazeniceDelay
+
+  SkladPrepravky
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,880,160,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Count,RGB(139,0,0),RGB(0,0,0),0,8,4,All,904,184,2,0, , ,1,-1,-1,-1,0,0,0,8,400,0,WITNESS;
+
+  END SkladPrepravky
+
+  RostlinyDelay
+
+  NAME: #0,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,560,128,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  PART: #0,Part Queue,Member,Right,RGB(139,0,0),RGB(0,0,0),-8,0,1,All,584,152,2,0, , ,1,-1,-1,-1,0,0,0;
+
+  END RostlinyDelay
+
+END SELECT
+
+END DISPLAY
+
+DETAIL
+  OPTIONS
+    BREAKDOWN MODEL: Actual;
+    REPAIR MODEL: Actual;
+    BREAKDOWN INTERVAL FACTOR : Undefined;
+    BREAKDOWN DURATION FACTOR : Undefined;
+    SETUP INTERVAL FACTOR : Undefined;
+    SETUP DURATION FACTOR : Undefined;
+    BREAKDOWNS ENABLED : On;
+    SETUPS ENABLED : On;
+    WRITE QUOTES AROUND STRINGS : No;
+    LABOR TO UNLOAD : No;
+    WARMUP PERIOD : 0.00;
+    OUTPUT INTERVAL : None;
+    AUTO SIM SAVE : Off,10.00,Simulation,START.sim,999,0,Display,Discard,START.sim;
+    UNBLOCK BASIS : Priority;
+    MONITOR STEP : Undefined;
+    MIXTURE STEP : Undefined;
+    PLUGIN UPDATE : Off, 1.00;
+    VARIABLES_TRIGGER_RECHECK : Off;
+    IGNORE_ATTRIBUTE_ERRORS : Off;
+    IGNORE_FILE_READ_ERRORS : Off;
+    CURRENCY FORMAT : 409
+    SHOW EVENT MESSAGES : Yes;
+  END OPTIONS
+
+SELECT
+
+  W3DGetElementInstance
+
+  NAME OF FUNCTION: W3DGetElementInstance;
+  TYPE: String;
+  PARAMETERS: 2
+         param1,String
+         param2,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DGetElementInstance"
+	MODPARAM = MODPARAM + "|" + param1
+	MODPARAM = MODPARAM + "|" + param2
+	RETURN SPlugin (MODPARAM)
+  End Actions
+
+  END W3DGetElementInstance
+
+  W3DGetPartInstance
+
+  NAME OF FUNCTION: W3DGetPartInstance;
+  TYPE: String;
+  PARAMETERS: 0
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DGetPartInstance"
+	RETURN SPlugin (MODPARAM)
+  End Actions
+
+  END W3DGetPartInstance
+
+  W3DStartAnimation
+
+  NAME OF FUNCTION: W3DStartAnimation;
+  TYPE: Void;
+  PARAMETERS: 4
+         param1,String
+         param2,String
+         param3,Real
+         param4,Integer
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DStartAnimation"
+	MODPARAM = MODPARAM + "|" + param1
+	MODPARAM = MODPARAM + "|" + param2
+	MODPARAM = MODPARAM + "|" + Num2Str (param3)
+	MODPARAM = MODPARAM + "|" + Num2Str (param4)
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DStartAnimation
+
+  W3DStopAnimation
+
+  NAME OF FUNCTION: W3DStopAnimation;
+  TYPE: Void;
+  PARAMETERS: 2
+         param1,String
+         param2,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DStopAnimation"
+	MODPARAM = MODPARAM + "|" + param1
+	MODPARAM = MODPARAM + "|" + param2
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DStopAnimation
+
+  W3DPart
+
+  NAME OF FUNCTION: W3DPart;
+  TYPE: Void;
+  PARAMETERS: 1
+         param1,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DPart"
+	MODPARAM = MODPARAM + "|" + param1
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DPart
+
+  W3DGetXPosn
+
+  NAME OF FUNCTION: W3DGetXPosn;
+  TYPE: Real;
+  PARAMETERS: 1
+         param1,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DGetXPosn"
+	MODPARAM = MODPARAM + "|" + param1
+	RETURN RPlugin (MODPARAM)
+  End Actions
+
+  END W3DGetXPosn
+
+  W3DGetYPosn
+
+  NAME OF FUNCTION: W3DGetYPosn;
+  TYPE: Real;
+  PARAMETERS: 1
+         param1,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DGetYPosn"
+	MODPARAM = MODPARAM + "|" + param1
+	RETURN RPlugin (MODPARAM)
+  End Actions
+
+  END W3DGetYPosn
+
+  W3DGetZPosn
+
+  NAME OF FUNCTION: W3DGetZPosn;
+  TYPE: Real;
+  PARAMETERS: 1
+         param1,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DGetZPosn"
+	MODPARAM = MODPARAM + "|" + param1
+	RETURN RPlugin (MODPARAM)
+  End Actions
+
+  END W3DGetZPosn
+
+  W3DSetPosn
+
+  NAME OF FUNCTION: W3DSetPosn;
+  TYPE: Void;
+  PARAMETERS: 4
+         param1,String
+         param2,Real
+         param3,Real
+         param4,Real
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DSetPosn"
+	MODPARAM = MODPARAM + "|" + param1
+	MODPARAM = MODPARAM + "|" + Num2Str (param2)
+	MODPARAM = MODPARAM + "|" + Num2Str (param3)
+	MODPARAM = MODPARAM + "|" + Num2Str (param4)
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DSetPosn
+
+  W3DPathOffset
+
+  NAME OF FUNCTION: W3DPathOffset;
+  TYPE: Void;
+  PARAMETERS: 3
+         param1,Real
+         param2,Real
+         param3,Real
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DPathOffset"
+	MODPARAM = MODPARAM + "|" + Num2Str (param1)
+	MODPARAM = MODPARAM + "|" + Num2Str (param2)
+	MODPARAM = MODPARAM + "|" + Num2Str (param3)
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DPathOffset
+
+  W3DGeometry
+
+  NAME OF FUNCTION: W3DGeometry;
+  TYPE: Void;
+  PARAMETERS: 2
+         param1,String
+         param2,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DGeometry"
+	MODPARAM = MODPARAM + "|" + param1
+	MODPARAM = MODPARAM + "|" + param2
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DGeometry
+
+  W3DMaterial
+
+  NAME OF FUNCTION: W3DMaterial;
+  TYPE: Void;
+  PARAMETERS: 2
+         param1,String
+         param2,String
+  ACTIONS, Execute
+  Add
+	MODPARAM = "W3DMaterial"
+	MODPARAM = MODPARAM + "|" + param1
+	MODPARAM = MODPARAM + "|" + param2
+	VPlugin (MODPARAM)
+  End Actions
+
+  END W3DMaterial
+
+  Pracovnici
+
+  NAME OF LABOR: Pracovnici;
+  QUANTITY on shift: Smena8Hodin,2,0;
+  REPORTING: Group;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END Pracovnici
+
+  druhRostliny
+
+  NAME OF ATTRIBUTE: druhRostliny;
+  QUANTITY: 1;
+
+  END druhRostliny
+
+  Smena8Hodin
+
+  NAME OF SHIFT: Smena8Hodin;
+  NOTES:
+    A simple Day shift of 8 hours work repeating every 24 hours
+    
+    Shift start 8am, Shift end 17:30 pm includes morning, lunch and 
+    afternoon breaks.
+  END NOTES
+  TYPE OF SHIFT: main;
+  OFFSET:
+    Working time: 0;
+    Rest time: 480;
+  SHIFT DATA: 180,15,0
+    105,60,0
+    120,15,0
+    75,870,0;
+  REPORTING: Yes;
+
+  END Smena8Hodin
+
+  VolnePlaty
+
+  NAME OF VARIABLE: VolnePlaty;
+  BROADCAST_TO_WPM: No;
+  ALIAS: ;
+  QUANTITY: 1;
+  REPORTING: Yes;
+  DISABLE_RESET_ON_BEGIN: No;
+  ACTIONS, Initialise
+  Add
+	VolnePlaty = 30
+  End Actions
+
+  END VolnePlaty
+
+  BaliciStanice
+
+  NAME OF MACHINE: BaliciStanice;
+  QUANTITY: 1;
+  TYPE: Assembly(Container);
+  * Use Oldest Part: Yes;
+  * Assembly quantity: 2;
+  PRIORITY: Lowest;
+  LABOR:
+    Cycle: Pracovnici#1;
+    Pre-empt level: None;
+  END
+  DISCRETE LINKS :
+         Fill: None
+  END
+  DISCRETE LINKS :
+         Empty: None
+  END
+  BREAKDOWN INTERVAL FACTOR: Undefined;
+  BREAKDOWN DURATION FACTOR: Undefined;
+  BREAKDOWN ENABLED : Yes;
+  MACHINE SETUP INTERVAL FACTOR: Undefined;
+  MACHINE SETUP DURATION FACTOR: Undefined;
+  MACHINE SETUP ENABLED : Yes;
+  CYCLE TIME: 10.0;
+  INPUT RULE: IF NParts (RostlinyDelay) >= 5
+              	SEQUENCE /Wait SkladPrepravky#(1),
+              	RostlinyDelay#(5)
+              ELSE 
+              	Wait
+              ENDIF;
+  OUTPUT RULE: PUSH to SHIP;
+  Output_From: Front;
+  REPORTING: Individual;
+  SHIFT: Undefined,0,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END BaliciStanice
+
+  fazeRostliny
+
+  NAME OF ATTRIBUTE: fazeRostliny;
+  QUANTITY: 1;
+
+  END fazeRostliny
+
+  VolneKvetinace
+
+  NAME OF VARIABLE: VolneKvetinace;
+  BROADCAST_TO_WPM: No;
+  ALIAS: ;
+  QUANTITY: 1;
+  REPORTING: Yes;
+  DISABLE_RESET_ON_BEGIN: No;
+  ACTIONS, Initialise
+  Add
+	VolneKvetinace = 30
+  End Actions
+
+  END VolneKvetinace
+
+  OvladaciPanel
+
+  NAME OF MACHINE: OvladaciPanel;
+  QUANTITY: 1;
+  TYPE: Single;
+  PRIORITY: Lowest;
+  LABOR:
+    Cycle: Pracovnici#1;
+    Pre-empt level: None;
+  END
+  DISCRETE LINKS :
+         Fill: None
+  END
+  DISCRETE LINKS :
+         Empty: None
+  END
+  BREAKDOWN INTERVAL FACTOR: Undefined;
+  BREAKDOWN DURATION FACTOR: Undefined;
+  BREAKDOWN ENABLED : Yes;
+  MACHINE SETUP INTERVAL FACTOR: Undefined;
+  MACHINE SETUP DURATION FACTOR: Undefined;
+  MACHINE SETUP ENABLED : Yes;
+  CYCLE TIME: Uniform (10,20);
+  INPUT RULE: PULL from BufferPanel;
+  OUTPUT RULE: PUSH to SCRAP;
+  Output_From: Front;
+  REPORTING: Individual;
+  SHIFT: Undefined,0,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END OvladaciPanel
+
+  Seminka
+
+  NAME OF PART: Seminka;
+  TYPE: Variable attributes;
+  GROUP NUMBER: 1;
+  MAXIMUM ARRIVALS: Unlimited;
+  INTER ARRIVAL TIME: 1.0;
+  FIRST ARRIVAL AT: 0.0;
+  LOT SIZE: 1;
+  OUTPUT RULE: PUSH to BufferVstup;
+  PART ROUTE: None
+  REPORTING: Yes;
+  CONTAINS FLUIDS: No;
+  SHIFT: Smena8Hodin;
+  ARRIVAL_PROFILE: No;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END Seminka
+
+  PracovniStanice
+
+  NAME OF MACHINE: PracovniStanice;
+  QUANTITY: 2;
+  TYPE: Single;
+  PRIORITY: Lowest;
+  LABOR:
+    Cycle: Pracovnici#1;
+    Pre-empt level: None;
+  END
+  DISCRETE LINKS :
+         Fill: None
+  END
+  DISCRETE LINKS :
+         Empty: None
+  END
+  BREAKDOWN INTERVAL FACTOR: Undefined;
+  BREAKDOWN DURATION FACTOR: Undefined;
+  BREAKDOWN ENABLED : Yes;
+  MACHINE SETUP INTERVAL FACTOR: Undefined;
+  MACHINE SETUP DURATION FACTOR: Undefined;
+  MACHINE SETUP ENABLED : Yes;
+  CYCLE TIME: 10.0;
+  INPUT RULE: IF NAvail (Pracovnici) > 0 AND NFree (RostlinyDelay) > 0 AND NFree (SazeniceDelay) > 0 AND NWait (SazeniceDelay) > 0
+              	PULL from SazeniceDelay
+              ELSE 
+              	IF NAvail (Pracovnici) > 0 AND NFree (SazeniceDelay) > 0
+              		PULL from BufferVstup
+              	ENDIF
+              ENDIF;
+  OUTPUT RULE: IF fazeRostliny = 0
+               	PUSH to SazeniceDelay
+               ELSE 
+               	IF VolneKvetinace > 0 AND fazeRostliny = 2
+               		PUSH to RostlinyDelay
+               	ENDIF
+               ENDIF;
+  ACTIONS, In
+  Add
+	IF VolneKvetinace > 0 AND NAvail (Pracovnici) > 0 AND NFree (RostlinyDelay) > 0 AND NWait (SazeniceDelay) > 0 
+		VolneKvetinace = VolneKvetinace - 1
+	ELSE
+		IF VolnePlaty > 0 AND NAvail (Pracovnici) > 0 AND NFree (SazeniceDelay) > 0 
+			VolnePlaty = VolnePlaty - 1
+		ENDIF
+	ENDIF
+  End Actions
+  ACTIONS, Out
+  Add
+	IF fazeRostliny = 2 
+		VolnePlaty = VolnePlaty + 1
+	ENDIF
+  End Actions
+  Output_From: Front;
+  REPORTING: Individual;
+  SHIFT: Undefined,0,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END PracovniStanice
+
+  BufferVstup
+
+  NAME OF BUFFER: BufferVstup;
+  QUANTITY: 1;
+  CAPACITY: 999;
+  DELAY MODE : None;
+  INPUT POSITION: Rear;
+  OUTPUT SCAN FROM: Front;
+  * Select: First;
+  ACTIONS, Out
+  Add
+	fazeRostliny = 0
+  End Actions
+  REPORTING: Individual;
+  SHIFT: Undefined,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END BufferVstup
+
+  Prepravky
+
+  NAME OF PART: Prepravky;
+  TYPE: Variable attributes;
+  GROUP NUMBER: 1;
+  MAXIMUM ARRIVALS: Unlimited;
+  INTER ARRIVAL TIME: 1440.0;
+  FIRST ARRIVAL AT: 0.0;
+  LOT SIZE: 20;
+  OUTPUT RULE: PUSH to SkladPrepravky;
+  PART ROUTE: None
+  REPORTING: Yes;
+  CONTAINS FLUIDS: No;
+  SHIFT: Smena8Hodin;
+  ARRIVAL_PROFILE: No;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END Prepravky
+
+  ObslouzeniPanelu
+
+  NAME OF PART: ObslouzeniPanelu;
+  TYPE: Variable attributes;
+  GROUP NUMBER: 1;
+  MAXIMUM ARRIVALS: Unlimited;
+  INTER ARRIVAL TIME: 240.0;
+  FIRST ARRIVAL AT: 0.0;
+  LOT SIZE: 1;
+  OUTPUT RULE: PUSH to BufferPanel;
+  PART ROUTE: None
+  REPORTING: Yes;
+  CONTAINS FLUIDS: No;
+  SHIFT: Smena8Hodin;
+  ARRIVAL_PROFILE: No;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END ObslouzeniPanelu
+
+  BufferPanel
+
+  NAME OF BUFFER: BufferPanel;
+  QUANTITY: 1;
+  CAPACITY: 2;
+  DELAY MODE : None;
+  INPUT POSITION: Rear;
+  OUTPUT SCAN FROM: Front;
+  * Select: First;
+  REPORTING: Individual;
+  SHIFT: Undefined,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END BufferPanel
+
+  SazeniceDelay
+
+  NAME OF BUFFER: SazeniceDelay;
+  QUANTITY: 1;
+  CAPACITY: 30;
+  DELAY MODE : Min;
+  * Minimum Time : TNormal (17000,3000,14400,21600);
+  INPUT POSITION: Rear;
+  OUTPUT SCAN FROM: Front;
+  * Select: First;
+  ACTIONS, Out
+  Add
+	fazeRostliny = 2
+  End Actions
+  REPORTING: Individual;
+  SHIFT: Undefined,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END SazeniceDelay
+
+  SkladPrepravky
+
+  NAME OF BUFFER: SkladPrepravky;
+  QUANTITY: 1;
+  CAPACITY: 100;
+  DELAY MODE : None;
+  INPUT POSITION: Rear;
+  OUTPUT SCAN FROM: Front;
+  * Select: First;
+  REPORTING: Individual;
+  SHIFT: Undefined,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END SkladPrepravky
+
+  RostlinyDelay
+
+  NAME OF BUFFER: RostlinyDelay;
+  QUANTITY: 1;
+  CAPACITY: 60;
+  DELAY MODE : Min;
+  * Minimum Time : TNormal (36000,5000,28800,43200);
+  INPUT POSITION: Rear;
+  OUTPUT SCAN FROM: Front;
+  * Select: First;
+  REPORTING: Individual;
+  SHIFT: Undefined,0;
+  MEASURES_COSTINGS: 0
+  END_MEASURES_COSTINGS
+
+  END RostlinyDelay
+
+END SELECT
+
+END DETAIL
+
+DESIGNER_ELEMENTS
+DISPLAY
+  DESIGNER_ICON: Vstring,RGB(255,255,255),472,202,9,0,0,0,0;
+  DESIGNER_ICON: Function,RGB(255,255,255),473,262,9,0,0,0,0;
+  DESIGNER_ICON: Vname,RGB(255,255,255),472,142,9,0,0,0,0;
+  DESIGNER_ICON: Vinteger,RGB(255,255,255),472,22,9,0,0,0,0;
+  DESIGNER_ICON: Vreal,RGB(255,255,255),472,82,9,0,0,0,0;
+SELECT
+
+  Vstring
+
+  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,128,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  VALUES: #13,Value,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),9,128,112,0,13,0,1,2,0,0,0,0
+                        0,0,0;
+
+  END Vstring
+
+  Function
+
+  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,128,48,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+
+  END Function
+
+  Vname
+
+  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,256,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  VALUES: #13,Value,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),10,256,120,0,13,0,1,2,0,0,0,0
+                        0,0,0;
+
+  END Vname
+
+  Vinteger
+
+  VALUES: #13,Variable,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),5,248,120,0,13,0,1,2,0,0,0,0
+                        0,0,0;
+  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,224,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+
+  END Vinteger
+
+  Vreal
+
+  NAME: #13,Name,Group,-11,RGB(128,0,0),RGB(0,0,0),2,264,80,400,0,Arial,0,0,0,0,0,0,3,2,1,34;
+  VALUES: #13,Variable,Group,-13,400,0,Arial,RGB(128,0,0),RGB(64,128,128),7,1,264,120,0,13,0,1,2,0,0,0,0
+                        0,0,0;
+
+  END Vreal
+
+END SELECT
+
+END DISPLAY
+
+DETAIL
+SELECT
+
+  Vstring
+
+  NAME OF VARIABLE: Vstring;
+  BROADCAST_TO_WPM: No;
+  ALIAS: ;
+  QUANTITY: 1;
+  REPORTING: Yes;
+  DISABLE_RESET_ON_BEGIN: No;
+
+  END Vstring
+
+  Function
+
+  NAME OF FUNCTION: Function;
+  TYPE: Integer;
+  PARAMETERS: 0
+
+  END Function
+
+  Vname
+
+  NAME OF VARIABLE: Vname;
+  BROADCAST_TO_WPM: No;
+  ALIAS: ;
+  QUANTITY: 1;
+  REPORTING: Yes;
+  DISABLE_RESET_ON_BEGIN: No;
+
+  END Vname
+
+  Vinteger
+
+  NAME OF VARIABLE: Vinteger;
+  BROADCAST_TO_WPM: No;
+  ALIAS: ;
+  QUANTITY: 1;
+  REPORTING: Yes;
+  DISABLE_RESET_ON_BEGIN: No;
+
+  END Vinteger
+
+  Vreal
+
+  NAME OF VARIABLE: Vreal;
+  BROADCAST_TO_WPM: No;
+  ALIAS: ;
+  QUANTITY: 1;
+  REPORTING: Yes;
+  DISABLE_RESET_ON_BEGIN: No;
+
+  END Vreal
+
+END SELECT
+
+END DETAIL
+
+END DESIGNER_ELEMENTS
+
+PATH_COLLECTIONS: 1
+  COLLECTION: 8,Default
+    COMPONENT: 15.000000,10.000000
+    COMPONENT: 22.500000,10.000000
+    COMPONENT: 30.000000,10.000000
+    COMPONENT: 45.000000,10.000000
+    COMPONENT: 90.000000,10.000000
+    COMPONENT: 0.000000,10.000000
+    COMPONENT: 0.000000,20.000000
+    COMPONENT: 0.000000,30.000000
+  END_COLLECTION
+END_PATH_COLLECTIONS
+
+FILTERS: 0
+	ACTIVE_FILTER: 0
+END_FILTERS
+
+MEASURES: 0
+END_MEASURES
