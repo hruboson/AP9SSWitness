@@ -1,0 +1,8 @@
+Experimentování hlavně s poměrem sazení jednotlivých druhů a priorit u zařízení, dále minimálně ovlivnilo směny a počet pracovníků.
+Potom experimenty s početm plátů, květináčů a zón pro růst.
+Důraz na to aby se vyrostlé rostliny nezdržovali moc dlouho v systému ale hned se zabalily.
+Taky experimenty s tim jak balit přepravky ideálně aby mohly odesílat co nejdřív
+Pro statistiky bylo použito ten scenario manager
+Je vidět že farma pracuje v "fázích", několik dní se jen sází, poté se hlavně přesazuje a postupně se sklízí. Ke konci už jsou pracovníci poměrně dost vyčerpaní.
+Optimalizace skladu hlavně
+Simulace běžela 524160 minut (1 rok)
